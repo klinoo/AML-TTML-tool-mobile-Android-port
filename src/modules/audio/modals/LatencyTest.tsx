@@ -10,6 +10,7 @@ import { useAtom, useAtomValue } from "jotai";
 import { memo, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { KeyBinding } from "$/components/KeyBinding";
+import { IS_MOBILE } from "$/mobile/platform";
 import { audioEngine } from "$/modules/audio/audio-engine";
 import { calculateSyncTime } from "$/modules/lyric-editor/utils/sync-timing";
 import {
@@ -58,6 +59,7 @@ export const LatencyTestDialog = memo(() => {
 	const nextBeatTime = useRef(0);
 	const curBeatTime = useRef(0);
 	const hitOffsetsRef = useRef<number[]>([]);
+	const tapRef = useRef<((evt: KeyBindingEvent) => void) | null>(null);
 	const beepDuration = 1000 / (latencyBPM / 60);
 	const recommendedOffset = statistics?.recommendedOffset;
 	const timingLabel = (value: number) =>
@@ -163,6 +165,7 @@ export const LatencyTestDialog = memo(() => {
 			hitOffsetsRef.current = [...hitOffsetsRef.current.slice(-99), diff];
 			setSamples(hitOffsetsRef.current);
 		};
+		tapRef.current = onTap;
 		return subscribeLatencyTestTaps(
 			dialogOpen && start,
 			(callback) => registerKeyBindings(syncNextBinding, callback, false, true),
@@ -176,7 +179,11 @@ export const LatencyTestDialog = memo(() => {
 				<Dialog.Title mb="2">{t("latencyTestDialog.title")}</Dialog.Title>
 				<Dialog.Description size="2" color="gray" mb="5">
 					{t("latencyTestDialog.description", {
-						key: <KeyBinding kbdAtom={keySyncNextAtom} />,
+						key: IS_MOBILE ? (
+							<b>{t("ribbonBar.syncMode.continuousSync", "Next")}</b>
+						) : (
+							<KeyBinding kbdAtom={keySyncNextAtom} />
+						),
 					})}
 				</Dialog.Description>
 
@@ -219,6 +226,25 @@ export const LatencyTestDialog = memo(() => {
 						</Button>
 					</Flex>
 				</div>
+
+				{IS_MOBILE && (
+					<Button
+						size="4"
+						my="4"
+						disabled={!start}
+						style={{ width: "100%", height: 88, touchAction: "none" }}
+						onPointerDown={(event) => {
+							event.preventDefault();
+							tapRef.current?.({
+								downTime: event.timeStamp,
+								downTimeOffset: 0,
+								triggerTime: event.timeStamp,
+							});
+						}}
+					>
+						{t("ribbonBar.syncMode.continuousSync", "Next")}
+					</Button>
+				)}
 
 				<section
 					className={styles.measurement}

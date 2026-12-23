@@ -44,6 +44,11 @@
 	white-space: nowrap;
 }
 
+/* Android app: there's no Alt key to follow it with. */
+:global(:root[data-mobile]) .hint {
+	display: none;
+}
+
 .editor {
 	flex: 1;
 	min-height: 0;

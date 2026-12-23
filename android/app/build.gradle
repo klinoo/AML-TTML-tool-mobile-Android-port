@@ -1,0 +1,62 @@
+plugins { id "com.android.application" version "8.13.2" }
+
+// Not in the repository: storeFile, storePassword, keyAlias, keyPassword.
+def signing = new Properties()
+def signingFile = rootProject.file("keystore.properties")
+if (signingFile.exists()) signingFile.withInputStream { signing.load(it) }
+
+// The web app from `pnpm build:mobile`, bundled so everything works offline.
+def webAssets = layout.buildDirectory.dir("web-assets")
+def copyWeb = tasks.register("copyWeb", Sync) {
+    def dist = rootProject.file("../dist-mobile")
+    doFirst {
+        if (!new File(dist, "index.html").exists())
+            throw new GradleException("Run `pnpm build:mobile` first")
+    }
+    from(dist) {
+        // Website-only files.
+        exclude "_headers", "sw.js", "ttml-tool-*.png", "logo-v3-purple.png"
+        // Packaging unpacks .gz assets and drops the extension; MainActivity
+        // asks for these by the new name.
+        rename { it.endsWith(".gz") ? it + ".bin" : it }
+    }
+    into webAssets.map { it.dir("web") }
+}
+
+android {
+    namespace "io.github.ttmlmobile"
+    compileSdk 36
+    defaultConfig {
+        applicationId "io.github.ttmlmobile"
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName "1.0.0"
+    }
+    signingConfigs {
+        if (signingFile.exists()) release {
+            storeFile rootProject.file(signing.storeFile)
+            storePassword signing.storePassword
+            keyAlias signing.keyAlias
+            keyPassword signing.keyPassword
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+            signingConfig signingConfigs.findByName("release")
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDirs = [webAssets]
+}
+tasks.named("preBuild") { dependsOn copyWeb }
+
+dependencies {
+    implementation "androidx.activity:activity:1.10.1"
+    implementation "androidx.core:core:1.16.0"
+}

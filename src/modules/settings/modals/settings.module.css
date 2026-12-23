@@ -309,3 +309,34 @@
 		padding: var(--space-4) var(--space-3);
 	}
 }
+
+/* Android app: the pages become a scrolling row above the settings. */
+:global(:root[data-mobile]) .settingsLayout {
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: auto minmax(0, 1fr);
+}
+
+:global(:root[data-mobile]) .sidebar {
+	padding: var(--space-3) 0 var(--space-2);
+	border-right: 0;
+	border-bottom: 1px solid var(--gray-a5);
+	overflow: visible;
+}
+
+:global(:root[data-mobile]) .navigation {
+	flex-direction: row;
+	flex-wrap: nowrap;
+	padding-inline: var(--space-2);
+	overflow-x: auto;
+	scrollbar-width: none;
+}
+
+:global(:root[data-mobile]) .navigationItem {
+	flex: 0 0 auto;
+	width: auto;
+	white-space: nowrap;
+}
+
+:global(:root[data-mobile]) .clusterGap {
+	display: none;
+}

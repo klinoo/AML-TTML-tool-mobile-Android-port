@@ -12,6 +12,7 @@ import { useSetImmerAtom } from "jotai-immer";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useLyricLinesWhileOpen } from "$/hooks/useLyricLinesWhileOpen.ts";
+import { IS_MOBILE } from "$/mobile/platform";
 import { currentDurationAtom } from "$/modules/audio/states";
 import { timeStretchDialogAtom } from "$/states/dialogs";
 import { lyricLinesAtom, selectedLinesAtom } from "$/states/main";
@@ -205,7 +206,11 @@ export const TimeStretchDialog = () => {
 					)}
 				</Dialog.Description>
 				<Flex direction="column" gap="5">
-					<Flex gap="5" align="start">
+					<Flex
+						gap="5"
+						align={IS_MOBILE ? "stretch" : "start"}
+						direction={IS_MOBILE ? "column" : "row"}
+					>
 						<Flex direction="column" style={{ flex: 1, minWidth: 0 }}>
 							<DurationField
 								label={t("timeStretchDialog.oldDuration", "Old song duration")}
@@ -248,6 +253,7 @@ export const TimeStretchDialog = () => {
 							align="center"
 							justify="center"
 							style={{ flexShrink: 0, paddingTop: "2rem" }}
+							display={IS_MOBILE ? "none" : "flex"}
 						>
 							<ArrowRightRegular style={{ width: 54, height: 54 }} />
 						</Flex>

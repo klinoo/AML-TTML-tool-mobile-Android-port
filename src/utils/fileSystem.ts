@@ -1,4 +1,6 @@
 import saveFileFromLib from "save-file";
+import { nativeBridge, sendFile } from "$/mobile/bridge";
+import { IS_MOBILE } from "$/mobile/platform";
 import { error } from "./logging";
 
 export interface SaveFileOptions {
@@ -27,6 +29,9 @@ export async function saveFile(
 	// saving did nothing at all there.
 	if (import.meta.env.TAURI_ENV_PLATFORM)
 		return saveWithNativeDialog(content, suggestedName, types);
+
+	if (IS_MOBILE && nativeBridge())
+		return sendFile(content, suggestedName || "file", "saveFile");
 
 	if ("showSaveFilePicker" in window) {
 		try {

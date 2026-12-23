@@ -22,6 +22,7 @@ import { useAtom, useSetAtom } from "jotai";
 import { useCallback, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { toast } from "react-toastify";
+import { IS_MOBILE } from "$/mobile/platform";
 import {
 	deleteProject,
 	getProjectLatestState,
@@ -320,7 +321,11 @@ export const HistoryRestoreDialog = () => {
 									</Flex>
 
 									<Card variant="surface">
-										<Flex align="center" gap="3">
+										<Flex
+											align="center"
+											gap="3"
+											wrap={IS_MOBILE ? "wrap" : "nowrap"}
+										>
 											<Box>
 												<DocumentRegular fontSize={24} />
 											</Box>

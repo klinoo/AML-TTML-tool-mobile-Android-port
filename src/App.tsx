@@ -45,6 +45,7 @@ import { ErrorBoundary } from "react-error-boundary";
 import { useTranslation } from "react-i18next";
 import { Bounce, cssTransition, ToastContainer, toast } from "react-toastify";
 import semverGt from "semver/functions/gt";
+import { IS_MOBILE } from "$/mobile/platform";
 import { DidYouKnowHints } from "$/modules/did-you-know/DidYouKnowHints";
 import {
 	googleFontFromStack,
@@ -138,6 +139,7 @@ import { attachDroppedFilePath } from "./utils/droppedFilePath.ts";
 import { listenNativeFileDrop } from "./utils/nativeFileDrop.ts";
 import { useAppUpdate } from "./utils/useAppUpdate.ts";
 
+const MobileShell = lazy(() => import("$/mobile/MobileShell"));
 const LyricLinesView = lazy(() => import("./modules/lyric-editor/components"));
 const PreviewModeSwitcher = lazy(
 	() => import("./components/PreviewModeSwitcher"),
@@ -566,10 +568,15 @@ function App() {
 			    pointer leaves its control instead of staying up while hovered. */}
 			<TooltipPrimitive.Provider delayDuration={200} disableHoverableContent>
 				{import.meta.env.TAURI_ENV_PLATFORM && <InterfaceScaleManager />}
-				<BringDataFromStableOffer />
-				<DiscordPresence />
-				<BeginnerGuide />
-				<DidYouKnowHints />
+				{!IS_MOBILE && (
+					<>
+						<BringDataFromStableOffer />
+						<DiscordPresence />
+						{/* These point at controls of the desktop layout. */}
+						<BeginnerGuide />
+						<DidYouKnowHints />
+					</>
+				)}
 				<AudioMetadataPrefill />
 				{customStyleString ? <style>{customStyleString}</style> : null}
 				<ErrorBoundary
@@ -622,75 +629,81 @@ function App() {
 						<UrbanDictionaryKeybinding />
 						<DarkThemeDetector />
 						<LogoColorStyle />
-						<Flex direction="column" height="100vh">
-							{appLayoutOrder.map((id) => {
-								if (id === "titlebar") return <TitleBar key="titlebar" />;
-								if (id === "ribbonbar")
-									// Transcribe has its own two buttons instead of a ribbon.
-									return toolMode === ToolMode.Transcribe ? null : (
-										<RibbonBar key="ribbonbar" />
-									);
-								if (id === "editor") {
-									const editorContent = (
-										<Box flexGrow="1" overflow="hidden" key="editor-content">
-											<Flex height="100%" overflow="hidden">
-												<Box flexGrow="1" minWidth="0" overflow="hidden">
-													{previewPanelVisible ? (
-														<Flex height="100%" gap="2" p="2">
-															<Box flexGrow="1" overflow="hidden">
-																<SuspensePlaceHolder key={toolMode}>
-																	<div style={editorModeViewStyle}>
-																		<LyricLinesView key={toolMode} />
-																	</div>
-																</SuspensePlaceHolder>
-															</Box>
-															<ResizablePanel>
-																<SuspensePlaceHolder key="preview-panel">
-																	<div style={{ height: "100%" }}>
-																		<PreviewModeSwitcher />
-																	</div>
-																</SuspensePlaceHolder>
-															</ResizablePanel>
-														</Flex>
-													) : toolMode === ToolMode.Transcribe ? (
-														<SuspensePlaceHolder key="transcription">
-															<TranscriptionWorkspace />
-														</SuspensePlaceHolder>
-													) : toolMode !== ToolMode.Preview ? (
-														// Mode switches swap instantly: fading the editor
-														// out and in left a blank panel and flickered.
-														<SuspensePlaceHolder key={toolMode}>
-															<div style={editorModeViewStyle}>
-																<LyricLinesView key={toolMode} />
-															</div>
-														</SuspensePlaceHolder>
-													) : (
-														<SuspensePlaceHolder key="preview-switcher">
-															<Box height="100%" p="2">
-																<PreviewModeSwitcher />
-															</Box>
-														</SuspensePlaceHolder>
-													)}
-												</Box>
-											</Flex>
-										</Box>
-									);
+						{IS_MOBILE ? (
+							<SuspensePlaceHolder>
+								<MobileShell />
+							</SuspensePlaceHolder>
+						) : (
+							<Flex direction="column" height="100vh">
+								{appLayoutOrder.map((id) => {
+									if (id === "titlebar") return <TitleBar key="titlebar" />;
+									if (id === "ribbonbar")
+										// Transcribe has its own two buttons instead of a ribbon.
+										return toolMode === ToolMode.Transcribe ? null : (
+											<RibbonBar key="ribbonbar" />
+										);
+									if (id === "editor") {
+										const editorContent = (
+											<Box flexGrow="1" overflow="hidden" key="editor-content">
+												<Flex height="100%" overflow="hidden">
+													<Box flexGrow="1" minWidth="0" overflow="hidden">
+														{previewPanelVisible ? (
+															<Flex height="100%" gap="2" p="2">
+																<Box flexGrow="1" overflow="hidden">
+																	<SuspensePlaceHolder key={toolMode}>
+																		<div style={editorModeViewStyle}>
+																			<LyricLinesView key={toolMode} />
+																		</div>
+																	</SuspensePlaceHolder>
+																</Box>
+																<ResizablePanel>
+																	<SuspensePlaceHolder key="preview-panel">
+																		<div style={{ height: "100%" }}>
+																			<PreviewModeSwitcher />
+																		</div>
+																	</SuspensePlaceHolder>
+																</ResizablePanel>
+															</Flex>
+														) : toolMode === ToolMode.Transcribe ? (
+															<SuspensePlaceHolder key="transcription">
+																<TranscriptionWorkspace />
+															</SuspensePlaceHolder>
+														) : toolMode !== ToolMode.Preview ? (
+															// Mode switches swap instantly: fading the editor
+															// out and in left a blank panel and flickered.
+															<SuspensePlaceHolder key={toolMode}>
+																<div style={editorModeViewStyle}>
+																	<LyricLinesView key={toolMode} />
+																</div>
+															</SuspensePlaceHolder>
+														) : (
+															<SuspensePlaceHolder key="preview-switcher">
+																<Box height="100%" p="2">
+																	<PreviewModeSwitcher />
+																</Box>
+															</SuspensePlaceHolder>
+														)}
+													</Box>
+												</Flex>
+											</Box>
+										);
 
-									return editorContent;
-								}
-								if (id === "audio-controls") {
-									return (
-										<Box flexShrink="0" key="audio-controls">
-											<AudioControls />
-										</Box>
-									);
-								}
-								return null;
-							})}
-							{showTouchSyncPanel && toolMode === ToolMode.Sync && (
-								<TouchSyncPanel />
-							)}
-						</Flex>
+										return editorContent;
+									}
+									if (id === "audio-controls") {
+										return (
+											<Box flexShrink="0" key="audio-controls">
+												<AudioControls />
+											</Box>
+										);
+									}
+									return null;
+								})}
+								{showTouchSyncPanel && toolMode === ToolMode.Sync && (
+									<TouchSyncPanel />
+								)}
+							</Flex>
+						)}
 						<Suspense fallback={null}>
 							<Dialogs />
 						</Suspense>

@@ -79,3 +79,24 @@
 	background-color: var(--accent-a4);
 	color: var(--accent-11);
 }
+
+/* Android app: one column that scrolls, with the lyrics on top. */
+:global(:root[data-mobile]) .body {
+	display: flex;
+	flex-direction: column;
+	overflow-y: auto;
+}
+
+:global(:root[data-mobile]) .main {
+	flex: 0 0 max(260px, 55%);
+}
+
+:global(:root[data-mobile]) .side {
+	flex: none;
+	height: auto;
+	overflow: visible;
+}
+
+:global(:root[data-mobile]) .steps {
+	display: none;
+}

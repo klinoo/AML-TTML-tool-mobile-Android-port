@@ -93,3 +93,20 @@
 		border-color: var(--amber-a8);
 	}
 }
+
+/* Android app: one column that scrolls, with the text on top. */
+:global(:root[data-mobile]) .body {
+	display: flex;
+	flex-direction: column;
+	overflow-y: auto;
+}
+
+:global(:root[data-mobile]) .main {
+	flex: 0 0 max(260px, 55%);
+}
+
+:global(:root[data-mobile]) .side {
+	flex: none;
+	height: auto;
+	overflow: visible;
+}

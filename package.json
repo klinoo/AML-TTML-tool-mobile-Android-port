@@ -7,6 +7,7 @@
 		"dev": "vite",
 		"build:tsc": "tsc -b && vite build",
 		"build": "vite build",
+		"build:mobile": "VITE_MOBILE=1 vite build --outDir dist-mobile --sourcemap false",
 		"test": "vitest run",
 		"test:all": "vitest run && pnpm run test:versioning && pnpm run test:locales",
 		"version:bump": "node scripts/bump-version.mjs",
