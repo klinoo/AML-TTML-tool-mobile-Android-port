@@ -6,7 +6,7 @@ An unofficial Android version of [Spicy Lyrics TTML Tool](https://github.com/spi
 - **What was added:** the phone interface is in `src/mobile`, and the Android project is in `android`.
 - **License:** GNU AGPL v3, the same as the original. See [LICENSE](./LICENSE).
 
-It hasn't been tested on many phones yet, so expect some rough edges.
+It hasn't been tested on a real phone yet, so expect some rough edges.
 
 The original project's README follows.
 
