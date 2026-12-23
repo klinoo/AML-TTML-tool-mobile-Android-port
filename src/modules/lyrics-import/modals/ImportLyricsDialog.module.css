@@ -1,0 +1,102 @@
+.content {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+	height: min(780px, 88vh);
+}
+
+/* The lyrics take the room; the tools sit in a quieter column beside them. */
+.body {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 288px;
+	gap: var(--space-5);
+	flex: 1;
+	min-height: 0;
+}
+
+.main {
+	min-width: 0;
+	min-height: 0;
+}
+
+.side {
+	min-height: 0;
+}
+
+/* The scroll area wraps its content in a box that grows to the widest child,
+   so one long lyric line widened the whole column past its edge. Holding the
+   box to the column lets rows wrap and truncate instead. */
+.side :global(.rt-ScrollAreaViewport) > div {
+	max-width: 100%;
+}
+
+.sideInner {
+	padding-right: var(--space-3);
+}
+
+.backButton {
+	align-self: flex-start;
+	margin-left: var(--space-1);
+}
+
+.steps {
+	display: flex;
+	align-items: center;
+	gap: var(--space-4);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	color: var(--gray-11);
+	font-size: var(--font-size-1);
+}
+
+.steps li {
+	display: flex;
+	align-items: center;
+	gap: var(--space-2);
+	white-space: nowrap;
+}
+
+.steps li[aria-current="step"] {
+	color: var(--gray-12);
+	font-weight: 500;
+}
+
+.stepNumber {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 18px;
+	height: 18px;
+	border: 1px solid var(--gray-a7);
+	border-radius: var(--sl-radius-pill, 9999px);
+	font-size: 11px;
+	font-variant-numeric: tabular-nums;
+}
+
+.steps li[aria-current="step"] .stepNumber {
+	border-color: var(--accent-9);
+	background-color: var(--accent-a4);
+	color: var(--accent-11);
+}
+
+/* Android app: one column that scrolls, with the lyrics on top. */
+:global(:root[data-mobile]) .body {
+	display: flex;
+	flex-direction: column;
+	overflow-y: auto;
+}
+
+:global(:root[data-mobile]) .main {
+	flex: 0 0 max(260px, 55%);
+}
+
+:global(:root[data-mobile]) .side {
+	flex: none;
+	height: auto;
+	overflow: visible;
+}
+
+:global(:root[data-mobile]) .steps {
+	display: none;
+}

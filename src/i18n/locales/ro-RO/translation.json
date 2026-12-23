@@ -1,0 +1,2137 @@
+{
+  "changeNotes": {
+    "viewCommits": "Vezi commit-urile pe GitHub"
+  },
+  "updatedToast": {
+    "message": "Actualizat la v{version}",
+    "seeChanges": "Vezi ce s-a schimbat",
+    "setting": "Arată ce s-a schimbat după o actualizare",
+    "settingDesc": "La prima pornire pe o versiune nouă, afișează o notificare scurtă cu un link către jurnalul de modificări."
+  },
+  "app": {
+    "error": {
+      "title": "Ups, a apărut o eroare!",
+      "description": "A apărut o eroare în TTML Tool.",
+      "checkDevTools": "Detaliile sunt în instrumentele pentru dezvoltatori.",
+      "saveLyrics": "Încearcă să salvezi versurile",
+      "tryRestart": "Încearcă să reîncarci aplicația",
+      "details": "Detaliile erorii:"
+    },
+    "update": {
+      "updateAvailable": "Actualizare disponibilă: {version}",
+      "installError": "Eroare la instalarea actualizării"
+    },
+    "empty": {
+      "title": "Niciun vers",
+      "description": "Adaugă versuri din panglica de sus sau deschide ori importă versuri din meniul Fișier."
+    },
+    "window": {
+      "minimize": "Minimizează fereastra",
+      "maximize": "Maximizează fereastra",
+      "restore": "Restabilește fereastra",
+      "close": "Închide fereastra"
+    }
+  },
+  "onlineImport": {
+    "noLyricsLabel": "Nu sunt disponibile versuri pentru această piesă."
+  },
+  "preview": {
+    "untimedLines": "{count, plural, one {# vers nu este încă sincronizat} few {# versuri nu sunt încă sincronizate} other {# de versuri nu sunt încă sincronizate}}",
+    "jumpToUntimed": "Sincronizează primul vers fără timpi"
+  },
+  "previewProblems": {
+    "count": "{count, plural, one {# cuvânt are o problemă de sincronizare} few {# cuvinte au probleme de sincronizare} other {# de cuvinte au probleme de sincronizare}}",
+    "jump": "Selectează primul",
+    "untimed": "Fără timpi într-un vers sincronizat",
+    "untimedLine": "Încă nesincronizat",
+    "endsBeforeStart": "Se termină înainte să înceapă",
+    "startsBeforeLine": "Începe înaintea versului său",
+    "endsAfterLine": "Se termină după versul său"
+  },
+  "beginnerGuide": {
+    "empty": {
+      "open": "Deschide un fișier cu versuri",
+      "start": "Pornește ghidul",
+      "import": "Importă versuri",
+      "write": "Scrie mai întâi versurile"
+    },
+    "welcome": {
+      "open": "Deschide un fișier cu versuri",
+      "title": "Creează primul tău TTML sincronizat",
+      "description": "Ghidul rămâne cu tine, deschide instrumentele potrivite și așteaptă până când fiecare sarcină necesară este cu adevărat finalizată.",
+      "own": "Ghidează-mă prin primul meu TTML",
+      "skip": "Omite deocamdată"
+    },
+    "sync": {
+      "wordProgress": "Cuvinte sincronizate: {timed} / {total}",
+      "open": "Deschide modul Sincronizare"
+    },
+    "menu": "Pornește ghidul",
+    "restore": "Arată ghidul",
+    "progress": "Pasul {current} din {total}",
+    "tuck": "Ascunde",
+    "exit": "Ieși din ghid",
+    "beforeStart": {
+      "title": "Înainte să începi:",
+      "text": "Poți adapta aspectul editorului după preferințe. Dă clic mai jos pentru a deschide setările. Încearcă aranjarea simplă sau treci la cea avansată pentru control complet.",
+      "link": "Personalizează aspectul editorului"
+    },
+    "status": {
+      "complete": "Gata. Instrumentul a detectat că acest pas este finalizat."
+    },
+    "readMore": "Ghidul complet",
+    "continue": "Continuă",
+    "review": {
+      "confirm": "Am verificat versurile"
+    },
+    "test": {
+      "open": "Deschide pașii de testare"
+    },
+    "audio": {
+      "choose": "Alege audio"
+    },
+    "songwriters": {
+      "open": "Deschide metadatele"
+    },
+    "export": {
+      "save": "Salvează TTML"
+    },
+    "genius": {
+      "title": "Creează un token de acces Genius",
+      "step1": "1. Deschide Genius API Clients și conectează-te.",
+      "step2": "2. Selectează New API Client, dă-i un nume de aplicație ușor de recunoscut și completează câmpul obligatoriu pentru site-ul aplicației.",
+      "step3": "3. Salvează clientul, apoi selectează Generate Access Token.",
+      "step4": "4. Copiază Client Access Token, nu Client ID sau Client Secret.",
+      "reuse": "Instrumentul păstrează acest token local și îl refolosește pentru importul versurilor și căutarea compozitorilor.",
+      "openPortal": "Deschide Genius API Clients",
+      "paste": "Lipește tokenul în importul Genius"
+    },
+    "finish": "Încheie ghidul",
+    "steps": {
+      "intro": {
+        "title": "Citește mai întâi ghidul complet",
+        "description": "Acest ghid integrat este un însoțitor practic al ghidului TTML complet. Citește ghidul complet pentru concepte, apoi ține acest panou deschis în timp ce le aplici în editor.",
+        "waiting": "Citește ghidul complet, apoi continuă când ești gata să începi."
+      },
+      "audio": {
+        "title": "Importă melodia",
+        "description": "Alege exact înregistrarea pentru care creezi versurile. Ghidul continuă după ce sunetul termină de încărcat.",
+        "waiting": "Folosește „Alege audio” mai jos, apoi așteaptă să se termine încărcarea."
+      },
+      "lyrics": {
+        "title": "Importă versurile",
+        "description": "Alege mai jos o sursă pentru versuri. Se deschide ecranul de import, unde comuți sus între Lipește, LRCLIB și Genius, cureți textul și îl imporți.",
+        "waiting": "Alege o sursă mai jos și importă versurile din ecranul de import."
+      },
+      "review": {
+        "title": "Verifică versurile și tipurile de vers",
+        "description": "Compară fiecare vers cu înregistrarea. Dă dublu clic pe cuvinte pentru a le corecta; selectează versuri pentru a marca vocile de fundal sau duetul. Elimină versurile goale, apoi confirmă mai jos.",
+        "waiting": "Structura este validă. Termină de citit versurile, apoi confirmă verificarea.",
+        "waitingEmptyLines": "A rămas cel puțin un vers gol. Șterge-l sau completează-l înainte de a confirma."
+      },
+      "sync": {
+        "title": "Sincronizează fiecare cuvânt",
+        "description": "Intră în modul Sincronizare, selectează primul cuvânt, apasă Space, apoi folosește F pentru început, G între cuvinte și H la pauze sau la final de vers. Fiecare cuvânt trebuie să aibă timpi valizi.",
+        "waiting": "Deschide modul Sincronizare și continuă; pasul se încheie când fiecare cuvânt relevant are un început și un sfârșit valide."
+      },
+      "songwriters": {
+        "title": "Adaugă compozitorii",
+        "description": "Deschide metadatele și folosește „Găsește compozitorii” sau scrie numele real al fiecărui compozitor. Ghidul detectează când este salvat cel puțin unul.",
+        "waiting": "Deschide metadatele și adaugă cel puțin un compozitor."
+      },
+      "export": {
+        "title": "Exportă fișierul TTML",
+        "description": "Salvează fișierul TTML finalizat. Pasul se încheie doar după ce un fișier este scris efectiv.",
+        "waiting": "Alege Salvează TTML și finalizează selectorul de fișiere."
+      },
+      "test": {
+        "title": "Testează local",
+        "description": "Încarcă fișierul salvat în Spicy Lyrics și verifică interpretarea, formatarea și sincronizarea.",
+        "waiting": "Deschide instrucțiunile de testare locală, verifică fișierul în Spicy Lyrics, apoi încheie ghidul."
+      }
+    }
+  },
+  "importLyrics": {
+    "title": "Importă versuri",
+    "description": "Lipește versurile sau caută-le online, curăță-le și importă-le.",
+    "sourceLabel": "Sursa versurilor",
+    "paste": "Lipește",
+    "textLabel": "Textul versurilor",
+    "textPlaceholder": "Lipește versurile aici, câte un vers pe rând. Antetele de secțiune precum [Chorus] stau pe un rând separat.",
+    "backToText": "Înapoi la text",
+    "showResults": "Arată rezultatele căutării",
+    "usingTrack": "Detalii din {title} de {artist}",
+    "dropTrack": "Nu folosi aceste detalii",
+    "prepareTitle": "Curățare",
+    "processHint": "Împarte cuvintele, corectează punctuația și spațiile și mută vocile din paranteze pe versuri de fundal.",
+    "splitSyllables": "Desparte în silabe",
+    "splitHint": "Marchează silabele cu separatorul de cuvinte, după setările de segmentare și despărțirile învățate. Corectează marcajele în text înainte de import.",
+    "splitDone": "Silabe marcate. Verifică-le înainte de import.",
+    "splitNothing": "Nimic de despărțit.",
+    "processNothing": "Nimic de modificat.",
+    "autoProcess": "Procesează versurile când le lipești sau le alegi",
+    "autoProcessed": "Versuri procesate.",
+    "undoProcess": "Anulează",
+    "restoreOriginal": "Restaurează textul original",
+    "sectionsTitle": "Antete de secțiune",
+    "sectionsFound": "{count, plural, one {# antet găsit} few {# antete găsite} other {# de antete găsite}}",
+    "makeSections": "Creează secțiuni",
+    "makeSectionsHint": "Fiecare antet începe o secțiune.",
+    "removeHeaders": "Elimină",
+    "removeHeadersHint": "Scoate rândurile de antet din versuri.",
+    "findSongwriters": "Adaugă compozitorii din MusicBrainz și Genius",
+    "textFormat": "Formatul textului",
+    "reviewSections": "Verifică secțiunile",
+    "reviewHint": "Corectează tipurile ghicite greșit. Poți redenumi secțiunile mai târziu dând clic pe numele lor în editor.",
+    "sectionLabel": "Numele secțiunii",
+    "sectionCategory": "Categoria secțiunii",
+    "lowConfidence": "Categorie ghicită. Verific-o.",
+    "importSuccess": "{count, plural, one {# vers importat.} few {# versuri importate.} other {# de versuri importate.}}",
+    "importFailed": "Nu am putut citi aceste versuri. Verifică textul și setările formatului textului.",
+    "stepsLabel": "Pașii importului",
+    "stepText": "Editează textul",
+    "processSteps": {
+      "advanced": "Avansat",
+      "removeInlineBrackets": "Elimină notele din rând",
+      "removeInlineBracketsHint": "Scoate [notele] din mijlocul unui rând. Rândurile de antet rămân.",
+      "backgroundVocals": "Parantezele în fundal",
+      "backgroundVocalsHint": "Mută (vocile) pe propriul vers de fundal.",
+      "capitalizeBackground": "Majusculă la fundal",
+      "capitalizeBackgroundHint": "Începe fiecare vers de fundal cu majusculă.",
+      "emDashes": "Linii de pauză",
+      "emDashesHint": "Transformă cratimele duble și izolate în linii de pauză.",
+      "splitHyphens": "Desparte cuvintele cu cratimă",
+      "splitHyphensHint": "Desparte cuvinte ca mm-hmm după cratimă.",
+      "splitCjk": "Împarte textul CJK",
+      "splitCjkHint": "Împarte japoneza în cuvinte, chineza și coreeana în caractere, iar textul unde se schimbă scrierea.",
+      "punctuationSpacing": "Aranjează punctuația",
+      "punctuationSpacingHint": "Un spațiu după virgule, niciunul înainte de punctuație, iar ghilimelele rămân lângă cuvânt.",
+      "collapseSpaces": "Unește spațiile",
+      "collapseSpacesHint": "Transformă mai multe spații la rând într-unul.",
+      "splitWords": "Desparte la spații",
+      "splitWordsHint": "Marchează fiecare spațiu ca limită de cuvânt pentru import."
+    }
+  },
+  "lyricMarkup": {
+    "section": "Secțiune: {label}",
+    "joinSyllables": "Unește silabele",
+    "toolbar": "Instrumente pentru rând",
+    "background": "Vers de fundal",
+    "duet": "Vers de duet",
+    "split": "Desparte sau unește silaba",
+    "hint": "Alt+clic între litere pentru a despărți, clic pe un punct pentru a uni. Alt+C schimbă o secțiune.",
+    "headerText": "Textul antetului",
+    "category": "Categorie",
+    "gutter": {
+      "background": "Fundal",
+      "duet": "Duet",
+      "translation": "Traducere",
+      "romanization": "Romanizare",
+      "removed": "Eliminat",
+      "dropped": "Nu se importă",
+      "missingTranslation": "Lipsește traducerea",
+      "missingRomanization": "Lipsește romanizarea"
+    },
+    "search": {
+      "label": "Caută și înlocuiește",
+      "find": "Caută",
+      "replace": "Înlocuiește cu",
+      "matchCase": "Potrivește majusculele",
+      "wholeWord": "Cuvânt întreg",
+      "regex": "Folosește un model (regex)",
+      "inSelection": "Doar în selecție",
+      "showList": "Listează toate potrivirile",
+      "listLabel": "Potriviri",
+      "rows": "Rânduri de căutat",
+      "rowsAll": "Toate rândurile",
+      "rowsLyrics": "Doar versurile",
+      "rowsTranslations": "Traduceri și romanizare",
+      "previous": "Potrivirea anterioară",
+      "next": "Potrivirea următoare",
+      "toggleReplace": "Arată înlocuirea",
+      "close": "Închide căutarea",
+      "replaceOne": "Înlocuiește",
+      "replaceAll": "Înlocuiește tot",
+      "replaceThis": "Înlocuiește această potrivire",
+      "count": "{count, plural, one {# potrivire} few {# potriviri} other {# de potriviri}}",
+      "position": "{current} din {count}",
+      "noMatches": "Nicio potrivire",
+      "replaced": "{count, plural, one {# potrivire înlocuită} few {# potriviri înlocuite} other {# de potriviri înlocuite}}",
+      "invalid": "Modelul nu este valid"
+    }
+  },
+  "copyAsText": {
+    "menu": "Copiază ca text...",
+    "title": "Copiază ca text",
+    "description": "Copiază versurile ca text simplu, pregătite pentru locul unde le lipești.",
+    "textLabel": "Text de copiat",
+    "editHint": "Dacă e nevoie, editează textul aici înainte să-l copiezi.",
+    "editedHint": "Schimbarea unei setări reface textul și renunță la modificările tale.",
+    "style": "Stil",
+    "styles": {
+      "plain": "Text simplu",
+      "genius": "Genius",
+      "custom": "Personalizat"
+    },
+    "headers": "Titluri de secțiune",
+    "sectionGaps": "Rând gol între secțiuni",
+    "voiceTags": "Cursiv și aldin pentru ceilalți soliști",
+    "background": "Voci de fundal",
+    "backgroundOptions": {
+      "inline": "După rândul lor",
+      "inlineHint": "În paranteze la finalul rândului pe care îl însoțesc",
+      "ownLine": "Pe un rând separat",
+      "ownLineHint": "În paranteze, pe un rând doar al lor",
+      "omit": "Omite"
+    },
+    "lines": "Rânduri",
+    "linesOptions": {
+      "original": "Original",
+      "translation": "Traducere",
+      "romanization": "Romanizare"
+    },
+    "linesHint": "Fiecare rând e înlocuit, ca pe o pagină de traducere Genius. Rândurile fără una rămân la fel.",
+    "keepOriginal": "Rândul original deasupra fiecăruia",
+    "copied": "Versurile au fost copiate",
+    "copyFailed": "Versurile nu au putut fi copiate"
+  },
+  "editAsText": {
+    "menuItem": "Editează ca text...",
+    "title": "Editează ca text",
+    "description": "Editează toate versurile ca text simplu. Cuvintele pe care nu le schimbi își păstrează sincronizarea.",
+    "textLabel": "Textul versurilor",
+    "toolsHint": "Procesează versurile și Desparte în silabe lucrează pe rândurile selectate sau pe tot textul când nu e nimic selectat.",
+    "nothingToProcess": "Nimic de schimbat.",
+    "summaryTitle": "Modificări",
+    "unchanged": "{count, plural, one {# rând neschimbat} few {# rânduri neschimbate} other {# de rânduri neschimbate}}",
+    "edited": "{count, plural, one {# rând editat} few {# rânduri editate} other {# de rânduri editate}}",
+    "editedHint": "Sincronizarea se păstrează acolo unde cuvintele se potrivesc.",
+    "moved": "{count, plural, one {# rând mutat} few {# rânduri mutate} other {# de rânduri mutate}}",
+    "added": "{count, plural, one {# rând adăugat} few {# rânduri adăugate} other {# de rânduri adăugate}}",
+    "removed": "{count, plural, one {# rând eliminat} few {# rânduri eliminate} other {# de rânduri eliminate}}",
+    "noChanges": "Nicio modificare încă.",
+    "droppedTimings": "{count, plural, one {# cuvânt sincronizat își pierde sincronizarea} few {# cuvinte sincronizate își pierd sincronizarea} other {# de cuvinte sincronizate își pierd sincronizarea}}",
+    "lineNumber": "Rândul {line}",
+    "more": "{count, plural, one {și încă #} few {și încă #} other {și încă #}}",
+    "help": "Cuvintele noi intră fără sincronizare. Rândurile doar mutate își păstrează sincronizarea. Aplicarea se anulează într-un singur pas.",
+    "apply": "Aplică",
+    "applied": "Text aplicat. Anularea îl readuce într-un singur pas.",
+    "failed": "Textul nu a putut fi aplicat. Verifică-l și încearcă din nou."
+  },
+  "importChooser": {
+    "options": {
+      "plainText": {
+        "title": "Lipește",
+        "description": "Lipește versurile și alege cum să fie interpretate versurile, traducerile, romanizarea și împărțirea cuvintelor."
+      },
+      "lrclib": {
+        "title": "LRCLIB",
+        "description": "Caută în LRCLIB după melodie și artist și adu versurile ca text simplu."
+      },
+      "genius": {
+        "title": "Genius",
+        "description": "Caută versuri și informații despre compozitori în Genius cu tokenul tău de acces."
+      }
+    }
+  },
+  "confirmDialog": {
+    "cancel": "Anulează",
+    "confirm": "Confirmă",
+    "delete": {
+      "title": "Ștergi „{name}”?",
+      "description": "Această acțiune nu poate fi anulată.",
+      "confirm": "Șterge"
+    },
+    "useMetadataName": {
+      "title": "Folosește numele metadatei?",
+      "description": "Folosești „{name}” ca nume de fișier?"
+    },
+    "newFile": {
+      "title": "Începi versuri noi?",
+      "description": "Ai modificări nesalvate. Dacă continui, se vor pierde. Sigur vrei să creezi un fișier nou?",
+      "descriptionLoaded": "Versurile deschise vor fi închise. Începi versuri noi?"
+    },
+    "untimedLyrics": {
+      "title": "Versuri fără timpi",
+      "description": "Unele versuri sau cuvinte nu au încă timpi. Le corectezi sau exporți oricum?",
+      "exportAnyway": "Exportă oricum",
+      "fixIt": "Corectează"
+    },
+    "syncLineTimestamps": {
+      "title": "Potrivești versurile cu timpii cuvintelor?",
+      "description": "Setează începutul și sfârșitul fiecărui vers după primul și ultimul cuvânt. Continui?"
+    },
+    "openFile": {
+      "title": "Deschizi alt fișier?",
+      "description": "Ai modificări nesalvate. Dacă continui, se vor pierde. Sigur vrei să deschizi alt fișier?"
+    },
+    "importFile": {
+      "title": "Imporți versuri noi?",
+      "description": "Ai modificări nesalvate. Dacă continui, se vor pierde. Sigur vrei să imporți versuri noi?"
+    },
+    "discardTextEdits": {
+      "title": "Renunți la modificări?",
+      "description": "Textul are modificări pe care nu le-ai aplicat. Dacă închizi acum, le pierzi.",
+      "discard": "Renunță",
+      "keepEditing": "Continuă editarea"
+    },
+    "noSongwriter": {
+      "description": "Melodia nu are compozitori. Salvezi oricum?"
+    },
+    "newProject": {
+      "title": "Creezi un proiect nou?",
+      "description": "Ai modificări nesalvate. Dacă continui, acestea se vor pierde. Sigur vrei să creezi un proiect nou?"
+    }
+  },
+  "logoColor": {
+    "title": "Culoarea logoului",
+    "description": "Alege o culoare pentru logo în bara de titlu și pe ecranul de bun venit al ghidului.",
+    "descriptionDesktop": "Alege o culoare pentru pictograma ferestrei și a barei de activități și, pe Windows, pentru comenzile rapide de pe desktop și din meniul Start.",
+    "colorLabel": "Culoare",
+    "customLabel": "Culoare personalizată pentru logo",
+    "designNote": "Logoul apare doar cu designul Spicy Lyrics activat.",
+    "presets": {
+      "default": "Implicit",
+      "defaultDesc": "Culoarea proprie a designului",
+      "lilac": "Liliachiu",
+      "lilacDesc": "Din logoul v3",
+      "purple": "Mov",
+      "purpleDesc": "Din logoul multicolor",
+      "red": "Roșu",
+      "redDesc": "Din logoul v0.9",
+      "gold": "Auriu",
+      "green": "Verde",
+      "blue": "Albastru",
+      "white": "Alb",
+      "custom": "Personalizat",
+      "customDesc": "Alege orice culoare"
+    }
+  },
+  "common": {
+    "close": "Închide",
+    "autoDetect": "Detectare automată",
+    "about": "Despre",
+    "cancel": "Anulează",
+    "save": "Salvează",
+    "search": "Caută",
+    "success": "Restaurare reușită",
+    "error": "Date corupte sau pierdute",
+    "apply": "Aplică",
+    "confirm": "Confirmă",
+    "back": "Înapoi",
+    "deleteSuccess": "Ștergere reușită",
+    "time": "Timp",
+    "restore": "Restaurează",
+    "loading": "Se încarcă...",
+    "remove": "Elimină",
+    "clickToSet": "Dă clic pentru a seta ",
+    "move": "Mută",
+    "copy": "Copiază",
+    "reset": "Resetează",
+    "preview": "Previzualizare"
+  },
+  "dialog": {
+    "openFilesIgnored": "{count, plural, one {# fișier a fost omis} few {# fișiere au fost omise} other {# de fișiere au fost omise}}: deschide câte un fișier cu versuri și un fișier audio odată.",
+    "createProjectPrompt": {
+      "title": "Creezi un proiect?",
+      "description": "Păstrează sunetul și versurile împreună într-un folder de proiect.",
+      "ignore": "Ignoră",
+      "create": "Creează folder",
+      "link": "Păstrează fișierele la loc",
+      "linkDescription": "Sau păstrează fișierele acolo unde sunt: proiectul reține doar locațiile lor și doar salvarea explicită rescrie fișierul TTML original."
+    },
+    "linkProject": {
+      "audioTitle": "Selectează fișierul audio pe care l-ai încărcat",
+      "lyricTitle": "Alege fișierul TTML în care proiectul va salva versurile"
+    },
+    "createProject": {
+      "parentTitle": "Alege unde să fie creat folderul proiectului",
+      "title": "Selectează sau creează un folder pentru noul proiect"
+    },
+    "openProject": {
+      "title": "Selectează folderul proiectului"
+    },
+    "saveProject": {
+      "title": "Selectează sau creează un folder de proiect"
+    },
+    "openWorkspace": {
+      "title": "Selectează un folder de spațiu de lucru care conține proiecte"
+    }
+  },
+  "commandPalette": {
+    "title": "Paleta de comenzi",
+    "placeholder": "Caută comenzi și setări",
+    "noResults": "Nu există comenzi sau setări care se potrivesc",
+    "settingTag": "Preferințe",
+    "hint": "Săgețile mută selecția, Enter rulează, Esc închide",
+    "notRunnable": "Comanda nu a putut fi rulată. Atribuie-i o scurtătură în Preferințe și încearcă din nou.",
+    "menu": "Paleta de comenzi...",
+    "shortcut": "Vizualizare - Deschide paleta de comenzi",
+    "shortcutAlternate": "Vizualizare - Deschide paleta de comenzi (scurtătură alternativă)"
+  },
+  "projectsDialog": {
+    "title": "Proiecte",
+    "tabProject": "Proiect",
+    "tabRecent": "Recente",
+    "tabWorkspace": "Spațiul de lucru",
+    "tabLinked": "Asociate",
+    "linkedHint": "Proiecte care păstrează fișierele TTML și audio în folderele originale. Creează unul alegând Păstrează fișierele la loc când aplicația îți propune să creezi un proiect.",
+    "noLinked": "Încă nu există proiecte asociate",
+    "createNew": "Proiect nou",
+    "folderBadge": "Folder de proiect",
+    "linkedBadge": "Fișiere asociate",
+    "openFolder": "Deschide folderul",
+    "openLinkedFolder": "Deschide folderul proiectelor",
+    "save": "Salvează",
+    "browse": "Răsfoiește...",
+    "loading": "Se încarcă...",
+    "noRecent": "Fără proiecte recente",
+    "noProject": "În prezent, niciun proiect nu este deschis",
+    "noMatches": "Niciun proiect nu corespunde căutării tale",
+    "searchPlaceholder": "Caută după nume sau locație",
+    "removeLinkTitle": "Elimini proiectul asociat?",
+    "removeLinkDescription": "Intrarea proiectului este eliminată din aplicație. TTML și fișierele audio nu sunt șterse.",
+    "showBackup": "Arată locația copiei de siguranță"
+  },
+  "projectBrowser": {
+    "fileMissing": "{file} (lipsește)",
+    "noAudio": "Fără sunet",
+    "noLyric": "Fără versuri"
+  },
+  "workspace": {
+    "empty": "Nu s-au găsit proiecte. Selectează un folder al spațiului de lucru pentru scanare.",
+    "foundCount": "{count, plural, one {# proiect găsit} few {# proiecte găsite} other {# de proiecte găsite}}",
+    "importable": "Importabil",
+    "scanning": "Se scanează...",
+    "selectFolder": "Selectează folderul spațiului de lucru…",
+    "unknown": "Necunoscut",
+    "noProjectsFound": "Nu s-au găsit proiecte în acest folder",
+    "projectsFound": "{count, plural, one {# proiect găsit} few {# proiecte găsite} other {# de proiecte găsite}}",
+    "scanFailed": "Folderul spațiului de lucru nu a putut fi scanat"
+  },
+  "ribbonBar": {
+    "advancedTooltip": "Se aplică panglicilor Editare, Sincronizare și Previzualizare.",
+    "tooltips": {
+      "newLyricLine": "Adaugă un vers gol la finalul versurilor.",
+      "bgLyric": "Marchează versurile selectate ca voce de fundal.",
+      "duetLyric": "Marchează versurile selectate ca fiind cântate de al doilea cântăreț.",
+      "ignoreSync": "Tastele de sincronizare sar peste versurile selectate, așa că nu le sincronizezi."
+    },
+    "editMode": {
+      "multipleValues": "Valori multiple",
+      "duration": "Durată",
+      "showTranslation": "Arată linia de traducere",
+      "showRomanization": "Arată linia de romanizare",
+      "showWordRomanizationInput": "Arată romanizarea fiecărui cuvânt",
+      "romanization": {
+        "section": "Romanizare",
+        "ja": "Japoneză (Romaji)",
+        "zh": "Chineză (Pinyin)",
+        "yue": "Cantoneză (Jyutping)",
+        "ko": "Coreeană (romanizare revizuită)"
+      },
+      "new": "Nou",
+      "lyricLine": "Vers",
+      "lineTiming": "Timpii versului",
+      "startTime": "Timp de început",
+      "endTime": "Timp de sfârșit",
+      "lineProperties": "Proprietățile versului",
+      "bgLyric": "Voce de fundal",
+      "duetLyric": "Voce de duet",
+      "ignoreSync": "Omite la sincronizare",
+      "wordTiming": "Timpii cuvântului",
+      "wordProperties": "Proprietățile cuvântului",
+      "wordContent": "Conținutul cuvântului",
+      "romanWord": "Romanizarea cuvântului",
+      "secondaryContent": "Conținut secundar",
+      "translatedLyric": "Traducere",
+      "romanLyric": "Romanizare",
+      "auxiliaryLineDisplay": "Afișarea liniilor auxiliare",
+      "previewPanel": "Panou de previzualizare",
+      "playbackTracking": "Urmărire",
+      "autoScroll": "Defilare automată",
+      "highlightActiveLine": "Evidențiază versul"
+    },
+    "previewMode": {
+      "mode": "Mod",
+      "standard": "Standard",
+      "timing": "Timpi",
+      "spicy": "Spicy Lyrics",
+      "simpleLyrics": "Versuri simple",
+      "background": "Fundal",
+      "backgroundAnimated": "Animat",
+      "backgroundColor": "Culoare",
+      "backgroundStatic": "Static",
+      "lyrics": "Versuri",
+      "showTranslation": "Arată traducerea",
+      "showRoman": "Arată romanizarea",
+      "fadeWidth": "Lățime estompare",
+      "instantFade": "Estompare instantanee",
+      "showFps": "Afișează FPS",
+      "autoScroll": "Defilare automată"
+    },
+    "syncMode": {
+      "syncAdjustment": "Decalaje",
+      "timeOffset": "Decalaj de sincronizare",
+      "commitOffset": "Decalajul tastei Următorul",
+      "assistSettings": "Ajutoare de sincronizare",
+      "touchSyncPanel": "Panou de sincronizare tactilă",
+      "bgLyricSync": "Versurile vocilor de fundal",
+      "bgSyncInline": "Cu versul principal",
+      "bgSyncInlineDesc": "Sincronizezi fiecare vers al vocilor de fundal imediat după versul principal.",
+      "bgSyncSeparate": "Omite la sincronizare",
+      "bgSyncSeparateDesc": "G și H rămân pe versurile principale. Dă clic pe un vers al vocilor de fundal pentru a le sincroniza separat.",
+      "doubleClickEdit": "Editarea cuvintelor prin dublu clic",
+      "displayOptions": "Opțiuni de afișare",
+      "showTimestamps": "Arată marcajele temporale",
+      "highlightActiveWord": "Evidențiază cuvântul activ",
+      "highlightErrors": "Evidențiază erorile",
+      "showPerWordRomanization": "Arată romanizarea fiecărui cuvânt",
+      "startSync": "Începe",
+      "continuousSync": "Următorul",
+      "endSync": "Încheie",
+      "playbackTracking": "Urmărire",
+      "autoScroll": "Defilare automată",
+      "highlightActiveLine": "Evidențiază versul",
+      "spectrogramHoverSync": "Sincronizează la poziția mouse-ului"
+    },
+    "loading": "Se încarcă panoul...",
+    "advanced": "Avansat"
+  },
+  "settings": {
+    "common": {
+      "highlightActiveLineDesc": "Evidențiază versul redat în modul selectat.",
+      "playbackSettingsMode": "Comportament de redare pentru",
+      "playbackSettingsModeDesc": "Derularea automată și poziția între file se setează separat pentru Editare și Sincronizare. Alege pe care o modifici.",
+      "editMode": "Editare",
+      "timeMode": "Sincronizare",
+      "enabled": "Activat",
+      "disabled": "Dezactivat",
+      "advancedRibbonControls": "Afișează controalele avansate din panglică",
+      "language": "Limba interfeței",
+      "languageDesc": "Selectează limba interfeței",
+      "compactBGInSync": "Versuri de fundal compacte în Sincronizare",
+      "compactBGInSyncDesc": "Reduce spațiul vertical al versurilor vocilor de fundal în timpul sincronizării.",
+      "syncJudgeMode": "Momentul apăsării",
+      "syncJudgeModeDesc": "Momentul apăsării folosit ca marcaj temporal. Implicit: La apăsare.",
+      "syncJudgeModeOptions": {
+        "firstKeyDown": "La apăsare",
+        "lastKeyUp": "La eliberare",
+        "middleKey": "La jumătatea dintre apăsare și eliberare",
+        "firstKeyDownLegacy": "La apăsare (vechi)"
+      },
+      "keyBindingTrigger": "Declanșează scurtăturile la",
+      "keyBindingTriggerDesc": "Determină dacă scurtăturile sunt declanşate atunci când o tasta este apăsată sau eliberată.",
+      "keyBindingTriggerOptions": {
+        "keyDown": "Apăsarea tastei",
+        "keyUp": "Eliberarea tastei"
+      },
+      "syncTimeOffset": "Decalaj de sincronizare (ms)",
+      "syncTimeOffsetDesc": "Deplasează fiecare marcaj temporal înregistrat cu această valoare pentru a compensa întârzierea sunetului sau a comenzilor.",
+      "syncCommitOffset": "Decalajul tastei Următorul (ms)",
+      "syncCommitOffsetDesc": "Decalaj suplimentar doar pentru Următorul (implicit G), dacă apeși mereu prea devreme sau prea târziu.",
+      "smartLastWord": "Ultimul cuvânt: doar sfârșitul",
+      "smartLastWordDesc": "La ultimul cuvânt al unui vers, apăsarea setează doar sfârșitul, fără să înceapă primul cuvânt al versului următor.",
+      "syncTabPosition": "Sincronizează poziția între file",
+      "syncTabPositionDesc": "Menține redarea și centrează versul activ când treci între Editare, Sincronizare și Previzualizare.",
+      "volume": "Volumul muzicii",
+      "playbackRate": "Viteză de redare",
+      "scrubAudio": "Auzi sunetul când tragi",
+      "scrubAudioDesc": "Redă melodia de sub capul de redare în timp ce îl tragi în bara audio sau în spectrogramă. Urmează Păstrează înălțimea sunetului.",
+      "autosave": {
+        "enable": "Activează salvarea automată",
+        "enableDesc": "Salvează versurile la câteva secunde după fiecare modificare și păstrează versiuni pe care le poți restaura din meniul Fișier.",
+        "interval": "Salvează la fiecare (minute)",
+        "intervalDesc": "Timpul minim între versiuni. Ultimele modificări sunt salvate oricum după fiecare editare.",
+        "limit": "Versiuni de păstrat",
+        "limitDesc": "Câte versiuni se păstrează pentru fiecare melodie. Cele mai vechi se șterg primele.",
+        "restoreAutomatically": "Restaurează automat munca nesalvată",
+        "restoreAutomaticallyDesc": "Sari peste întrebare la pornire și redeschide ce aveai la ultima închidere cu modificări nesalvate."
+      },
+      "customBackgroundDesc": "Alege o imagine pentru a fi folosită ca fundal.",
+      "customBackgroundPick": "Alege o imagine",
+      "customBackgroundClear": "Golește",
+      "customBackgroundOpacity": "Opacitate",
+      "customBackgroundOpacityWarning": "Dacă această valoare este prea mare, conținutul paginii poate fi greu de citit.",
+      "customBackgroundMask": "Mască",
+      "customBackgroundBlur": "Rază estompare",
+      "customBackgroundBrightness": "Luminozitate",
+      "customBackgroundEnabled": "Fundal aplicat",
+      "discordRichPresence": "Discord Rich Presence",
+      "discordRichPresenceDesc": "Partajează detalii personalizabile despre proiect și redare cu aplicația desktop Discord.",
+      "discordCustomize": "Personalizează starea și inactivitatea",
+      "discordTemplates": "Șabloane de stare",
+      "discordTemplateHelp": "Folosește {{variables}} și pune textul opțional între [[paranteze drepte duble]].",
+      "discordDetails": "Detalii",
+      "discordState": "Stare",
+      "discordSearchVariables": "Caută variabile…",
+      "discordPlaybackTimeline": "Cronologie de redare",
+      "discordProjectElapsed": "Cronometru pentru timpul petrecut în proiect",
+      "discordRepositoryButton": "Buton pentru repository",
+      "discordStatusBadge": "Insignă de stare redare/pauză",
+      "discordIdleTimeout": "Inactiv după",
+      "discordIdlePrivacy": "Starea inactivă ascunde detaliile proiectului, butoanele, insignele și cronometrele.",
+      "normalizeApostrophesOnImport": "Normalizează apostrofurile",
+      "normalizeApostrophesOnImportDesc": "Convertește apostrofurile tipografice și alte caractere asemănătoare la import și export.",
+      "normalizeCyrillicEsOnImport": "Corectează Е/е chirilice în cuvintele cu alfabet latin",
+      "normalizeCyrillicEsOnImportDesc": "Corectează caracterele chirilice care arată ca literele latine la import și export.",
+      "allowConsecutiveBackgroundLines": "Permite voci de fundal consecutive și independente",
+      "allowConsecutiveBackgroundLinesDesc": "Exportă împreună vocile de fundal consecutive și păstrează vocile de fundal independente pentru compatibilitatea cu Spicy Lyrics. Alte playere s-ar putea să nu suporte această structură.",
+      "spectrogramHoverSync": "Sincronizează la poziția mouse-ului",
+      "spectrogramHoverSyncDesc": "Când cursorul este deasupra spectrogramei în modul de sincronizare, tastele de declanșare (F, G, H) înregistrează momentul de sub cursor în locul timpului de redare.",
+      "syncWordWrap": "Cuvinte pe mai multe rânduri în Sincronizare",
+      "syncWordWrapDesc": "Așază cardurile cuvintelor pe mai multe rânduri în Sincronizare, în loc de derulare laterală.",
+      "syncAutoScroll": "Derulare automată la versul activ în timpul redării",
+      "syncAutoScrollDesc": "Derulează automat editorul pentru a urmări versul activ în timpul redării.",
+      "syncFocusMainLine": "Urmărește versul principal în timpul redării",
+      "syncFocusMainLineDesc": "În timpul redării, urmărește versul principal și ignoră vocile de fundal, dacă nu este redat doar fundalul.",
+      "highlightActiveLine": "Evidențiază versul activ în timpul redării"
+    },
+    "about": {
+      "update": "Actualizare",
+      "newVersion": "Versiune nouă",
+      "checkForUpdates": "Caută actualizări",
+      "checking": "Se caută actualizări...",
+      "upToDate": "Ai cea mai nouă versiune",
+      "checkFailed": "Nu s-a putut căuta actualizări. Verifică conexiunea și încearcă din nou",
+      "updateNow": "Actualizează acum",
+      "downloading": "Se descarcă actualizarea…",
+      "ready": "Actualizarea este gata. Repornește aplicația pentru a o aplica.",
+      "restart": "Repornește",
+      "betaUpdates": "Actualizări beta",
+      "betaUpdatesDescription": "Primește versiunile noi cu câteva zile mai devreme ca să le încerci și să raportezi probleme. Dacă dezactivezi, îți păstrezi versiunea până când următoarea versiune stabilă e mai nouă.",
+      "downloadUpdateHint": "Această copie nu se poate actualiza singură. Descarcă versiunea nouă pentru sistemul tău de pe pagina versiunii.",
+      "openDownloadPage": "Deschide pagina de descărcare",
+      "aurUpdateHint": "Această copie a fost compilată din AUR, așa că actualizeaz-o cu asistentul tău AUR.",
+      "readOnlyUpdateHint": "macOS rulează această copie dintr-o locație doar pentru citire, cum ar fi imaginea de disc, așa că nu se poate actualiza singură. În Finder, mută aplicația în dosarul Aplicații și deschide-o de acolo.",
+      "installFailed": "Actualizarea nu a putut fi instalată. Încearcă din nou sau descarc-o de pe pagina versiunii.",
+      "retryUpdate": "Încearcă din nou",
+      "websiteUpdate": "Actualizare site",
+      "websiteUpdateDescription": "Reîncarcă site-ul pentru a obține ultima versiune.",
+      "forceRefresh": "Forțează reîncărcarea",
+      "clearWebsiteCache": "Șterge datele site-ului din cache",
+      "clearWebsiteCacheTitle": "Ștergi datele site-ului din cache?",
+      "clearWebsiteCacheDescription": "Elimină fișierele offline ale site-ului și reîncarcă pagina. Proiectele și preferințele tale salvate nu vor fi șterse."
+    },
+    "appearance": {
+      "mode": {
+        "none": "Niciunul",
+        "image": "Imagine",
+        "gradient": "Gradient"
+      },
+      "design": {
+        "legacyDarkThemeNote": "Nu are efect cât timp designul Spicy Lyrics este activat."
+      },
+      "effects": {
+        "title": "Efecte vizuale",
+        "description": "Ușor elimină estomparea, strălucirile, animațiile dialogurilor și fundalul animat al previzualizării, ca aplicația să rămână fluidă acolo unde sunt desenate încet. Dezactivează și estomparea sticlei.",
+        "auto": "Automat",
+        "full": "Complet",
+        "lite": "Ușor",
+        "autoLite": "Se folosește Ușor, pentru că Linux desenează lent aceste efecte.",
+        "autoFull": "Se folosește Complet."
+      },
+      "presets": {
+        "missingBackground": "Imaginea de fundal a acestei presetări nu este disponibilă pe acest dispozitiv. Imaginea curentă a fost păstrată.",
+        "save": "Salvează aspectul curent",
+        "delete": "Șterge presetarea"
+      },
+      "useCustomAccent": "Culoare personalizată de accent",
+      "useSystemAccent": "Urmează culoarea de accent a sistemului",
+      "glassBlur": "Intensitatea efectului de sticlă",
+      "glassBlurDesc": "Reglează estomparea fundalului elementelor cu efect de sticlă.",
+      "glassNeedsBackground": "Necesită un fundal personalizat",
+      "glassLite": "Dezactivat cât timp efectele vizuale sunt pe Ușor",
+      "groups": {
+        "look": "Aspect",
+        "fineTune": "Reglaj fin",
+        "fineTuneDesc": "Culori și dimensiuni pentru fiecare parte a aplicației",
+        "text": "Text",
+        "editor": "Editor",
+        "playback": "Redare",
+        "window": "Fereastră",
+        "resetFineTune": "Resetează reglajul fin",
+        "accent": "Culoare de accent",
+        "more": "Mai multe"
+      },
+      "swatch": {
+        "default": "Implicit",
+        "hex": "Culoare hex"
+      },
+      "fontPicker": {
+        "default": "Implicit",
+        "sans": "Sans de sistem",
+        "serif": "Serif de sistem",
+        "mono": "Mono de sistem",
+        "search": "Caută sau scrie numele unui font...",
+        "empty": "Niciun font nu se potrivește",
+        "useTyped": "Folosește „{name}”",
+        "removeImport": "Elimină fontul importat"
+      },
+      "looks": {
+        "classic": "Clasic",
+        "followsSystem": "Urmează sistemul",
+        "custom": "Personalizat",
+        "yours": "Ale tale",
+        "namePlaceholder": "Nume",
+        "options": "Opțiuni pentru {name}",
+        "applied": "{name} aplicat"
+      },
+      "accentNames": {
+        "red": "Roșu",
+        "orange": "Portocaliu",
+        "amber": "Chihlimbar",
+        "grass": "Verde",
+        "teal": "Turcoaz",
+        "blue": "Albastru",
+        "indigo": "Indigo",
+        "violet": "Violet",
+        "pink": "Roz",
+        "gray": "Gri"
+      },
+      "background": "Fundal",
+      "addGradientColor": "Adaugă culoare",
+      "gradientPresets": "Presetări",
+      "gradientColors": "Culori",
+      "gradientColor": "Culoarea {n}",
+      "gradientType": "Tip de gradient",
+      "type": {
+        "linear": "Liniar",
+        "radial": "Radial",
+        "conic": "Conic"
+      },
+      "gradientOpacity": "Opacitatea gradientului",
+      "gradientSize": "Scara gradientului",
+      "gradientCenterX": "Centru X (orizontal)",
+      "gradientCenterY": "Centru Y (vertical)",
+      "gradientAngle": "Unghi",
+      "font": "Fontul aplicației",
+      "advanced": {
+        "resetToDefault": "Resetează la valoarea implicită",
+        "primaryText": "Culoare primară a textului",
+        "secondaryText": "Culoare text secundară",
+        "titlebarBackground": "Fundalul barei de titlu",
+        "editorCanvas": "Zona editorului",
+        "activeLineHighlight": "Evidențierea versului activ",
+        "lineHoverEffect": "Efectul versului sub mouse",
+        "selectionHighlight": "Evidențierea selecției",
+        "chipBorderRadius": "Rotunjirea cardurilor",
+        "chipSpacing": "Spațiu între carduri",
+        "chipPaddingVertical": "Spațiu interior vertical",
+        "chipPaddingHorizontal": "Spațiu interior orizontal",
+        "legacySpaceLabels": "Etichete vechi pentru spații",
+        "legacySpaceLabelsDesc": "Arată „Spațiu ×N” în loc de celule goale compacte.",
+        "audioBarColor": "Culoarea barei audio",
+        "audioBarText": "Text bară audio",
+        "waveformInactive": "Forma de undă inactivă",
+        "waveformProgress": "Progresul formei de undă",
+        "legacyDarkTheme": "Tema clasică întunecată",
+        "legacyDarkThemeDesc": "Folosește paleta întunecată cu tonuri mai deschise, anterioară reproiectării Intonated Black.",
+        "scrollbarThumb": "Cursorul barei de derulare",
+        "globalBorderRadius": "Rază globală a colțurilor",
+        "globalBorderWidth": "Grosime globală a marginilor",
+        "shadowIntensity": "Intensitatea umbrelor",
+        "romanizationText": "Textul romanizării",
+        "translationText": "Textul traducerii",
+        "geniusHeaderColor": "Culoarea antetelor Genius"
+      },
+      "layout": {
+        "title": "Aspect aplicație",
+        "orderDesc": "Trage pentru a reordona elementele. Unele poziții au restricții.",
+        "titlebar": "Bara de titlu",
+        "ribbonbar": "Bara de instrumente (panglică)",
+        "editor": "Zona principală a editorului",
+        "audio": "Comenzi audio"
+      },
+      "fontImportSuccess": "Font importat cu succes!",
+      "fontImportFailed": "Fontul nu a putut fi importat",
+      "fontWeight": "Grosimea fontului",
+      "weight": {
+        "regular": "Normal",
+        "bold": "Aldin"
+      },
+      "fontStyle": "Stil font",
+      "style": {
+        "normal": "Normal",
+        "italic": "Cursiv"
+      },
+      "importFont": "Importă fișierul font",
+      "customFontActive": "Font local personalizat",
+      "defaultFonts": "Grupuri de fonturi standard",
+      "systemFonts": "Fonturi de sistem",
+      "googleFonts": "Biblioteca Google Fonts",
+      "interfaceScale": "Scara interfeței",
+      "interfaceScaleDesc": "Alege o scară, apoi aplic-o. Poți folosi și Ctrl/Cmd +, - sau 0.",
+      "resetTitle": "Resetează tema",
+      "resetDesc": "Readuce toate culorile, fundalurile, degradeurile și personalizările la tema implicită.",
+      "resetTheme": "Resetează tema la valorile implicite"
+    },
+    "group": {
+      "display": "Afişare",
+      "timing": "Sincronizare",
+      "playback": "Redare",
+      "autosave": "Salvare automată",
+      "previewControls": "Previzualizare",
+      "import": "Import și export",
+      "syncWordWrap": "Modul Sincronizare",
+      "privacy": "Confidențialitate",
+      "projects": "Proiecte",
+      "editModeDisplay": "Mod editare",
+      "timeModeDisplay": "Afișare în modul Sincronizare",
+      "syncAids": "Ajutoare pentru sincronizare",
+      "previewPerformance": "Performanța previzualizării"
+    },
+    "assistant": {
+      "manualTimestampEdit": "Editare manuală a marcajelor temporale",
+      "manualTimestampEditDesc": "Dă clic pe un marcaj temporal în Sincronizare pentru a introduce o nouă valoare.",
+      "visualizeTimestampUpdate": "Evidențiază actualizările marcajelor temporale",
+      "visualizeTimestampUpdateDesc": "Face un marcaj temporal să clipească scurt când o scurtătură îl modifică.",
+      "highlightErrors": "Evidențiază erorile de sincronizare",
+      "highlightErrorsDesc": "Marchează cuvintele al căror început este după sfârșit."
+    },
+    "audio": {
+      "equalizer": "Egalizator audio",
+      "eqDescription": "Amplifică sau redu intervale de frecvență pentru a auzi mai bine vocile. Fișierul TTML nu este modificat.",
+      "preset": "Presetări",
+      "standardPresets": "Standard",
+      "presets": {
+        "custom": "Manual"
+      },
+      "customPresets": "Personalizat",
+      "reset": "Resetează",
+      "newPresetName": "Nume nou de presetare",
+      "save": "Salvează presetarea"
+    },
+    "backup": {
+      "category": {
+        "settings": "Setări",
+        "keybindings": "Scurtături",
+        "assets": "Resurse de aspect",
+        "projects": "Proiecte și istoric",
+        "apiKeys": "Chei API"
+      },
+      "hint": {
+        "settings": "{count, plural, one {# valoare stocată} few {# valori stocate} other {# de valori stocate}}",
+        "keybindings": "{count, plural, one {# scurtătură} few {# scurtături} other {# de scurtături}}",
+        "assetsNone": "Nicio resursă personalizată",
+        "presetsCount": "{count, plural, one {# presetare} few {# presetări} other {# de presetări}}",
+        "backgroundSet": "Fundal personalizat",
+        "fontSet": "Font personalizat",
+        "projects": "{count, plural, one {# proiect} few {# proiecte} other {# de proiecte}}",
+        "apiKeys": "{count, plural, one {# cheie} few {# chei} other {# de chei}}"
+      },
+      "exportSuccess": "Backup exportat",
+      "exportFailed": "Nu s-a putut exporta backupul",
+      "newerVersion": "Această copie de rezervă a fost creată de o versiune mai nouă a aplicației",
+      "invalidFile": "Fișier de rezervă invalid sau corupt",
+      "importSuccess": "Backup importat, se reîncarcă...",
+      "importFailed": "Nu s-a putut importa copia de siguranță. Unele date pot fi deja aplicate parțial.",
+      "exportTitle": "Export",
+      "exportDesc": "Salvează setările și datele într-un fișier pe care îl poți restaura mai târziu sau muta pe alt dispozitiv.",
+      "exportButton": "Exportă copia de siguranță",
+      "previewLoading": "Se încarcă previzualizarea...",
+      "previewCategoryEmpty": "Nimic de exportat în această categorie",
+      "previewMore": "încă {count}",
+      "previewTotal": "Dimensiunea totală estimată",
+      "previewPresetPrefix": "Presetare",
+      "previewFontPrefix": "Font personalizat",
+      "previewVersions": "{count, plural, one {# versiune} few {# versiuni} other {# de versiuni}}",
+      "apiKeysWarning": "Cheile API sunt salvate ca text simplu în fișierul de rezervă. Păstrează-l privat.",
+      "importTitle": "Importă",
+      "importDesc": "Restaurează setările și datele dintr-o copie de siguranță. Valorile existente vor fi înlocuite.",
+      "importButton": "Alege copia de siguranță…",
+      "confirmTitle": "Confirmă importul",
+      "exportedAt": "Exportat",
+      "confirmReplaceWarning": "Valorile importate le vor înlocui pe cele actuale. Aplicația se va reîncărca după importare.",
+      "cancelButton": "Anulează",
+      "applyButton": "Importă și reîncarcă"
+    },
+    "spectrogram": {
+      "palette": "Paletă de culori",
+      "paletteCustom": "Personalizată",
+      "gradientEditorDesc": "Poziția 0,0 reprezintă sunetul cel mai slab, iar 1,0 pe cel mai puternic. Culorile mai luminoase la pozițiile înalte sunt de obicei mai lizibile.",
+      "addStop": "Adaugă un punct de culoare",
+      "stopPosition": "Poziția opririi"
+    },
+    "preview": {
+      "vsync": "Previzualizare fluidă (fiecare cadru)"
+    },
+    "files": {
+      "folderProjects": "Proiecte în foldere",
+      "folderProjectsDesc": "Deschide, salvează și organizează versurile ca foldere de proiect cu un manifest project.json.",
+      "folderProjectsAutosave": "Salvează fișierul proiectului la salvarea automată",
+      "folderProjectsAutosaveDesc": "Scrie pe disc fișierul cu versuri al proiectului deschis la fiecare salvare automată."
+    },
+    "workflow": {
+      "advancedRibbonControlsDesc": "Afișează mai multe comenzi în panglică.",
+      "showTranslationDesc": "Arată un câmp de traducere sub fiecare vers.",
+      "showRomanizationDesc": "Arată un câmp de romanizare sub fiecare vers.",
+      "showWordRomanizationInputDesc": "Afișează un câmp de romanizare pe fiecare cuvânt.",
+      "showTimestampsDesc": "Afișează timpul de început și de sfârșit pe fiecare cuvânt.",
+      "highlightActiveWordDesc": "Evidențiază cuvântul care se redă acum.",
+      "showPerWordRomanizationDesc": "Afișează romanizarea fiecărui cuvânt sub el.",
+      "previewPanelDesc": "Arată o previzualizare în timp real a versurilor lângă lista de cuvinte.",
+      "bgLyricSyncDesc": "Cum tratează G și H versurile vocilor de fundal la sincronizare.",
+      "doubleClickEditDesc": "Fă dublu clic pe un cuvânt pentru a-i corecta textul în timpul sincronizării.",
+      "touchSyncPanelDesc": "Arată butoanele Începe, Următorul și Încheie pentru ecrane tactile.",
+      "previewShowTranslationDesc": "Afișează rândurile de traducere în previzualizare.",
+      "previewShowRomanDesc": "Afișează romanizarea în previzualizare.",
+      "simpleLyricsDesc": "Imită modul Simple Lyrics din Spicy Lyrics, cu animații mai calme ale cuvintelor.",
+      "instantFadeDesc": "Elimină evidențierea unui cuvânt imediat ce se termină, în loc să o estompeze lent.",
+      "timingOverviewAutoScrollDesc": "Vederea de ansamblu a timpilor urmărește cursorul de redare.",
+      "vsyncDesc": "Actualizează previzualizările Standard și Toxi la fiecare cadru în loc de aproximativ 30 de ori pe secundă. Mai fluid, dar folosește mai mult procesorul.",
+      "showFpsDesc": "Afișează un contor de cadre pe secundă pe previzualizare.",
+      "previewModeDesc": "Alege ce previzualizare afișează fila Previzualizare.",
+      "spicyBackgroundDesc": "Ce se afișează în spatele previzualizării Spicy.",
+      "fadeWidthDesc": "Cât de moale este marginea evidențierii când un cuvânt se umple în previzualizările Standard și Toxi.",
+      "spicyPreviewOffset": "Decalajul previzualizării Spicy",
+      "spicyPreviewOffsetDesc": "Milisecundele cu care previzualizarea Spicy merge înaintea sunetului. Extensia Spicy Lyrics merge cu circa 100 ms înainte, deci 100 face previzualizarea să arate la fel."
+    }
+  },
+  "timingOverview": {
+    "start": "Început",
+    "end": "Sfârșit",
+    "duration": "Durată",
+    "romanization": "Romanizare",
+    "backgroundVocal": "Fundal",
+    "title": "Vedere tehnică a timpilor",
+    "lines": "Versuri",
+    "words": "Cuvinte",
+    "lyricsAndTimings": "Versuri și timpii cuvintelor",
+    "autoScroll": "Defilare automată",
+    "order": "Ordine",
+    "orderChronological": "Cronologic",
+    "orderTextual": "Ordinea textului"
+  },
+  "joinSplitWords": {
+    "label": "Unește cuvintele despărțite",
+    "description": "Arată un cuvânt cântat pe bucăți ca un singur cuvânt când bucățile se potrivesc uniform, ca setarea Join Split Words din Spicy Lyrics."
+  },
+  "topBar": {
+    "modeBtns": {
+      "edit": "Editare",
+      "sync": "Sincronizare",
+      "preview": "Previzualizare",
+      "editDesc": "Scrie, împarte și marchează versurile.",
+      "syncDesc": "Sincronizează fiecare cuvânt cu sunetul.",
+      "previewDesc": "Redă versurile așa cum le vor vedea ascultătorii."
+    },
+    "appName": "TTML Tool",
+    "betaBadge": "Beta",
+    "menu": {
+      "undo": "Anulează",
+      "redo": "Refă",
+      "selectAllLines": "Selectează toate versurile",
+      "unselectAllLines": "Deselectează toate versurile",
+      "timeShift": "Deplasează timpii…",
+      "timeStretch": "Ajustează durata…",
+      "editMetadata": "Editează metadatele…",
+      "edit": "Editare",
+      "newLyric": "Versuri noi",
+      "openLyric": "Deschide versuri",
+      "openFromClipboard": "Deschide TTML din clipboard",
+      "saveLyric": "Salvează TTML",
+      "restoreFromHistory": "Restaurează din istoric…",
+      "saveLyricToClipboard": "Copiază TTML în clipboard",
+      "file": "Fișier",
+      "helpDoc": "Ghiduri TTML",
+      "reportProblem": "Raportează o problemă...",
+      "suggestSomething": "Sugerează ceva...",
+      "help": "Ajutor",
+      "segmentationTools": "Instrumente de segmentare",
+      "autoSegment": "Segmentează automat…",
+      "advancedSegment": "Segmentare avansată…",
+      "learnedSplits": "Despărțiri învățate...",
+      "syncLineTimestamps": "Potrivește versurile cu timpii cuvintelor",
+      "ttmlChecklist": "Melodii de sincronizat",
+      "tool": "Unelte",
+      "importLyric": {
+        "import": "Importă versuri..."
+      },
+      "exportLyric": {
+        "export": "Exportă versuri",
+        "toTTML": "TTML",
+        "toLRC": "LRC",
+        "toESLRC": "ESLRC",
+        "toQRC": "QRC",
+        "toYRC": "YRC",
+        "toLrcfySylb": "Lyricify Syllable",
+        "toASS": "Subtitrări ASS"
+      },
+      "spectrogramHoverSync": "Sincronizează la poziția mouse-ului",
+      "changelog": "Jurnal de modificări și actualizări",
+      "projects": "Proiecte",
+      "keyboardShortcuts": "Comenzi rapide de la tastatură"
+    }
+  },
+  "transcription": {
+    "modeBtn": "Transcrie",
+    "modeBtnDesc": "Scrie versurile ca text simplu în timp ce melodia rulează.",
+    "textLabel": "Transcriere",
+    "placeholder": "Scrie versurile așa cum le auzi, un vers pe rând. Pune titlurile de secțiune precum [Verse 1] pe un rând separat.",
+    "pull": "Preia din versuri",
+    "pullHint": "Umple acest text cu rândurile din vizualizarea Editare, înlocuind ce este aici. Anulează îl readuce.",
+    "pullDisabled": "Vizualizarea Editare nu are încă niciun rând.",
+    "copyHint": "Copiază tot textul așa cum este scris, cu titlurile secțiunilor și etichetele <i> și <b>. Problemele nu îl blochează niciodată.",
+    "copyDisabled": "Nu este încă nimic de copiat.",
+    "send": "Trimite în editor",
+    "sendHint": "Deschide Importă versuri cu acest text, fără etichetele de cursiv și aldin. Nimic nu se schimbă până nu imporți.",
+    "sendDisabled": "Nu este încă nimic de trimis.",
+    "copied": "Copiat în clipboard.",
+    "copyFailed": "Textul nu a putut fi copiat.",
+    "saveFailed": "Textul nu a putut fi salvat. Copiază-l înainte de a închide.",
+    "savedFor": "Salvat pentru {song}",
+    "savedDraft": "Niciun fișier audio încărcat încă. Salvat ca ciornă.",
+    "openAudio": "Deschide audio",
+    "about": "Scrie aici versurile ca text simplu. Se salvează pe acest dispozitiv, un text pe melodie. O ciornă trece la următoarea melodie pe care o deschizi.",
+    "problems": "Probleme",
+    "noProblems": "Nu s-au găsit probleme.",
+    "problemsNote": "Verificat după regulile Genius pentru versuri. Sunt doar sugestii.",
+    "ignore": "Ignoră",
+    "ignoreHint": "Ascunde această problemă pentru această melodie. Afișează ignoratele o readuce.",
+    "showIgnored": "Afișează ignoratele ({count})",
+    "lineNumber": "Rândul {line}",
+    "fix": "Corectează",
+    "problem": {
+      "lineStart": "Începe cu literă mică",
+      "adLib": "Ad-libul începe cu literă mică",
+      "curlyQuotes": "Ghilimele tipografice",
+      "exclamations": "Mai mult de un semn de exclamare",
+      "lineEnd": "Virgulă, punct sau puncte de suspensie la sfârșitul rândului",
+      "hook": "Genius folosește [Chorus], nu [Hook]",
+      "headerNumber": "Se numerotează doar strofele",
+      "onlyVerseNumber": "O singură strofă nu ar trebui numerotată",
+      "tab": "Tabulator în interiorul rândului",
+      "singerHeader": "Cântăreții din acest titlu nu respectă formatul Genius, așa că rămân neschimbați",
+      "noTitle": "Lipsește sus antetul cu titlul piesei"
+    },
+    "pasteSection": "Lipește {section} de mai sus",
+    "views": {
+      "label": "Care text",
+      "original": "Original",
+      "romanization": "Romanizare",
+      "translation": "Traducere",
+      "romanize": "Romanizează",
+      "romanizeHint": "Completează rândurile goale cu o romanizare a originalului, rând cu rând. Are nevoie mai întâi de textul original.",
+      "nothingToRomanize": "Nimic de romanizat.",
+      "romanizeFailed": "Textul nu a putut fi romanizat.",
+      "empty": "Scrie întâi originalul. Secțiunile și rândurile lui apar aici."
+    },
+    "singers": {
+      "title": "Soliști",
+      "add": "Adaugă solist",
+      "give": "Dă-i lui {name} rândul sau rândurile selectate",
+      "also": "Cântă și {name} aceste rânduri, împreună cu cine le cântă deja",
+      "alsoLabel": "Și",
+      "remove": "Elimină {name} dintre cântăreți",
+      "removed": "{name} eliminat",
+      "undo": "Anulează",
+      "name": "Nume",
+      "roman": "Nume romanizat (opțional)",
+      "noHeader": "Pune mai întâi un titlu de secțiune, ca [Verse 1], deasupra acestor rânduri.",
+      "tooMany": "Genius deosebește cel mult patru voci într-o secțiune, așa că numele au fost omise.",
+      "cancel": "Anulează",
+      "hint": "Fă clic pe un nume ca să-i dai rândul de sub cursor sau rândurile selectate. Fă clic pe Și la un nume ca să-l adaugi ca al doilea solist pe aceleași rânduri.",
+      "solo": "Doar pentru melodii cu mai mulți cântăreți. O melodie solo nu are nevoie de asta.",
+      "step": {
+        "add": "Adaugă cine cântă",
+        "pick": "Pune cursorul pe un rând sau selectează mai multe",
+        "give": "Fă clic pe numele lui",
+        "giveKey": "Fă clic pe numele lui sau apasă {key}"
+      },
+      "voices": "În această secțiune",
+      "look": {
+        "plain": "Normal",
+        "italic": "Cursiv",
+        "bold": "Aldin",
+        "boldItalic": "Aldin cursiv"
+      },
+      "makePlain": "Fă-l normal",
+      "makePlainLabel": "Fă din {name} vocea normală"
+    },
+    "keys": {
+      "label": "Comenzi rapide în caseta de text",
+      "bold": "Aldin",
+      "italic": "Cursiv",
+      "playPause": "Redă sau pune pe pauză",
+      "seek": "Salt {step} s",
+      "speed": "Viteză",
+      "resetSpeed": "Viteză normală",
+      "volume": "Volum",
+      "all": "Toate comenzile rapide"
+    }
+  },
+  "header": {
+    "status": {
+      "autoSavedAt": "Salvat automat la {time}",
+      "unsavedChanges": "Modificări nesalvate"
+    },
+    "project": {
+      "linked": "Proiect asociat",
+      "folder": "Proiect în folder",
+      "namePlaceholder": "Numele proiectului"
+    },
+    "backup": {
+      "restore": "Restaurează copia de siguranță",
+      "confirmTitle": "Restaurezi copia de siguranță asociată?",
+      "confirmDescription": "TTML original salvat înainte de prima suprascriere va înlocui fișierul melodiei curent și copia de rezervă va fi eliminată. Modificările nesalvate în editor se vor pierde."
+    }
+  },
+  "contextMenu": {
+    "deleteWords": "{count, plural, one {Șterge # cuvânt} few {Șterge # cuvinte} other {Șterge # de cuvinte}}",
+    "bgLyric": "Vers de fundal",
+    "duetLyric": "Vers de duet",
+    "lineRole": "Rolul rândului",
+    "moveLineToPlayhead": "Mută versul la cursorul de redare",
+    "copyTimingsTo": "Copiază timpii în…",
+    "cancelCopyTimings": "Anulează copierea timpilor",
+    "snapSelectedLinesToPlayhead": "Aliniază versurile selectate la cursorul de redare",
+    "insertLineBefore": "Inserează un vers înainte",
+    "insertLineAfter": "Inserează un vers după",
+    "copyLine": "{count, plural, one {Duplică # vers} few {Duplică # versuri} other {Duplică # de versuri}}",
+    "duplicateTo": "Duplică în…",
+    "duplicateAtPlayhead": "Duplică la cursorul de redare",
+    "duplicateIntoSelection": "Duplică în selecția spectrogramei",
+    "combineLine": "Unește versurile",
+    "deleteLine": "{count, plural, one {Șterge # vers} few {Șterge # versuri} other {Șterge # de versuri}}",
+    "splitWord": "Împarte cuvântul…",
+    "autoSegmentWords": "{count, plural, one {Segmentează automat cuvântul} few {Segmentează automat # cuvinte} other {Segmentează automat # de cuvinte}}",
+    "autoSegmentWordsNothing": "Nu e nimic de separat în cuvintele selectate.",
+    "replace": "Înlocuiește",
+    "replaceWord": "Înlocuiește cuvântul…",
+    "replaceRomanization": "Înlocuiește romanizarea...",
+    "combineWords": "Unește cuvintele",
+    "moveFollowingWordToNewLine": "Mută cuvintele următoare într-un vers nou",
+    "moveWordToNewLine": "{count, plural, one {Mută # cuvânt într-un vers nou} few {Mută # cuvinte într-un vers nou} other {Mută # de cuvinte într-un vers nou}}"
+  },
+  "settingsDialog": {
+    "search": "Caută în setări",
+    "clearSearch": "Șterge căutarea",
+    "matchCount": "Setări potrivite: {count}",
+    "noResults": "Nicio setare nu se potrivește cu „{query}”",
+    "noResultsDesc": "Încearcă alt cuvânt sau șterge căutarea.",
+    "title": "Preferințe",
+    "common": {
+      "latencyTest": "Testul de latență audio/intrare"
+    },
+    "keybindings": {
+      "clearWordTiming": "Sincronizare - Șterge marcajele de timp ale cuvântului/silabei",
+      "sectionRename": "Secțiune - Redenumește",
+      "sectionStartHere": "Secțiune - Începe secțiunea aici",
+      "sectionApplyTimings": "Secțiune - Aplică sincronizările din...",
+      "sectionSnapToPlayhead": "Secțiune - Aliniază la cursorul de redare",
+      "sectionMergePrevious": "Secțiune - Unește cu secțiunea anterioară",
+      "sectionRemove": "Secțiune - Elimină antetul (păstrează versurile)",
+      "newFile": "Fișier nou",
+      "openFile": "Deschide fișier",
+      "saveFile": "Salvează fișierul",
+      "undo": "Anulează",
+      "redo": "Refă",
+      "redoAlternate": "Refă (scurtătură alternativă)",
+      "selectAll": "Selectează tot",
+      "unselectAll": "Deselectează tot",
+      "findInLyrics": "Caută în versuri",
+      "replaceInLyrics": "Înlocuiește în versuri",
+      "deleteSelection": "Șterge selecția",
+      "autoSegment": "Împărțire automată rapidă",
+      "autoSegmentDialog": "Segmentează automat…",
+      "switchEditMode": "Mod - Treci la Editare",
+      "switchSyncMode": "Mod - Treci la Sincronizare",
+      "switchPreviewMode": "Mod - Treci la Previzualizare",
+      "switchTranscribeMode": "Mod - Treci la Transcriere",
+      "transcribePull": "Transcriere - Preia din versuri",
+      "transcribeRomanize": "Transcriere - Romanizează rândurile goale",
+      "transcribeCopy": "Transcriere - Copiază textul",
+      "transcribePlayPause": "Transcriere - Redare/pauză",
+      "transcribeSeekBackward": "Transcriere - Derulează înapoi",
+      "transcribeSeekForward": "Transcriere - Avansează",
+      "transcribeSlower": "Transcriere - Redu viteza",
+      "transcribeFaster": "Transcriere - Mărește viteza",
+      "transcribeResetSpeed": "Transcriere - Resetează viteza",
+      "transcribeVolumeDown": "Transcriere - Redu volumul",
+      "transcribeVolumeUp": "Transcriere - Mărește volumul",
+      "transcribeBold": "Transcriere - Aldin",
+      "transcribeItalic": "Transcriere - Cursiv",
+      "transcribeSinger1": "Transcriere - Solist 1",
+      "transcribeSinger2": "Transcriere - Solist 2",
+      "transcribeSinger3": "Transcriere - Solist 3",
+      "transcribeSinger4": "Transcriere - Solist 4",
+      "transcribeAlsoSinger1": "Transcriere - Și solist 1",
+      "transcribeAlsoSinger2": "Transcriere - Și solist 2",
+      "transcribeAlsoSinger3": "Transcriere - Și solist 3",
+      "transcribeAlsoSinger4": "Transcriere - Și solist 4",
+      "transcribePasteSection":"Transcriere - Lipește secțiunea anterioară",
+      "locateActiveLine": "Vizualizare - Localizează versul activ",
+      "interfaceScaleUp": "Desktop - Mărește scara interfeței",
+      "interfaceScaleUpAlternate": "Desktop - Mărește scara interfeței (scurtătură alternativă)",
+      "interfaceScaleDown": "Desktop - Redu scara interfeței",
+      "interfaceScaleReset": "Desktop - Resetează scara interfeței",
+      "moveNextWord": "Sincronizare - Treci la cuvântul următor",
+      "movePrevWord": "Sincronizare - Treci la cuvântul anterior",
+      "moveNextLine": "Sincronizare - Treci la începutul versului următor",
+      "movePrevLine": "Sincronizare - Treci la începutul versului anterior",
+      "movePrevWordAndPlay": "Sincronizare - Treci la cuvântul anterior și redă",
+      "moveNextWordAndPlay": "Sincronizare - Treci la cuvântul următor și redă",
+      "syncStart": "Sincronizare - Începe",
+      "syncNext": "Sincronizare - Încheie cuvântul și începe următorul",
+      "syncEnd": "Sincronizare - Încheie",
+      "toggleWordHighlight": "Sincronizare - Comută evidențierea cuvântului activ",
+      "urbanDictionary": "Editare - Caută în Urban Dictionary",
+      "urbanDictionarySync": "Sincronizare - Caută în Urban Dictionary",
+      "moveFirstWordAndPlay": "Sincronizare - Treci la primul cuvânt și redă",
+      "moveLastWordAndPlay": "Sincronizare - Treci la ultimul cuvânt și redă",
+      "nudgeEarlier": "Sincronizare - Mută începutul mai devreme",
+      "nudgeLater": "Sincronizare - Mută începutul mai târziu",
+      "nudgeEndEarlier": "Sincronizare - Mută sfârșitul mai devreme",
+      "nudgeEndLater": "Sincronizare - Mută sfârșitul mai târziu",
+      "playPause": "Redare - Redare/pauză",
+      "seekForward": "Redare - Avansează",
+      "seekBackward": "Redare - Derulează înapoi",
+      "volumeUp": "Redare - Mărește volumul",
+      "volumeDown": "Redare - Redu volumul",
+      "playbackRateUp": "Redare - Mărește viteza",
+      "playbackRateDown": "Redare - Redu viteza",
+      "playbackRateReset": "Redare - Resetează viteza",
+      "duplicatePaste": "Editare - Duplică la cursorul de redare",
+      "auditionSelectionBefore": "Redă selecția (+0,5 s înainte)",
+      "auditionSelection": "Redă selecția",
+      "auditionSelectionAfter": "Redă selecția (+0,5 s după)",
+      "cancelTimelineEditing": "Spectrogramă - Anulează editarea cronologiei",
+      "exportTtml": "Exportă versuri: TTML",
+      "exportLrc": "Exportă versuri: LRC",
+      "exportEslrc": "Exportă versuri: ESLRC",
+      "exportQrc": "Exportă versuri: QRC",
+      "exportYrc": "Exportă versuri: YRC",
+      "exportLys": "Exportă versuri: Lyricify Syllable",
+      "exportAss": "Exportă versuri: Subtitrări ASS",
+      "newLyricLine": "Vers nou",
+      "advancedRibbonControls": "Controale avansate ale panglicii",
+      "resetDefault": "Resetează la valoarea implicită",
+      "clear": "Golește",
+      "unbound": "Nesetată",
+      "recording": "Apasă o scurtătură (Esc pentru anulare)",
+      "conflict": "Este atribuită și pentru {commands} în același mod. Reatribuie sau șterge una dintre aceste scurtături.",
+      "category": {
+        "File": "Fișier",
+        "Edit": "Editare",
+        "View": "Vizualizare",
+        "Sync": "Sincronizare",
+        "Audio": "Audio",
+        "Spectrogram": "Spectrogramă",
+        "Tools": "Unelte",
+        "Help": "Ajutor",
+        "Preview": "Previzualizare",
+        "Transcribe": "Transcriere"
+      },
+      "showAll": "Arată acțiunile fără tastă"
+    },
+    "tab": {
+      "common": "General",
+      "appearance": "Aspect",
+      "editing": "Editare",
+      "syncing": "Sincronizare",
+      "preview": "Previzualizare",
+      "audioSpectrogram": "Audio și spectrogramă",
+      "importFiles": "Import și fișiere",
+      "backup": "Backup",
+      "keybindings": "Scurtături",
+      "changelog": "Jurnal de modificări"
+    }
+  },
+  "keyboardView": {
+    "title": "Tastatură",
+    "search": "Caută acțiuni",
+    "searchResults": "{count, plural, =0 {Nicio acțiune nu se potrivește} one {# acțiune se potrivește} few {# acțiuni se potrivesc} other {# de acțiuni se potrivesc}}",
+    "layout": "Aspectul tastaturii",
+    "layoutAuto": "Automat",
+    "layoutDetected": "Detectat: {layout}",
+    "layoutUnavailable": "Aspectul nu poate fi detectat aici, așa că se afișează QWERTY",
+    "layerHint": "Apasă pe o tastă modificatoare, cum ar fi Shift, ca să vezi scurtăturile care o folosesc.",
+    "category": {
+      "sync": "Sincronizare",
+      "edit": "Editare",
+      "playback": "Redare",
+      "navigation": "Navigare"
+    },
+    "free": "Liberă",
+    "keyFree": "{key}: liberă",
+    "keyActions": "{key}: {actions}",
+    "modifierLayer": "Arată scurtăturile cu {key}",
+    "freeKey": "Nimic nu folosește încă {key}.",
+    "assignLabel": "Acțiune",
+    "assignPlaceholder": "Alege o acțiune...",
+    "assign": "Adaugă la {key}",
+    "changeKey": "Schimbă tasta",
+    "addKey": "Adaugă a doua tastă",
+    "removeKey": "Elimină {key}",
+    "duplicateKey": "Tasta aceasta este deja setată pentru această acțiune.",
+    "doublePress": "Apasă de două ori pentru a rula",
+    "doublePressDesc": "Rulează doar când apeși tasta de două ori rapid.",
+    "seekStep": "Salt de",
+    "seekStepDesc": "Cât de departe sare fiecare apăsare. Ține tasta apăsată pentru a continua.",
+    "seekStepUnit": "s",
+    "nudgeStep": "Mută cu",
+    "nudgeStepDesc": "Cât mută fiecare apăsare începutul sau sfârșitul cuvântului selectat, sau rândurile selectate în modul Editare. Shift mută de 10 ori mai mult, Alt cu 1 ms.",
+    "nudgeStepUnit": "ms",
+    "otherLayers": "Tot pe această tastă",
+    "closePanel": "Închide"
+  },
+  "autoSegmentApplied": "Segmentat automat cu {engine}",
+  "error": {
+    "unsupportedFileFormat": "Format de fișier nesuportat: {ext}",
+    "openFileFailed": "Nu s-a putut deschide fișierul",
+    "noLyricsInFile": "Nu s-au găsit versuri în {name}",
+    "linkedProjectInvalidPath": "Fișierele selectate nu pot fi asociate. Alege un fișier .ttml și un fișier audio de pe o unitate locală. Locațiile partajate în rețea nu sunt acceptate.",
+    "linkedProjectBackupFailed": "Nu s-a putut face backup pentru fișierul original TTML, așa că nu a fost suprascris",
+    "linkedProjectNoBackup": "Nu a fost găsită nicio copie de rezervă pentru acest proiect",
+    "linkedProjectRestoreFailed": "Nu s-a putut restaura fișierul TTML original",
+    "linkedProjectRestoreReloadFailed": "Fișierul original a fost restaurat, dar proiectul nu s-a reîncărcat",
+    "folderProjectInvalid": "Folder de proiect nevalid",
+    "folderProjectRequiresDesktop": "Folderele de proiect sunt disponibile doar în aplicația desktop",
+    "folderProjectCreateFailed": "Proiectul nu a putut fi creat",
+    "folderProjectLyricParse": "Fișierul cu versuri nu a putut fi interpretat",
+    "folderProjectNoLyric": "Adaugă un fișier cu versuri înainte de a salva proiectul",
+    "folderProjectAudioReadFailed": "Fișierul audio al proiectului nu a fost găsit",
+    "folderProjectAudioLoadFailed": "Sunetul proiectului nu a putut fi încărcat",
+    "folderProjectNoAudio": "Încarcă un fișier audio înainte de a salva proiectul",
+    "folderProjectUnavailable": "Folderul proiectului nu este accesibil",
+    "folderProjectNoContent": "Nu s-au găsit fișiere TTML sau audio în acest folder",
+    "folderProjectSaveFailed": "Proiectul nu a putut fi salvat",
+    "folderProjectNotFound": "Folderul selectat nu este un folder de proiect valid (lipsesc project.json, TTML și fișierele audio)",
+    "folderProjectOpenFailed": "Folderul proiectului nu a putut fi deschis: {reason}",
+    "ttmlGenerateFailed": "Fișierul TTML nu a putut fi generat",
+    "folderProjectCleanupFailed": "Salvat, dar un fișier anterior al proiectului nu a putut fi șters",
+    "openFolderFailed": "Folderul nu a putut fi deschis"
+  },
+  "success": {
+    "linkedProjectBackupRestored": "Fișierul original TTML a fost restaurat",
+    "folderProjectSaved": "Proiect salvat",
+    "folderProjectAlreadyExists": "Acest folder este deja un proiect, așa că va fi deschis",
+    "folderProjectCreated": "Proiect creat",
+    "lyricsSavedToProject": "Versurile au fost salvate în proiect"
+  },
+  "audio": {
+    "marker": "Marcaj",
+    "markerLabel": "Etichetă (ex.: începutul strofei 1)",
+    "markerDescription": "Descriere...",
+    "deleteMarker": "Șterge marcajul",
+    "waveform": "Forma de undă audio",
+    "status": {
+      "transcoding": "Decodarea a eșuat, se convertește sunetul…",
+      "loading": "Se încarcă audio...",
+      "processing": "Se procesează…"
+    },
+    "error": {
+      "workerError": "Eroare la procesarea audio",
+      "noAudio": "Încarcă mai întâi un fișier audio.",
+      "contextStart": "Sunetul nu a putut porni. Încearcă să apeși din nou Redare.",
+      "workletInit": "Playerul audio nu s-a putut inițializa.",
+      "workletStart": "Playerul audio nu a început redarea."
+    }
+  },
+  "audioPanel": {
+    "volume": "Volum",
+    "playbackRate": "Viteza de redare",
+    "preservesPitch": "Păstrează înălțimea sunetului",
+    "audioMenu": "Sunet și redare",
+    "loadedAudio": "Sunet încărcat",
+    "replaceAudio": "Înlocuiește",
+    "resetSpeed": "Resetează la 1×",
+    "playPause": "Redare / pauză muzică",
+    "expandSpectrogram": "Extinde / restrânge spectrograma"
+  },
+  "latencyTestDialog": {
+    "invalidOffset": "Introdu un decalaj în milisecunde întregi",
+    "precision": "Eroare absolută medie: {error} ms ({count} apăsări)",
+    "recommendationProgress": "Apasă de cel puțin 20 de ori pentru o recomandare ({count}/20)",
+    "recommendedOffset": "Decalaj de sincronizare recomandat: {offset} ms",
+    "tryRecommendation": "Încearcă decalajul recomandat",
+    "trialOffsetHint": "Modificările rămân în acest dialog până salvezi decalajul",
+    "saveOffset": "Salvează decalajul",
+    "useOffset": "Folosește decalajul de sincronizare",
+    "offsetNotice": "Rezultatele includ decalajul de sincronizare de {offset} ms.",
+    "title": "Test de latență",
+    "latencyDisplay": {
+      "fastest": "Cea mai rapidă",
+      "current": {
+        "none": "Nemăsurat",
+        "fast": "Devreme",
+        "slow": "Târziu",
+        "perfect": "Perfect"
+      },
+      "slowest": "Cea mai lentă"
+    },
+    "bpmInputLabel": "Tempo (BPM)",
+    "button": {
+      "stop": "Oprește",
+      "start": "Începe"
+    },
+    "description": "Alege un tempo și apasă {key} la fiecare bip pentru a măsura întârzierea dintre sunet și apăsările tale."
+  },
+  "metadataDialog": {
+    "fetchSongwriters": {
+      "setupTitle": "Token de acces Genius",
+      "setupDesc": "Pentru a prelua compozitorii, adaugă tokenul de acces Genius (Client Access Token). Îl poți crea în portalul pentru dezvoltatori ",
+      "setupDescEnd": ".",
+      "keyPlaceholder": "Lipește tokenul de acces Genius",
+      "searchError": "Căutare eșuată: {error}",
+      "fetchError": "Nu s-au putut prelua versurile: {error}",
+      "noLyricsError": "Nu există versuri de importat.",
+      "howToGetKey": "Cum obții un token de acces Genius"
+    },
+    "builtinOptions": {
+      "musicName": "Titlul melodiei",
+      "artists": "Artiști",
+      "album": "Album",
+      "coverArt": "URL de copertă"
+    },
+    "title": "Editează metadatele",
+    "description": "Detaliile piesei salvate în fișierul TTML.",
+    "songwriters": "Compozitori",
+    "songwritersReady": "Gata pentru Spicy Lyrics",
+    "songwritersNeeded": "Necesar pentru Spicy Lyrics",
+    "addName": "Adaugă un nume...",
+    "artistsHint": "Așa cum apar pe serviciile de streaming. Un nume per artist.",
+    "songDetails": "Detaliile piesei (opțional)",
+    "songDetailsHint": "Folosite pentru numele fișierului, lista de proiecte și starea pe Discord. Spicy Lyrics nu are nevoie de ele.",
+    "otherFields": "{count, plural, =0 {Câmpuri proprii} one {Câmpuri proprii (#)} few {Câmpuri proprii (#)} other {Câmpuri proprii (#)}}",
+    "otherFieldsHint": "Valori în plus salvate în fișier. Spicy Lyrics nu le folosește, așa că majoritatea pieselor nu au nevoie de ele.",
+    "addValue": "Adaugă o valoare...",
+    "removeField": "Elimină {key}",
+    "addKeyValue": "Adaugă un câmp",
+    "customKey": "Numele câmpului",
+    "clear": "Golește tot...",
+    "clearTitle": "Golești toate metadatele?",
+    "clearDescription": "Golește toate câmpurile, inclusiv compozitorii și celelalte câmpuri.",
+    "clearConfirm": "Golește tot",
+    "done": "Gata"
+  },
+  "nameList": {
+    "editName": "Editează {name}",
+    "removeName": "Elimină {name}",
+    "looksLikeSeveral": "{count, plural, one {Pare # nume.} few {Par # nume într-unul.} other {Par # de nume într-unul.}}",
+    "split": "{count, plural, one {Împarte în # nume} few {Împarte în # nume} other {Împarte în # de nume}}"
+  },
+  "songwriterFinder": {
+    "open": "Găsește compozitorii",
+    "title": "Găsește compozitorii",
+    "description": "Caută creditele de compoziție ale piesei pe Genius și MusicBrainz.",
+    "tokenWhy": "Cu un token, căutarea verifică și Genius. MusicBrainz merge și fără.",
+    "addToken": "Adaugă un token Genius",
+    "songTitle": "Titlul piesei",
+    "artist": "Artist",
+    "pickSong": "Alege piesa pe care o sincronizezi.",
+    "startTitle": "Caută piesa",
+    "startHint": "Introdu titlul și artistul ca să afli cine a scris-o.",
+    "noSongs": "Nicio piesă găsită",
+    "noSongsHint": "Verifică ortografia sau caută doar după titlu.",
+    "notThisSong": "Nu e piesa asta?",
+    "lookingUp": "Se caută compozitorii...",
+    "foundOn": "Găsit pe {sources}.",
+    "and": " și ",
+    "sourceEmpty": "{source} nu are credite pentru ea.",
+    "sourceFailed": "{source} nu a răspuns.",
+    "checkNames": "Verifică numele înainte să le adaugi.",
+    "noCredits": "Niciun compozitor găsit",
+    "manualGuide": "Găsește-i manual",
+    "alreadyAdded": "Deja adăugat",
+    "creditedAs": "Creditat ca {name}.",
+    "legalName": "Nume real: {name}.",
+    "useCredited": "Folosește numele creditat",
+    "useLegal": "Folosește numele real",
+    "oneSource": "Doar o sursă listează acest nume.",
+    "add": "{count, plural, =0 {Adaugă compozitori} one {Adaugă # compozitor} few {Adaugă # compozitori} other {Adaugă # de compozitori}}",
+    "added": "{count, plural, one {A fost adăugat # compozitor} few {Au fost adăugați # compozitori} other {Au fost adăugați # de compozitori}}"
+  },
+  "helpText": {
+    "openSongwritersGuide": "Deschide ghidul despre compozitori"
+  },
+  "lrclib": {
+    "placeholder": "Titlul melodiei și artistul…",
+    "matchesAudio": "Se potrivește cu sunetul tău"
+  },
+  "lyricEditor": {
+    "locate": "Localizează"
+  },
+  "lyricLineView": {
+    "translatedLabel": "Traducere:",
+    "romanLabel": "Romanizare:",
+    "empty": "Fără conținut",
+    "duplicateLinesHere": "{count, plural, one {Duplică aici # vers selectat} few {Duplică aici # versuri selectate} other {Duplică aici # de versuri selectate}}",
+    "applyTimingsHere": "{count, plural, one {Aplică # sincronizare de aici} few {Aplică # sincronizări de aici} other {Aplică # de sincronizări de aici}}",
+    "applyPartialTimingsHere": "Aplică {applied} din {total} sincronizări de aici",
+    "timingsApplied": "{count, plural, one {Timpi aplicați pentru # vers.} few {Timpi aplicați pentru # versuri.} other {Timpi aplicați pentru # de versuri.}}",
+    "partialTimingCopy": "Doar {applied} din {total} sincronizări sursă încap înainte de sfârșitul versurilor.",
+    "timingCopyOriginalTimes": "Nimic deasupra nu are timp, așa că rândurile copiate și-au păstrat timpii originali.",
+    "wordTimingMismatch": "{count, plural, one {# vers avea un număr diferit de cuvinte; s-au copiat doar pozițiile corespunzătoare.} few {# versuri aveau un număr diferit de cuvinte; s-au copiat doar pozițiile corespunzătoare.} other {# de versuri aveau un număr diferit de cuvinte; s-au copiat doar pozițiile corespunzătoare.}}",
+    "insertLine": "Inserează un vers aici",
+    "insertWord": "Introdu un cuvânt aici…"
+  },
+  "editModeTools": {
+    "splitTypedLinesTitle": "Împarte versurile tastate în cuvinte",
+    "splitTypedLinesDesc": "Textul tastat într-un vers este împărțit în cuvinte la spații și cratime, și după despărțirile învățate.",
+    "scrollMemoryTitle": "Reține poziția din modul Editare",
+    "scrollMemoryDesc": "Redeschide fiecare proiect la versul la care erai în modul Editare.",
+    "swapDuetAll": "Inversează versurile principale și de duet",
+    "swapDuetSelected": "Inversează principal și duet"
+  },
+  "lyricWordView": {
+    "empty": "Gol",
+    "spaceCount": "Spațiu ×{count}"
+  },
+  "sectionActions": {
+    "expand": "Extinde secțiunea",
+    "collapse": "Restrânge secțiunea",
+    "mergePrevious": "Unește cu secțiunea anterioară",
+    "removeHeader": "Elimină antetul (păstrează versurile)"
+  },
+  "sectionEditing": {
+    "menu": "Acțiuni pentru secțiune",
+    "startHere": "Începe secțiunea aici",
+    "noSection": "Nicio secțiune",
+    "rename": "Redenumește",
+    "renameHint": "Redenumește sau schimbă tipul",
+    "label": "Numele secțiunii",
+    "type": "Tipul secțiunii",
+    "snapToPlayhead": "Aliniază la cursorul de redare",
+    "applyTimings": "Aplică sincronizările din...",
+    "applyTitle": "Aplică sincronizările pe {name}",
+    "applyDesc": "Cuvintele care se potrivesc preiau sincronizarea din secțiunea aleasă. Restul își păstrează sincronizarea.",
+    "source": "Copiază din",
+    "similarity": "Potrivire {percent}%",
+    "showMore": "{count, plural, one {Arată încă # secțiune} few {Arată încă # secțiuni} other {Arată încă # de secțiuni}}",
+    "noSources": "Nicio altă secțiune nu are încă sincronizări. Sincronizează mai întâi una.",
+    "anchor": "Începe la",
+    "anchorSection": "Începutul secțiunii ({time})",
+    "anchorPlayhead": "Cursorul de redare ({time})",
+    "anchorPlayheadOnly": "Începe de la cursorul de redare ({time}). Această secțiune nu are încă sincronizare.",
+    "refineNote": "Sincronizările copiate sunt doar un punct de plecare. Redă secțiunea și corectează ce nu se potrivește.",
+    "apply": "Aplică",
+    "applied": "Sincronizări copiate pentru {copied} din {total} versuri. {untimed, plural, =0 {Toate cuvintele sunt sincronizate.} one {# cuvânt a rămas nesincronizat.} few {# cuvinte au rămas nesincronizate.} other {# de cuvinte au rămas nesincronizate.}}",
+    "nothingMatched": "Niciun vers din această secțiune nu se potrivește cu cealaltă, deci nu s-a copiat nimic."
+  },
+  "sectionCategories": {
+    "intro": "Intro",
+    "verse": "Strofă",
+    "pre-chorus": "Pre-refren",
+    "chorus": "Refren",
+    "post-chorus": "Post-refren",
+    "refrain": "Refrain",
+    "hook": "Hook",
+    "bridge": "Punte",
+    "break": "Pauză",
+    "interlude": "Interludiu",
+    "instrumental": "Instrumental",
+    "solo": "Solo",
+    "spoken": "Vorbit",
+    "skit": "Scenetă",
+    "sample": "Sample",
+    "outro": "Outro",
+    "other": "Altele"
+  },
+  "touchSyncPanel": {
+    "prevWord": "Cuvântul anterior",
+    "nextWord": "Cuvântul următor"
+  },
+  "urbanDictionary": {
+    "title": "Urban Dictionary",
+    "slang": "dicționar de argou",
+    "noDefinitions": "Nu au fost găsite definiții pentru „{word}”",
+    "by": "De către",
+    "viewOnline": "Vezi pe web"
+  },
+  "replaceWordDialog": {
+    "title": "Înlocuiește cuvântul",
+    "description": "Cuvânt nou:",
+    "placeholder": "Cuvânt nou",
+    "applyToAll": "Înlocuiește toate cuvintele identice",
+    "caseSensitive": "Distinge majusculele de minuscule"
+  },
+  "replaceWordCombinationDialog": {
+    "title": "Înlocuiește combinația de cuvinte",
+    "description": "Fă clic pe un cuvânt pentru a-i edita textul. Timpii rămân neschimbați.",
+    "word": "Cuvântul {index}",
+    "reorderWord": "Mută cuvântul {index}",
+    "reorderHint": "Trage de un mâner pentru a schimba ordinea sau focalizează un cuvânt și apasă Alt+Stânga/Dreapta.",
+    "position": "Poziția {index} din {count}",
+    "applyToAll": "Înlocuiește toate combinațiile identice",
+    "adjacentOnly": "Selectează cuvinte sau silabe alăturate pe același rând pentru a înlocui o combinație."
+  },
+  "replaceRomanizationDialog": {
+    "title": "Înlocuiește romanizarea",
+    "description": "Romanizare nouă:",
+    "placeholder": "Noua romanizare",
+    "applyToAll": "Aplică tuturor cuvintelor identice",
+    "caseSensitive": "Distinge majusculele de minuscule"
+  },
+  "romanizationPanel": {
+    "title": "Romanizare",
+    "description": "Cu romanizarea activată, Spicy Lyrics afișează romanizarea fiecărui cuvânt în locul versurilor.",
+    "open": "Romanizare...",
+    "ribbonButton": "Romanizează...",
+    "tooltip": "Completează romanizarea pentru toată piesa sau pentru versurile selectate, automat sau dintr-o pagină cu versuri romanizate.",
+    "coverage": "{romanized} din {total} versuri romanizate",
+    "coverageLabel": "Versuri romanizate",
+    "empty": "Nimic de romanizat. Romanizarea funcționează pentru versuri în japoneză, chineză, cantoneză, coreeană, alfabet chirilic și greacă.",
+    "source": "Sursă",
+    "sourceAuto": "Automat",
+    "sourceAutoDetail": "Pe acest dispozitiv",
+    "sourcePaste": "Dintr-o pagină cu versuri",
+    "sourcePasteDetail": "Genius sau altă pagină romanizată",
+    "language": "Limbă",
+    "languageCyrillic": "Chirilic (rusă, ucraineană și altele)",
+    "languageGreek": "Greacă",
+    "detected": "Detectată: {language}. Versurile scrise în alt alfabet îl folosesc pe al lor.",
+    "options": "Opțiuni",
+    "optionsSummary": "{language}, {lines}",
+    "scope": "Versuri",
+    "scopeSong": "Toată piesa",
+    "scopeSelection": "{count, plural, one {# vers selectat} few {# versuri selectate} other {# de versuri selectate}}",
+    "pastePlaceholder": "Sau lipește o pagină cu versuri romanizate. Rândurile ei nu trebuie să se rupă unde se rup ale tale, titlurile de [secțiune] ajută la aliniere, iar (parantezele) merg la rândurile de fundal.",
+    "pasteLabel": "Pagină cu versuri romanizate",
+    "geniusTitle": "Titlul piesei",
+    "geniusFind": "Caută pe Genius",
+    "geniusNone": "Nu s-a găsit nicio pagină romanizată. Încearcă titlul așa cum îl scrie Genius.",
+    "geniusFailed": "Genius nu a răspuns: {message}",
+    "existing": "{count, plural, one {# cuvânt are deja romanizare} few {# cuvinte au deja romanizare} other {# de cuvinte au deja romanizare}}",
+    "keepExisting": "Păstrează-le",
+    "replace": "Înlocuiește tot",
+    "pageMismatch": "Pagina nu se potrivește cu versurile. Verifică dacă este aceeași piesă.",
+    "check": "Unele cuvinte au fost estimate. Verifică rândurile {lines}.",
+    "run": "{count, plural, one {Romanizează # vers} few {Romanizează # versuri} other {Romanizează # de versuri}}",
+    "runPaste": "Romanizează din pagină",
+    "loadingDictionary": "Se încarcă dicționarul japonez. Prima dată durează puțin.",
+    "done": "{count, plural, one {# vers romanizat.} few {# versuri romanizate.} other {# de versuri romanizate.}}",
+    "nothingChanged": "Nu s-a schimbat nimic: acele versuri au deja romanizare.",
+    "failed": "Romanizarea nu s-a putut încărca. Verifică conexiunea și încearcă din nou."
+  },
+  "timeShiftDialog": {
+    "title": "Deplasează timpii",
+    "amount": "Decalaj (ms)",
+    "direction": "Direcție",
+    "advance": "Mai devreme (−)",
+    "delay": "Mai târziu (+)",
+    "scopeLabel": "Aplică la",
+    "scope": {
+      "all": "Toate versurile",
+      "selected": "Versurile selectate",
+      "selectedFollowing": "Versurile selectate și următoare",
+      "custom": "Interval personalizat"
+    },
+    "fromLine": "De la versul",
+    "toLine": "până la versul",
+    "line": "",
+    "snapToPlayhead": "Aliniază începutul versurilor la cursorul de redare"
+  },
+  "timeStretchDialog": {
+    "durationPlaceholder": "MM:SS.mmm sau secunde",
+    "useCurrentSong": "Folosește melodia curentă",
+    "audioReadError": "Nu s-a putut citi durata fișierului audio selectat.",
+    "invalidDuration": "Introdu o durată validă.",
+    "positiveDuration": "Durata trebuie să fie mai mare decât zero.",
+    "title": "Ajustează durata",
+    "description": "Extinde sau comprimă toate marcajele temporale TTML pentru a le adapta la noua durată a melodiei.",
+    "oldDuration": "Durata anterioară a melodiei",
+    "readingAudio": "Se citește sunetul…",
+    "chooseAudio": "Alege un fișier audio…",
+    "newDuration": "Noua durată a melodiei",
+    "noChange": "Duratele se potrivesc; nu este necesară nicio schimbare de timp.",
+    "scaleFactor": "Factor de scară: {factor}×",
+    "scopeLabel": "Aplică la",
+    "scope": {
+      "all": "Toate versurile",
+      "selected": "Versurile selectate",
+      "selectedFollowing": "Versurile selectate și următoare",
+      "custom": "Interval personalizat"
+    },
+    "fromLine": "De la versul",
+    "toLine": "până la versul",
+    "line": "inclusiv"
+  },
+  "genius": {
+    "setupTitle": "Token de acces Genius",
+    "setupDesc": "Pentru a importa din Genius, ai nevoie de un token de acces (Client Access Token). Îl poți crea în portalul pentru dezvoltatori Genius.",
+    "keyPlaceholder": "Lipește tokenul de acces Genius…",
+    "linesCount": "{count, plural, one {# vers} few {# versuri} other {# de versuri}}",
+    "importButton": "Importă versuri",
+    "notFound": "Niciun rezultat găsit. Încearcă cuvinte cheie diferite.",
+    "noResult": "Introdu un nume de melodie sau un artist pentru a începe.",
+    "howToGetKey": "Cum obții un token de acces Genius",
+    "changeKey": "Schimbă tokenul de acces",
+    "lyricsBlocked": "Genius a blocat această cerere de versuri, probabil printr-o verificare Cloudflare. Încearcă din nou peste câteva momente sau copiază versurile de pe pagina piesei.",
+    "openOnGenius": "Deschide pe Genius"
+  },
+  "textImportDialog": {
+    "processLyrics": "Procesează versurile",
+    "processedSuccess": "Versurile sunt pregătite pentru sincronizarea pe silabe.",
+    "contentMode": {
+      "caption": "Conținut text",
+      "lyric": "Doar versuri",
+      "withTranslation": "Versuri cu traducere",
+      "withRoman": "Versuri cu romanizare",
+      "withBoth": "Versuri cu traducere și romanizare"
+    },
+    "separationMode": {
+      "caption": "Aranjarea traducerii și romanizării",
+      "multipleLine": "Pe rânduri separate",
+      "sameLine": "Pe același rând"
+    },
+    "separator": "Separator de rânduri",
+    "swapTransAndRoman": "Schimbă liniile de traducere și romanizare",
+    "wordSeparator": "Separator de cuvinte",
+    "enableSpecialPrefix": "Folosește prefixe de vers",
+    "bgLyricPrefix": "Prefixul versurilor de fundal",
+    "duetLyricPrefix": "Prefixul versurilor de duet"
+  },
+  "joinedBackground": {
+    "title": "Verifică ad-liburile unite",
+    "description": "{count, plural, one {# vers avea ad-liburi între cuvinte.} few {# versuri aveau ad-liburi între cuvinte.} other {# de versuri aveau ad-liburi între cuvinte.}} Au fost unite într-un singur vers de fundal, iar fiecare parte de după prima e scrisă cu literă mică. Corectează numele, majusculele și virgulele în plus. Parantezele de la final devin versul de fundal.",
+    "keep": "Păstrează varianta procesată",
+    "apply": "Aplică modificările"
+  },
+  "sectionImportReview": {
+    "title": "Verifică secțiunile detectate",
+    "lineCount": "{count, plural, one {# vers} few {# versuri} other {# de versuri}}"
+  },
+  "globalDragOverlay": {
+    "title": "Eliberează pentru a încărca"
+  },
+  "sessionRestore": {
+    "title": "Continui de unde ai rămas?",
+    "note": "Ultimele versuri salvate automat sunt încă aici: {name}.",
+    "restore": "Restaurează",
+    "dismiss": "Începe de la zero",
+    "always": "Restaurează mereu automat",
+    "audioNamed": "Versurile tale sunt înapoi. Încarcă din nou {name} ca să continui sincronizarea.",
+    "audio": "Versurile tale sunt înapoi. Încarcă din nou audio ca să continui sincronizarea.",
+    "chooseAudio": "Alege audio",
+    "later": "Mai târziu",
+    "auto": "Munca nesalvată de data trecută a fost restaurată."
+  },
+  "historyRestoreDialog": {
+    "loadError": "Nu s-a putut încărca istoricul",
+    "confirm": {
+      "title": "Confirmă restaurarea",
+      "description": "Înlocuiește tot conținutul editorului cu această versiune. Continui?"
+    },
+    "deleteProject": {
+      "title": "Șterge istoricul proiectului",
+      "description": "Sigur vrei să ștergi toate versiunile salvate automat ale acestui proiect? Acțiunea nu poate fi anulată."
+    },
+    "projects": "Proiecte recente",
+    "noProjects": "Încă nu există proiecte salvate automat.",
+    "latestState": "Ultima versiune",
+    "restoreLatest": "Restaurează această versiune",
+    "historyVersions": "Alte versiuni",
+    "noHistory": "Nici un istoric disponibil",
+    "selectProject": "Selectează un element din stânga"
+  },
+  "autosave": {
+    "legacyProjectName": "Versiuni vechi",
+    "untitledProjectName": "Proiect fără titlu"
+  },
+  "didYouKnow": {
+    "title": "Știai că?",
+    "repeatedSection": "Versurile repetate pot refolosi sincronizarea anterioară. Selectează versurile anterioare, pune cursorul de redare unde începe repetiția și folosește Duplică la cursorul de redare.",
+    "splitInTimeMode": "Poți împărți un cuvânt fără să ieși din modul Sincronizare: ține apăsat {modifier} și dă dublu clic pe el.",
+    "turnOff": "Nu afișa sfaturi",
+    "setting": "Afișează sfaturi",
+    "settingDesc": "Când faci manual ceva ce are o cale mai rapidă, afișează un sfat scurt. Fiecare sfat apare o singură dată."
+  },
+  "time": {
+    "daysAgo": "{count, plural, one {Acum # zi} few {Acum # zile} other {Acum # de zile}}",
+    "hoursAgo": "{count, plural, one {Acum # oră} few {Acum # ore} other {Acum # de ore}}",
+    "minutesAgo": "{count, plural, one {Acum # minut} few {Acum # minute} other {Acum # de minute}}",
+    "justNow": "Chiar acum"
+  },
+  "metadata": {
+    "title": "Metadate"
+  },
+  "splitWordDialog": {
+    "spaceCount": "Spațiu ×{count}",
+    "empty": "Gol",
+    "title": "Împarte cuvântul",
+    "tip": "După împărțire, părțile noi vor împărți uniform intervalul dintre începutul și sfârșitul cuvântului original.",
+    "syllableSplit": "Împărțire în silabe",
+    "applyToAll": "Aplică această împărțire tuturor cuvintelor identice",
+    "remember": "Reține această împărțire",
+    "ignoreCase": "Ignoră diferența dintre majuscule și minuscule",
+    "actionButton": "Confirmă"
+  },
+  "combineWordsDialog": {
+    "title": "Unește cuvintele",
+    "description": "Confirmă cum trebuie unite cuvintele selectate.",
+    "preview": "Previzualizare",
+    "applyToAll": "Aplică această unire tuturor secvențelor de cuvinte identice",
+    "ignoreCase": "Ignoră diferența dintre majuscule și minuscule",
+    "adjacentOnly": "Aplicarea la toate este disponibilă doar pentru cuvinte selectate alăturate."
+  },
+  "advancedSegmentDialog": {
+    "test": {
+      "outputError": "Eroare la previzualizarea împărțirii",
+      "title": "Test de împărțire",
+      "input": "Introdu un vers sau un cuvânt pentru test…",
+      "output": "Rezultatul previzualizării:"
+    },
+    "title": "Segmentare avansată",
+    "scope": {
+      "title": "Aplică la",
+      "all": "Toate versurile",
+      "range": {
+        "from": "De la versul",
+        "to": "până la versul",
+        "end": ""
+      }
+    },
+    "rules": {
+      "title": "Reguli de segmentare automată",
+      "cjk": "Împarte caracterele CJK",
+      "syllable": "Împarte cuvintele occidentale în silabe"
+    },
+    "engine": {
+      "select": "Alege un motor de silabisire:"
+    },
+    "tip": "După divizare, durata totală a cuvântului original va fi redistribuită în funcție de numărul de caractere și greutatea lor.",
+    "postProcess": {
+      "title": "Post-prelucrare",
+      "punct": {
+        "caption": "Tratarea punctuației:",
+        "merge": "Unește cu silaba alăturată",
+        "standalone": "Setează ca segment independent",
+        "weight": "Ponderea temporală a punctuației:"
+      },
+      "empty": "Elimină segmentele goale"
+    },
+    "custom": {
+      "title": "Reguli de segmentare personalizate",
+      "input": "Introdu un cuvânt de împărțit manual…",
+      "add": "Adaugă la reguli personalizate",
+      "list": "Listă de reguli personalizate:"
+    },
+    "ignore": {
+      "title": "Listă de excluderi",
+      "placeholder": "Un cuvânt pe linie, cuvintele din această listă nu vor fi auto-segmentate"
+    },
+    "learned": {
+      "title": "Reguli de împărțire învățate",
+      "description": "Regulile ignoră diferența dintre majuscule și minuscule și punctuația din jurul cuvântului.",
+      "input": "Introdu un cuvânt pentru a memora o împărțire…",
+      "saveHint": "Salvarea înlocuiește regula existentă pentru acest cuvânt.",
+      "save": "Salvează împărțirea învățată",
+      "saved": "Reguli salvate ({count})",
+      "clear": "Șterge tot",
+      "search": "Caută regulile salvate…",
+      "noResults": "Nicio împărțire învățată nu corespunde.",
+      "clearTitle": "Ștergi toate împărțirile învățate?",
+      "clearDescription": "Acest lucru elimină definitiv fiecare regulă de împărțire învățată de pe acest dispozitiv."
+    }
+  },
+  "ttmlChecklist": {
+    "title": "Melodii de sincronizat",
+    "description": "Ține evidența melodiilor și ideilor pe care vrei să le sincronizezi mai târziu.",
+    "songPlaceholder": "Titlul melodiei *",
+    "artistPlaceholder": "Artist (opțional)",
+    "notesPlaceholder": "Note, versiune, sursă sau idee de sincronizare (opțional)",
+    "add": "Adaugă în listă",
+    "save": "Salvează",
+    "cancel": "Anulează",
+    "empty": "Încă nu ai TTML-uri planificate. Adaugă următoarea melodie înainte să uiți ideea.",
+    "showNotes": "Arată notele",
+    "showCompleted": "Finalizate ({count})",
+    "hideCompleted": "Ascunde elementele finalizate",
+    "markDone": "Gata",
+    "reopen": "Redeschide",
+    "edit": "Editează elementul din listă",
+    "delete": "Șterge elementul din listă"
+  },
+  "autoSegmentDialog": {
+    "title": "Segmentare automată",
+    "description": "Alege un motor de silabisire pentru toate versurile.",
+    "suggested": "Sugerat din versuri:",
+    "applyAll": "Aplică tuturor versurilor",
+    "japanese": "Japoneză",
+    "japaneseSound": "După sunet",
+    "japaneseWords": "În cuvinte",
+    "japaneseSoundDesc": "O parte pe sunet, cum se cântă: koo|hii, is|sho.",
+    "japaneseWordsDesc": "Cuvinte întregi, ca Procesează versurile: 君|の|名前|を. Împarte-le după sunet mai târziu."
+  },
+  "suggestedSplits": {
+    "title": "Divizări sugerate",
+    "description": "{type, select, word {Alege o împărțire sugerată pentru acest cuvânt.} other {Alege o împărțire sugerată pentru acest vers.}}",
+    "apply": "Aplică sugestia",
+    "noSuggestions": "Nu sunt disponibile sugestii de împărțire automată pentru acest conținut."
+  },
+  "changelogScreen": {
+    "viewLabel": "Afișează",
+    "viewAll": "Tot",
+    "viewHighlights": "Puncte importante",
+    "highlights": "Puncte importante",
+    "latest": "Cea mai nouă",
+    "sectionNew": "Nou",
+    "sectionChanged": "Schimbat",
+    "sectionFixed": "Reparat",
+    "empty": "Nu există versiuni de afișat.",
+    "versions": "Versiuni",
+    "earlier": "Mai vechi"
+  },
+  "aboutModal": {
+    "appName": "Spicy Lyrics TTML Tool",
+    "description": "Scrie și sincronizează versuri cuvânt cu cuvânt pentru Spicy Lyrics",
+    "maintainers": "Responsabili și contribuitori",
+    "forkMaintainer": "Responsabil și contribuitor",
+    "visitWebsite": "Vizitează site-ul",
+    "credits": "Credite și notificări ale terților",
+    "creditsShow": "Afișează detaliile",
+    "creditsHide": "Ascunde detaliile",
+    "creditsIntro": "Acest proiect include lucrări adaptate din următoarele proiecte open-source.",
+    "creditRoles": {
+      "spicyLyrics": "Afișarea versurilor și fontul, de Spikerko și contribuitori",
+      "fork": "Editorul din care provine acest instrument",
+      "prosodic": "Motor și dicționar pentru despărțirea în silabe",
+      "spring": "Calculul animațiilor cu arc, de Fraktality",
+      "kuromoji": "Citește textul japonez pentru romanizare",
+      "ipadic": "Dicționarul japonez folosit de kuromoji",
+      "kuroshiro": "Reguli pentru scrierea japonezei cu litere latine",
+      "jyutping": "Romanizarea cantonezei"
+    },
+    "community": "Comunitate și contribuții",
+    "communityDesc": "Ajută-ne să îmbunătățim instrumentul contribuind cu cod, raportând probleme sau oferind traduceri.",
+    "github": "Dă o stea pe GitHub",
+    "buildDetails": "Detalii versiune",
+    "betaVersion": "{version} Beta {number}",
+    "buildDate": "Data compilării: {date}",
+    "gitCommit": "Commit Git: {commit}",
+    "platform": "Platformă: {platform}",
+    "contributors": "Contribuitori",
+    "viewContributors": "Vezi contribuitorii",
+    "contributorProfiles": "Profilurile contribuitorilor",
+    "contributorTooltip": "{name} – contribuții: {count}",
+    "openContributorProfile": "Deschide profilul GitHub al lui {name}",
+    "unknown": "Necunoscut"
+  },
+  "reportDialog": {
+    "problemTitle": "Raportează o problemă",
+    "suggestionTitle": "Sugerează ceva",
+    "kind": "Ce trimiți",
+    "problem": "Problemă",
+    "suggestion": "Sugestie",
+    "problemIntro": "Deschide un raport de eroare pe GitHub cu aceste detalii deja completate. Descrie acolo ce ai făcut și ce nu a mers.",
+    "suggestionIntro": "Deschide o cerere de funcție pe GitHub cu aceste detalii deja completate. Descrie acolo ce ți-ai dori.",
+    "details": "Detalii din aplicație",
+    "collecting": "Se adună detaliile...",
+    "hidden": "Cheile, tokenurile, detaliile linkurilor și numele folderului tău de utilizator sunt ascunse.",
+    "discordHint": "Nu ai cont GitHub? Copiază detaliile și publică-le în forumul #ttml-tool de pe Discordul Spicy Lyrics.",
+    "openForum": "Deschide forumul",
+    "copy": "Copiază detaliile",
+    "copied": "Copiat",
+    "copyFailed": "Nu s-a putut copia. Selectează detaliile și copiază-le singur.",
+    "tooLong": "Erorile recente nu au încăput în link, așa că toate detaliile sunt în clipboard. Lipește-le în raport.",
+    "openGitHub": "Deschide pe GitHub"
+  },
+  "spectrogramLanes": {
+    "settingTitle": "Piste separate",
+    "settingDesc": "Afișează versurile vocilor de fundal pe o pistă proprie, sub versurile principale. Pistele sunt doar pentru afișare: schimbă rolul unui vers în modul editare.",
+    "menu": "Piste",
+    "visibleLanes": "Arată pistele",
+    "duetLane": "Pistă separată pentru duet",
+    "lane": {
+      "main": "Principal",
+      "duet": "Duet",
+      "bg": "Fundal"
+    }
+  },
+  "spectrogramLineEnds": {
+    "mergedHandle": "Finalul rândului și al ultimului cuvânt. Trage cu Alt ca să muți doar unul.",
+    "wordEndHandle": "Finalul ultimului cuvânt",
+    "lineEndHandle": "Finalul rândului"
+  },
+  "spectrogram": {
+    "invalidEndTime": "Nu se poate selecta acest timp de sfârșit",
+    "noAudioLoaded": "Încarcă un fișier audio pentru a afișa spectrograma",
+    "loadAudio": "Încarcă un fișier audio",
+    "showUnselectedLines": "Arată versurile neselectate",
+    "settings": "Setările spectrogramei",
+    "fftSize": "Dimensiune FFT",
+    "resolution": "Rezoluție FFT",
+    "height": "Înălțimea afișajului",
+    "frequencyScale": "Scară de frecvență",
+    "scale": {
+      "linear": "Liniară",
+      "log": "Log",
+      "mel": "Mel"
+    },
+    "topFrequency": "Frecvența maximă",
+    "top": {
+      "full": "Completă",
+      "voice": "Voce"
+    }
+  },
+  "spectrogramFollow": {
+    "toggle": "Urmărește cursorul de redare",
+    "shortcut": "Spectrogramă - Activează/dezactivează urmărirea cursorului de redare",
+    "setting": "Urmărește cursorul de redare",
+    "settingDesc": "Derulează spectrograma ca cursorul de redare să rămână vizibil. Derularea sau tragerea o pune pe pauză până apeși redare sau o lași un moment.",
+    "style": "Mod de urmărire",
+    "page": "Pe pagini",
+    "pageDesc": "Sare înainte când cursorul iese din vizualizare.",
+    "continuous": "Continuu",
+    "continuousDesc": "Derulează odată cu cursorul și îl ține în centru."
+  },
+  "export": {
+    "recoveryUntimed": "Acest export de recuperare conține versuri nesincronizate. Verifică sincronizarea înainte de trimitere.",
+    "recoveryReviewFailed": "Verificările de sincronizare nu au putut rula. Revizuiește versurile recuperate înainte de trimitere."
+  },
+  "domainMigration": {
+    "notice": {
+      "backup": "Descarcă backup",
+      "later": "Mai târziu"
+    },
+    "transfer": {
+      "counts": "{projects, plural, one {# proiect} few {# proiecte} other {# de proiecte}}, {settings, plural, one {# setare} few {# setări} other {# de setări}}, {shortcuts, plural, one {# scurtătură} few {# scurtături} other {# de scurtături}}",
+      "includesToken": "Include tokenul tău Genius",
+      "includesAppearance": "Include fundalul, presetările și fontul tău",
+      "ready": "Totul e pregătit pentru copierea datelor.",
+      "readFailed": "Nu s-au putut citi datele de pe acest site.",
+      "popupBlocked": "Browserul a blocat fereastra nouă. Permite ferestrele pop-up și încearcă din nou sau descarcă o copie de rezervă.",
+      "waiting": "Se așteaptă deschiderea celuilalt site...",
+      "preparing": "Se pregătesc datele tale...",
+      "finishThere": "Verifică și finalizează în fereastra nouă.",
+      "done": "Copiat. Datele tale de pe acest site nu s-au schimbat.",
+      "timedOut": "Celălalt site nu a răspuns la timp. Datele tale de pe acest site nu s-au schimbat. Încearcă din nou.",
+      "stopped": "Cealaltă fereastră s-a închis înainte de finalizarea copierii. Datele tale de pe acest site nu s-au schimbat.",
+      "failed": "Copierea a eșuat. Datele tale de pe acest site nu s-au schimbat.",
+      "sendTitle": "Copiază datele tale pe {address}",
+      "checking": "Se verifică datele tale...",
+      "copyNote": "Aceasta este o copie unică, nu o sincronizare. Modificările făcute ulterior rămân pe site-ul unde le faci.",
+      "private": "Datele tale trec direct între cele două ferestre ale browserului și nu sunt încărcate niciodată.",
+      "copy": "Copiază datele mele",
+      "connecting": "Se conectează la celălalt site...",
+      "copyName": "{name} (copie)",
+      "opening": "Copiat. Se deschide TTML Tool...",
+      "applyFailed": "Datele copiate nu au putut fi salvate aici. Datele de pe celălalt site nu s-au schimbat.",
+      "invalidLink": "Această pagină funcționează doar dacă o deschide site-ul cu datele tale. Începe de pe acel site.",
+      "receiving": "Se primesc datele tale...",
+      "receiveFailed": "Datele nu au ajuns complet. Încearcă din nou de pe site-ul cu datele tale.",
+      "review": "O parte din aceste date există deja aici. Alege ce păstrezi.",
+      "receiveTitle": "Primește datele tale",
+      "projectsKept": "Proiectele deja existente aici nu sunt suprascrise niciodată. Dacă celălalt site are o versiune mai nouă, aceasta este adăugată lângă a ta ca o copie.",
+      "useSettings": "Folosește valoarea de pe celălalt site pentru setările care diferă",
+      "useShortcuts": "Folosește scurtăturile de pe celălalt site acolo unde diferă",
+      "useToken": "Folosește tokenul Genius de pe celălalt site",
+      "useAppearance": "Folosește fundalul, presetările și fontul de pe celălalt site",
+      "finish": "Finalizează copierea",
+      "downloadReceived": "Descarcă datele primite",
+      "invalidTitle": "Această pagină nu este disponibilă aici",
+      "invalidBody": "Datele pot fi copiate doar între site-urile oficiale TTML Tool."
+    },
+    "beta": {
+      "offerTitle": "Ai proiecte pe site-ul stabil?",
+      "note": "Poți aduce o copie aici. Este o copie unică, nu o sincronizare, așa că apoi cele două site-uri vor diferi.",
+      "bring": "Adu datele mele din versiunea stabilă",
+      "copied": "Datele tale au fost copiate aici",
+      "reload": "Reîncarcă pentru a le vedea",
+      "sectionTitle": "Date de pe site-ul stabil",
+      "again": "Poți copia din nou mai târziu. Nimic din ce există deja aici nu este suprascris decât dacă alegi asta."
+    }
+  }
+}

@@ -1,0 +1,2137 @@
+{
+  "changeNotes": {
+    "viewCommits": "Commits bekijken op GitHub"
+  },
+  "updatedToast": {
+    "message": "Bijgewerkt naar v{version}",
+    "seeChanges": "Bekijk wat er is veranderd",
+    "setting": "Na een update laten zien wat er is veranderd",
+    "settingDesc": "Toont bij de eerste start van een nieuwe versie een korte melding met een link naar het wijzigingslogboek."
+  },
+  "app": {
+    "error": {
+      "title": "Oeps, er is een fout opgetreden!",
+      "description": "Er is een fout opgetreden in TTML Tool.",
+      "checkDevTools": "Details staan in de ontwikkelaarstools.",
+      "saveLyrics": "Probeer de huidige songteksten op te slaan",
+      "tryRestart": "Probeer de app opnieuw te laden",
+      "details": "Foutdetails:"
+    },
+    "update": {
+      "updateAvailable": "Update beschikbaar: {version}",
+      "installError": "Fout bij het installeren van de update"
+    },
+    "empty": {
+      "title": "Geen songtekstregels",
+      "description": "Voeg regels toe via het lint hierboven, of open of importeer songteksten via het menu Bestand."
+    },
+    "window": {
+      "minimize": "Venster minimaliseren",
+      "maximize": "Venster maximaliseren",
+      "restore": "Venster herstellen",
+      "close": "Venster sluiten"
+    }
+  },
+  "onlineImport": {
+    "noLyricsLabel": "Geen songteksten beschikbaar voor dit nummer."
+  },
+  "preview": {
+    "untimedLines": "{count, plural, one {# regel heeft nog geen timing} other {# regels hebben nog geen timing}}",
+    "jumpToUntimed": "Synchroniseer de eerste regel zonder timing"
+  },
+  "previewProblems": {
+    "count": "{count, plural, one {# woord heeft een timingprobleem} other {# woorden hebben timingproblemen}}",
+    "jump": "Selecteer het eerste",
+    "untimed": "Geen timing in een getimede regel",
+    "untimedLine": "Nog niet getimed",
+    "endsBeforeStart": "Eindigt voordat het begint",
+    "startsBeforeLine": "Begint voor zijn regel",
+    "endsAfterLine": "Eindigt na zijn regel"
+  },
+  "beginnerGuide": {
+    "empty": {
+      "open": "Songtekstbestand openen",
+      "start": "Gids starten",
+      "import": "Songteksten importeren",
+      "write": "Schrijf eerst de tekst"
+    },
+    "welcome": {
+      "open": "Songtekstbestand openen",
+      "title": "Maak je eerste gesynchroniseerde TTML",
+      "description": "De gids blijft bij je, opent de juiste hulpmiddelen en wacht tot elke vereiste taak echt klaar is.",
+      "own": "Begeleid me bij mijn eerste TTML",
+      "skip": "Voorlopig overslaan"
+    },
+    "sync": {
+      "wordProgress": "Woorden met timing: {timed} / {total}",
+      "open": "Timing openen"
+    },
+    "menu": "Gids starten",
+    "restore": "Gids tonen",
+    "progress": "Stap {current} van {total}",
+    "tuck": "Wegstoppen",
+    "exit": "Gids afsluiten",
+    "beforeStart": {
+      "title": "Voordat je begint:",
+      "text": "Je kunt het uiterlijk van de editor aanpassen. Open hieronder de instellingen. Probeer de eenvoudige indeling, of kies de geavanceerde indeling voor volledige controle.",
+      "link": "Uiterlijk van de editor aanpassen"
+    },
+    "status": {
+      "complete": "Klaar. De tool heeft gedetecteerd dat deze stap voltooid is."
+    },
+    "readMore": "Volledige gids",
+    "continue": "Doorgaan",
+    "review": {
+      "confirm": "Ik heb de songtekst gecontroleerd"
+    },
+    "test": {
+      "open": "Teststappen openen"
+    },
+    "audio": {
+      "choose": "Audio kiezen"
+    },
+    "songwriters": {
+      "open": "Metagegevens openen"
+    },
+    "export": {
+      "save": "TTML opslaan"
+    },
+    "genius": {
+      "title": "Genius-toegangstoken maken",
+      "step1": "1. Open Genius API Clients en meld je aan.",
+      "step2": "2. Kies New API Client, geef hem een herkenbare appnaam en vul het verplichte veld voor de appwebsite in.",
+      "step3": "3. Sla de client op en kies daarna Generate Access Token.",
+      "step4": "4. Kopieer het Client Access Token, niet de Client ID of het Client Secret.",
+      "reuse": "De tool slaat dit token lokaal op en hergebruikt het voor het importeren van songteksten en het opzoeken van liedschrijvers.",
+      "openPortal": "Genius API Clients openen",
+      "paste": "Token plakken in Genius-import"
+    },
+    "finish": "Gids voltooien",
+    "steps": {
+      "intro": {
+        "title": "Lees eerst de volledige gids",
+        "description": "Deze ingebouwde gids is een praktische aanvulling op de volledige TTML-gids. Lees de volledige gids voor de concepten en houd dit paneel open terwijl je ze in de editor toepast.",
+        "waiting": "Lees de volledige gids en ga verder wanneer je klaar bent om te beginnen."
+      },
+      "audio": {
+        "title": "Importeer het nummer",
+        "description": "Kies precies de opname waarvoor je de songtekst maakt. De gids gaat verder zodra het geluid is geladen.",
+        "waiting": "Gebruik ‘Audio kiezen’ hieronder en wacht tot het laden klaar is."
+      },
+      "lyrics": {
+        "title": "Importeer de songtekst",
+        "description": "Kies hieronder een bron voor de songtekst. Het importscherm opent; bovenaan wissel je tussen Plakken, LRCLIB en Genius, je ruimt de tekst op en importeert hem.",
+        "waiting": "Kies hieronder een bron en importeer de songtekst vanuit het importscherm."
+      },
+      "review": {
+        "title": "Controleer songtekst en regeltypen",
+        "description": "Vergelijk elke regel met de opname. Dubbelklik op woorden om ze te corrigeren; selecteer regels om achtergrondzang of duet te markeren. Verwijder lege regels en bevestig hieronder.",
+        "waiting": "De structuur is geldig. Lees de songtekst uit en bevestig daarna je controle.",
+        "waitingEmptyLines": "Er staat nog minstens één lege regel. Verwijder of vul die voordat je bevestigt."
+      },
+      "sync": {
+        "title": "Synchroniseer elk woord",
+        "description": "Open Timing, selecteer het eerste woord en druk op Space. Gebruik F om te starten, G tussen woorden en H bij pauzes of regeleinden. Elk woord moet een geldige timing krijgen.",
+        "waiting": "Open Timing en blijf synchroniseren. Deze stap is klaar zodra elk relevant woord een geldige begin- en eindtijd heeft."
+      },
+      "songwriters": {
+        "title": "Voeg liedschrijvers toe",
+        "description": "Open de metadata en kies ‘Songwriters zoeken’, of typ de echte naam van elke songwriter. De gids detecteert wanneer er minstens één is opgeslagen.",
+        "waiting": "Open de metadata en voeg minstens één songwriter toe."
+      },
+      "export": {
+        "title": "Exporteer de TTML",
+        "description": "Sla de afgeronde TTML op. Deze stap is pas voltooid als er echt een bestand is geschreven.",
+        "waiting": "Kies TTML opslaan en sla het bestand op via de bestandskiezer."
+      },
+      "test": {
+        "title": "Lokaal testen",
+        "description": "Upload het opgeslagen bestand in Spicy Lyrics en controleer het inlezen, de opmaak en de timing.",
+        "waiting": "Open de instructies voor lokaal testen, controleer het bestand in Spicy Lyrics en rond daarna de gids af."
+      }
+    }
+  },
+  "importLyrics": {
+    "title": "Songteksten importeren",
+    "description": "Plak een songtekst of zoek hem online, ruim hem op en importeer.",
+    "sourceLabel": "Bron van de songtekst",
+    "paste": "Plakken",
+    "textLabel": "Songtekst",
+    "textPlaceholder": "Plak de songtekst hier, één regel per rij. Sectiekoppen zoals [Chorus] staan op een eigen rij.",
+    "backToText": "Terug naar de tekst",
+    "showResults": "Zoekresultaten tonen",
+    "usingTrack": "Gegevens van {title} door {artist}",
+    "dropTrack": "Deze gegevens niet gebruiken",
+    "prepareTitle": "Opschonen",
+    "processHint": "Splitst woorden, ruimt leestekens en spaties op en zet zang tussen haakjes op achtergrondregels.",
+    "splitSyllables": "Lettergrepen splitsen",
+    "splitHint": "Markeert lettergrepen met het woordscheidingsteken, volgens je segmentatie-instellingen en geleerde splitsingen. Corrigeer de markeringen in de tekst voordat je importeert.",
+    "splitDone": "Lettergrepen gemarkeerd. Controleer ze voordat je importeert.",
+    "splitNothing": "Niets om te splitsen.",
+    "processNothing": "Niets te wijzigen.",
+    "autoProcess": "Songtekst verwerken bij plakken of kiezen",
+    "autoProcessed": "Songtekst verwerkt.",
+    "undoProcess": "Ongedaan maken",
+    "restoreOriginal": "Oorspronkelijke tekst herstellen",
+    "sectionsTitle": "Sectiekoppen",
+    "sectionsFound": "{count, plural, one {# kop gevonden} other {# koppen gevonden}}",
+    "makeSections": "Secties maken",
+    "makeSectionsHint": "Elke kop begint een sectie.",
+    "removeHeaders": "Verwijderen",
+    "removeHeadersHint": "Haalt de koprijen uit de songtekst.",
+    "findSongwriters": "Songwriters toevoegen uit MusicBrainz en Genius",
+    "textFormat": "Tekstopmaak",
+    "reviewSections": "Secties controleren",
+    "reviewHint": "Corrigeer verkeerd geraden types. Je kunt secties later hernoemen door in de editor op hun naam te klikken.",
+    "sectionLabel": "Sectienaam",
+    "sectionCategory": "Sectiecategorie",
+    "lowConfidence": "Categorie geraden. Controleer hem.",
+    "importSuccess": "{count, plural, one {# regel geïmporteerd.} other {# regels geïmporteerd.}}",
+    "importFailed": "Kan deze songtekst niet lezen. Controleer de tekst en de instellingen voor tekstopmaak.",
+    "stepsLabel": "Importstappen",
+    "stepText": "Tekst bewerken",
+    "processSteps": {
+      "advanced": "Geavanceerd",
+      "removeInlineBrackets": "Notities in de regel verwijderen",
+      "removeInlineBracketsHint": "Haalt [notities] midden in een regel weg. Koprijen blijven staan.",
+      "backgroundVocals": "Haakjes naar achtergrond",
+      "backgroundVocalsHint": "Zet (zang) op een eigen achtergrondregel.",
+      "capitalizeBackground": "Hoofdletter voor achtergrond",
+      "capitalizeBackgroundHint": "Begint elke achtergrondregel met een hoofdletter.",
+      "emDashes": "Gedachtestreepjes",
+      "emDashesHint": "Maakt van dubbele en losse streepjes een lang gedachtestreepje.",
+      "splitHyphens": "Woorden met koppelteken splitsen",
+      "splitHyphensHint": "Splitst woorden als mm-hmm na het koppelteken.",
+      "splitCjk": "CJK-tekst splitsen",
+      "splitCjkHint": "Splitst Japans in woorden, Chinees en Koreaans in tekens, en tekst waar het schrift wisselt.",
+      "punctuationSpacing": "Leestekens opschonen",
+      "punctuationSpacingHint": "Eén spatie na komma's, geen voor leestekens, en aanhalingstekens blijven bij hun woord.",
+      "collapseSpaces": "Spaties samenvoegen",
+      "collapseSpacesHint": "Maakt van meerdere spaties achter elkaar één.",
+      "splitWords": "Splitsen bij spaties",
+      "splitWordsHint": "Markeert elke spatie als woordgrens voor de import."
+    }
+  },
+  "lyricMarkup": {
+    "section": "Sectie: {label}",
+    "joinSyllables": "Lettergrepen samenvoegen",
+    "toolbar": "Regelhulpmiddelen",
+    "background": "Achtergrondregel",
+    "duet": "Duetregel",
+    "split": "Lettergreep splitsen of samenvoegen",
+    "hint": "Alt+klik tussen letters om te splitsen, klik op een punt om samen te voegen. Alt+C wijzigt een sectie.",
+    "headerText": "Koptekst",
+    "category": "Categorie",
+    "gutter": {
+      "background": "Achtergrond",
+      "duet": "Duet",
+      "translation": "Vertaling",
+      "romanization": "Romanisering",
+      "removed": "Verwijderd",
+      "dropped": "Niet geïmporteerd",
+      "missingTranslation": "Vertaling ontbreekt",
+      "missingRomanization": "Romanisering ontbreekt"
+    },
+    "search": {
+      "label": "Zoeken en vervangen",
+      "find": "Zoeken",
+      "replace": "Vervangen door",
+      "matchCase": "Hoofdlettergevoelig",
+      "wholeWord": "Heel woord",
+      "regex": "Patroon gebruiken (regex)",
+      "inSelection": "Alleen in de selectie",
+      "showList": "Alle resultaten tonen",
+      "listLabel": "Resultaten",
+      "rows": "Regels om te doorzoeken",
+      "rowsAll": "Alle regels",
+      "rowsLyrics": "Alleen songtekst",
+      "rowsTranslations": "Vertalingen en romanisering",
+      "previous": "Vorig resultaat",
+      "next": "Volgend resultaat",
+      "toggleReplace": "Vervangen tonen",
+      "close": "Zoeken sluiten",
+      "replaceOne": "Vervangen",
+      "replaceAll": "Alles vervangen",
+      "replaceThis": "Dit resultaat vervangen",
+      "count": "{count, plural, one {# resultaat} other {# resultaten}}",
+      "position": "{current} van {count}",
+      "noMatches": "Geen resultaten",
+      "replaced": "{count, plural, one {# resultaat vervangen} other {# resultaten vervangen}}",
+      "invalid": "Patroon is ongeldig"
+    }
+  },
+  "copyAsText": {
+    "menu": "Kopiëren als tekst...",
+    "title": "Kopiëren als tekst",
+    "description": "Kopieer de songtekst als platte tekst, opgemaakt voor de plek waar je hem plakt.",
+    "textLabel": "Tekst om te kopiëren",
+    "editHint": "Pas de tekst hier aan voordat je kopieert als dat nodig is.",
+    "editedHint": "Een instelling wijzigen bouwt de tekst opnieuw op en gooit je aanpassingen weg.",
+    "style": "Stijl",
+    "styles": {
+      "plain": "Platte tekst",
+      "genius": "Genius",
+      "custom": "Aangepast"
+    },
+    "headers": "Sectiekoppen",
+    "sectionGaps": "Lege regel tussen secties",
+    "voiceTags": "Cursief en vet voor andere zangers",
+    "background": "Achtergrondzang",
+    "backgroundOptions": {
+      "inline": "Na hun regel",
+      "inlineHint": "Tussen haakjes aan het eind van de regel waar ze bij horen",
+      "ownLine": "Op een eigen regel",
+      "ownLineHint": "Tussen haakjes op een aparte regel",
+      "omit": "Weglaten"
+    },
+    "lines": "Regels",
+    "linesOptions": {
+      "original": "Origineel",
+      "translation": "Vertaling",
+      "romanization": "Romanisatie"
+    },
+    "linesHint": "Elke regel wordt vervangen, zoals op een vertaalpagina van Genius. Regels zonder blijven zoals ze zijn.",
+    "keepOriginal": "Originele regel boven elke regel",
+    "copied": "Songtekst gekopieerd",
+    "copyFailed": "Kan de songtekst niet kopiëren"
+  },
+  "editAsText": {
+    "menuItem": "Bewerken als tekst...",
+    "title": "Bewerken als tekst",
+    "description": "Bewerk de hele songtekst als platte tekst. Woorden die je niet wijzigt, houden hun timing.",
+    "textLabel": "Songtekst",
+    "toolsHint": "Songteksten verwerken en Lettergrepen splitsen werken op de geselecteerde regels, of op alles als er niets is geselecteerd.",
+    "nothingToProcess": "Niets te wijzigen.",
+    "summaryTitle": "Wijzigingen",
+    "unchanged": "{count, plural, one {# regel ongewijzigd} other {# regels ongewijzigd}}",
+    "edited": "{count, plural, one {# regel bewerkt} other {# regels bewerkt}}",
+    "editedHint": "Timing blijft behouden waar woorden overeenkomen.",
+    "moved": "{count, plural, one {# regel verplaatst} other {# regels verplaatst}}",
+    "added": "{count, plural, one {# regel toegevoegd} other {# regels toegevoegd}}",
+    "removed": "{count, plural, one {# regel verwijderd} other {# regels verwijderd}}",
+    "noChanges": "Nog geen wijzigingen.",
+    "droppedTimings": "{count, plural, one {# getimed woord verliest zijn timing} other {# getimede woorden verliezen hun timing}}",
+    "lineNumber": "Regel {line}",
+    "more": "{count, plural, one {en # meer} other {en # meer}}",
+    "help": "Nieuwe woorden komen binnen zonder timing. Regels die alleen verplaatst zijn, houden hun timing. Toepassen is één stap ongedaan maken.",
+    "apply": "Toepassen",
+    "applied": "Tekst toegepast. Ongedaan maken draait het in één stap terug.",
+    "failed": "Kan de tekst niet toepassen. Controleer hem en probeer het opnieuw."
+  },
+  "importChooser": {
+    "options": {
+      "plainText": {
+        "title": "Plakken",
+        "description": "Plak songteksten en kies hoe regels, vertalingen, romanisatie en woordsplitsingen worden verwerkt."
+      },
+      "lrclib": {
+        "title": "LRCLIB",
+        "description": "Zoek in LRCLIB op nummer en artiest en haal de songtekst op als platte tekst."
+      },
+      "genius": {
+        "title": "Genius",
+        "description": "Zoek met je toegangstoken op Genius naar songteksten en liedschrijvers."
+      }
+    }
+  },
+  "confirmDialog": {
+    "cancel": "Annuleren",
+    "confirm": "Bevestigen",
+    "delete": {
+      "title": "\"{name}\" verwijderen?",
+      "description": "Dit kan niet ongedaan worden gemaakt.",
+      "confirm": "Verwijderen"
+    },
+    "useMetadataName": {
+      "title": "Naam uit metagegevens gebruiken?",
+      "description": "\"{name}\" als bestandsnaam gebruiken?"
+    },
+    "newFile": {
+      "title": "Nieuwe songtekst beginnen?",
+      "description": "Je hebt niet-opgeslagen wijzigingen. Als je doorgaat, zullen deze wijzigingen verloren gaan. Weet je zeker dat je een nieuw bestand wilt aanmaken?",
+      "descriptionLoaded": "De geopende songtekst wordt gesloten. Nieuwe songtekst beginnen?"
+    },
+    "untimedLyrics": {
+      "title": "Songtekst zonder timing",
+      "description": "Sommige regels of woorden hebben nog geen timing. Wil je ze corrigeren of toch exporteren?",
+      "exportAnyway": "Toch exporteren",
+      "fixIt": "Corrigeren"
+    },
+    "syncLineTimestamps": {
+      "title": "Regeltijden afstemmen op woorden?",
+      "description": "Dit stemt de begin- en eindtijd van elke regel af op het eerste en laatste woord. Doorgaan?"
+    },
+    "openFile": {
+      "title": "Ander bestand openen?",
+      "description": "Je hebt niet-opgeslagen wijzigingen. Als je doorgaat, gaan deze wijzigingen verloren. Weet je zeker dat je een nieuw bestand wilt openen?"
+    },
+    "importFile": {
+      "title": "Nieuwe songtekst importeren?",
+      "description": "Je hebt niet-opgeslagen wijzigingen. Als je doorgaat, gaan deze wijzigingen verloren. Weet je zeker dat je nieuwe songteksten wilt importeren?"
+    },
+    "discardTextEdits": {
+      "title": "Je wijzigingen verwerpen?",
+      "description": "De tekst heeft wijzigingen die je niet hebt toegepast. Als je nu sluit, gaan ze verloren.",
+      "discard": "Verwerpen",
+      "keepEditing": "Verder bewerken"
+    },
+    "noSongwriter": {
+      "description": "Er zijn geen liedschrijvers toegevoegd. Toch opslaan?"
+    },
+    "newProject": {
+      "title": "Nieuw project maken?",
+      "description": "Je hebt niet-opgeslagen wijzigingen. Als je doorgaat, gaan ze verloren. Weet je zeker dat je een nieuw project wilt maken?"
+    }
+  },
+  "logoColor": {
+    "title": "Logokleur",
+    "description": "Kies een kleur voor het logo in de titelbalk en op het welkomstscherm van de gids.",
+    "descriptionDesktop": "Kies een kleur voor het venster- en taakbalkpictogram van de app en op Windows voor de snelkoppelingen op het bureaublad en in het menu Start.",
+    "colorLabel": "Kleur",
+    "customLabel": "Aangepaste logokleur",
+    "designNote": "Het logo is alleen te zien als het Spicy Lyrics-ontwerp aan staat.",
+    "presets": {
+      "default": "Standaard",
+      "defaultDesc": "De eigen kleur van het ontwerp",
+      "lilac": "Lila",
+      "lilacDesc": "Uit het v3-logo",
+      "purple": "Paars",
+      "purpleDesc": "Uit het veelkleurige logo",
+      "red": "Rood",
+      "redDesc": "Uit het v0.9-logo",
+      "gold": "Goud",
+      "green": "Groen",
+      "blue": "Blauw",
+      "white": "Wit",
+      "custom": "Aangepast",
+      "customDesc": "Kies een willekeurige kleur"
+    }
+  },
+  "common": {
+    "close": "Sluiten",
+    "autoDetect": "Automatische detectie",
+    "about": "Informatie",
+    "cancel": "Annuleren",
+    "save": "Opslaan",
+    "search": "Zoeken",
+    "success": "Herstellen gelukt",
+    "error": "Gegevens beschadigd of verloren",
+    "apply": "Toepassen",
+    "confirm": "Bevestigen",
+    "back": "Terug",
+    "deleteSuccess": "Verwijderd",
+    "time": "Tijd",
+    "restore": "Herstellen",
+    "loading": "Laden...",
+    "remove": "Verwijderen",
+    "clickToSet": "Klik om in te stellen ",
+    "move": "Verplaatsen",
+    "copy": "Kopiëren",
+    "reset": "Opnieuw instellen",
+    "preview": "Voorbeeld"
+  },
+  "dialog": {
+    "openFilesIgnored": "{count, plural, one {# bestand is overgeslagen} other {# bestanden zijn overgeslagen}}: open één songtekstbestand en één audiobestand tegelijk.",
+    "createProjectPrompt": {
+      "title": "Een project aanmaken?",
+      "description": "Bewaar de audio en songteksten bij elkaar in een projectmap.",
+      "ignore": "Negeer",
+      "create": "Map maken",
+      "link": "Bestanden op hun plaats houden",
+      "linkDescription": "Of laat de bestanden staan: het project onthoudt alleen hun locaties. Het oorspronkelijke TTML-bestand wordt alleen bijgewerkt als je zelf opslaat."
+    },
+    "linkProject": {
+      "audioTitle": "Selecteer het audiobestand dat je hebt geladen",
+      "lyricTitle": "Kies het TTML-bestand waarnaar dit project opslaat"
+    },
+    "createProject": {
+      "parentTitle": "Kies waar de projectmap moet worden gemaakt",
+      "title": "Kies of maak een map voor het nieuwe project"
+    },
+    "openProject": {
+      "title": "Projectmap kiezen"
+    },
+    "saveProject": {
+      "title": "Kies of maak een projectmap"
+    },
+    "openWorkspace": {
+      "title": "Kies een werkruimtemap met projecten"
+    }
+  },
+  "commandPalette": {
+    "title": "Opdrachtpalet",
+    "placeholder": "Opdrachten en instellingen zoeken",
+    "noResults": "Geen overeenkomende opdrachten of instellingen",
+    "settingTag": "Voorkeuren",
+    "hint": "Pijltjestoetsen om te bewegen, Enter om uit te voeren, Esc om te sluiten",
+    "notRunnable": "Kan deze opdracht niet uitvoeren. Geef hem een sneltoets in Voorkeuren en probeer het opnieuw.",
+    "menu": "Opdrachtpalet...",
+    "shortcut": "Beeld - Opdrachtpalet openen",
+    "shortcutAlternate": "Beeld - Opdrachtpalet openen (alternatieve sneltoets)"
+  },
+  "projectsDialog": {
+    "title": "Projecten",
+    "tabProject": "Project",
+    "tabRecent": "Recent",
+    "tabWorkspace": "Werkruimte",
+    "tabLinked": "Gekoppeld",
+    "linkedHint": "Projecten die hun TTML en audio in hun originele mappen bewaren. Maak er een door Bestanden op hun plaats houden te kiezen wanneer de app aanbiedt een project te maken.",
+    "noLinked": "Nog geen gekoppelde projecten",
+    "createNew": "Nieuw project",
+    "folderBadge": "Projectmap",
+    "linkedBadge": "Gekoppelde bestanden",
+    "openFolder": "Map openen",
+    "openLinkedFolder": "Projectenmap openen",
+    "save": "Opslaan",
+    "browse": "Blader...",
+    "loading": "Laden...",
+    "noRecent": "Geen recente projecten",
+    "noProject": "Momenteel is er geen project geopend",
+    "noMatches": "Geen projecten komen overeen met je zoekopdracht",
+    "searchPlaceholder": "Zoek op naam of locatie",
+    "removeLinkTitle": "Gekoppeld project verwijderen?",
+    "removeLinkDescription": "Het project wordt uit de app verwijderd. Je TTML- en audiobestanden worden niet verwijderd.",
+    "showBackup": "Back-uplocatie tonen"
+  },
+  "projectBrowser": {
+    "fileMissing": "{file} (ontbreekt)",
+    "noAudio": "Geen audio",
+    "noLyric": "Geen songteksten"
+  },
+  "workspace": {
+    "empty": "Geen projecten gevonden. Selecteer een werkruimtemap om te scannen.",
+    "foundCount": "{count, plural, one {# project gevonden} other {# projecten gevonden}}",
+    "importable": "Importeerbaar",
+    "scanning": "Scannen...",
+    "selectFolder": "Werkruimtemap selecteren...",
+    "unknown": "Onbekend",
+    "noProjectsFound": "Geen projecten gevonden in deze map",
+    "projectsFound": "{count, plural, one {# project gevonden} other {# projecten gevonden}}",
+    "scanFailed": "Werkruimtemap scannen mislukt"
+  },
+  "ribbonBar": {
+    "advancedTooltip": "Geldt voor de linten Bewerken, Timing en Voorbeeld.",
+    "tooltips": {
+      "newLyricLine": "Voegt een lege regel toe aan het einde van de songtekst.",
+      "bgLyric": "Markeert de geselecteerde regels als achtergrondzang.",
+      "duetLyric": "Markeert de geselecteerde regels als gezongen door de tweede zanger.",
+      "ignoreSync": "De synchronisatietoetsen slaan de geselecteerde regels over, zodat je ze niet timet."
+    },
+    "editMode": {
+      "multipleValues": "Meerdere waarden…",
+      "duration": "Duur",
+      "showTranslation": "Vertaalregel tonen",
+      "showRomanization": "Romanisatieregel tonen",
+      "showWordRomanizationInput": "Romanisatie per woord tonen",
+      "romanization": {
+        "section": "Romanisatie",
+        "ja": "Japans (romaji)",
+        "zh": "Chinees (pinyin)",
+        "yue": "Kantonees (jyutping)",
+        "ko": "Koreaans (herziene romanisatie)"
+      },
+      "new": "Nieuw",
+      "lyricLine": "Songtekstregel",
+      "lineTiming": "Regeltiming",
+      "startTime": "Begintijd",
+      "endTime": "Eindtijd",
+      "lineProperties": "Regeleigenschappen",
+      "bgLyric": "Achtergrondzang",
+      "duetLyric": "Duetzang",
+      "ignoreSync": "Overslaan bij synchroniseren",
+      "wordTiming": "Woordtiming",
+      "wordProperties": "Woordeigenschappen",
+      "wordContent": "Woordinhoud",
+      "romanWord": "Romanisatie van woord",
+      "secondaryContent": "Secundaire inhoud",
+      "translatedLyric": "Vertaling",
+      "romanLyric": "Romanisatie",
+      "auxiliaryLineDisplay": "Hulpregels tonen",
+      "previewPanel": "Voorbeeldpaneel",
+      "playbackTracking": "Volgen",
+      "autoScroll": "Automatisch scrollen",
+      "highlightActiveLine": "Regel markeren"
+    },
+    "previewMode": {
+      "mode": "Modus",
+      "standard": "Standard",
+      "timing": "Timing",
+      "spicy": "Spicy Lyrics",
+      "simpleLyrics": "Eenvoudige songtekstmodus",
+      "background": "Achtergrond",
+      "backgroundAnimated": "Geanimeerd",
+      "backgroundColor": "Kleur",
+      "backgroundStatic": "Statisch",
+      "lyrics": "Songteksten",
+      "showTranslation": "Vertaling tonen",
+      "showRoman": "Romanisatie tonen",
+      "fadeWidth": "Vervagingsbreedte",
+      "instantFade": "Markering direct wissen",
+      "showFps": "Toon FPS",
+      "autoScroll": "Automatisch scrollen"
+    },
+    "syncMode": {
+      "syncAdjustment": "Verschuivingen",
+      "timeOffset": "Synchronisatieverschuiving",
+      "commitOffset": "Verschuiving voor Volgende",
+      "assistSettings": "Synchronisatiehulp",
+      "touchSyncPanel": "Synchronisatiepaneel voor aanraking",
+      "bgLyricSync": "Achtergrondregels",
+      "bgSyncInline": "Met de hoofdregel",
+      "bgSyncInlineDesc": "Synchroniseer elke achtergrondregel direct na de hoofdregel.",
+      "bgSyncSeparate": "Overslaan bij synchroniseren",
+      "bgSyncSeparateDesc": "G en H blijven op de hoofdregels. Klik op een achtergrondregel om ze apart te synchroniseren.",
+      "doubleClickEdit": "Woorden bewerken met dubbelklik",
+      "displayOptions": "Weergaveopties",
+      "showTimestamps": "Tijdstempels weergeven",
+      "highlightActiveWord": "Actief woord markeren",
+      "highlightErrors": "Fouten markeren",
+      "showPerWordRomanization": "Romanisatie per woord tonen",
+      "startSync": "Start",
+      "continuousSync": "Volgende",
+      "endSync": "Einde",
+      "playbackTracking": "Volgen",
+      "autoScroll": "Automatisch scrollen",
+      "highlightActiveLine": "Regel markeren",
+      "spectrogramHoverSync": "Synchroniseren op muispositie"
+    },
+    "loading": "Paneel laden…",
+    "advanced": "Geavanceerd"
+  },
+  "settings": {
+    "common": {
+      "highlightActiveLineDesc": "Markeert visueel de tekstregel die momenteel wordt gespeeld in de geselecteerde modus.",
+      "playbackSettingsMode": "Afspeelgedrag voor",
+      "playbackSettingsModeDesc": "Automatisch scrollen en de positie tussen tabbladen stel je apart in voor Bewerken en Timing. Kies welke je wilt wijzigen.",
+      "editMode": "Bewerken",
+      "timeMode": "Timing",
+      "enabled": "Ingeschakeld",
+      "disabled": "Uitgeschakeld",
+      "advancedRibbonControls": "Geavanceerde lintknoppen tonen",
+      "language": "Interfacetaal",
+      "languageDesc": "Selecteer de taal voor de interface",
+      "compactBGInSync": "Compacte achtergrondregels in Timing",
+      "compactBGInSyncDesc": "Laat achtergrondregels minder verticale ruimte innemen tijdens het synchroniseren.",
+      "syncJudgeMode": "Tijdstip van toetsaanslag",
+      "syncJudgeModeDesc": "Kies welk moment van een toetsaanslag als tijdstempel wordt gebruikt. Standaard: Bij indrukken.",
+      "syncJudgeModeOptions": {
+        "firstKeyDown": "Bij indrukken",
+        "lastKeyUp": "Bij loslaten",
+        "middleKey": "Halverwege indrukken en loslaten",
+        "firstKeyDownLegacy": "Bij indrukken (oude methode)"
+      },
+      "keyBindingTrigger": "Sneltoetsen uitvoeren bij",
+      "keyBindingTriggerDesc": "Bepaalt of sneltoetsen worden uitgevoerd bij het indrukken of loslaten van een toets.",
+      "keyBindingTriggerOptions": {
+        "keyDown": "Indrukken",
+        "keyUp": "Loslaten"
+      },
+      "syncTimeOffset": "Synchronisatieverschuiving (ms)",
+      "syncTimeOffsetDesc": "Verschuift elk opgenomen tijdstempel met deze waarde om vertraging van audio of invoer te compenseren.",
+      "syncCommitOffset": "Verschuiving voor Volgende (ms)",
+      "syncCommitOffsetDesc": "Extra verschuiving voor alleen de toets Volgende (standaard G), als die steeds te vroeg of te laat valt.",
+      "smartLastWord": "Laatste woord: alleen einde",
+      "smartLastWordDesc": "Bij het laatste woord van een regel stelt de toetsaanslag alleen de eindtijd in, zonder het eerste woord van de volgende regel te starten.",
+      "syncTabPosition": "Positie tussen tabbladen synchroniseren",
+      "syncTabPositionDesc": "Laat de muziek doorspelen en houdt de actieve regel in het midden wanneer je wisselt tussen Bewerken, Timing en Voorbeeld.",
+      "volume": "Muziekvolume",
+      "playbackRate": "Afspeelsnelheid",
+      "scrubAudio": "Audio horen tijdens slepen",
+      "scrubAudioDesc": "Speelt het nummer onder de afspeelkop af terwijl je die versleept in de audiobalk of het spectrogram. Volgt Toonhoogte behouden.",
+      "autosave": {
+        "enable": "Automatisch opslaan inschakelen",
+        "enableDesc": "Slaat je songtekst een paar seconden na elke wijziging op en bewaart momentopnamen die je via het menu Bestand kunt herstellen.",
+        "interval": "Opslaan om de (minuten)",
+        "intervalDesc": "Minimale tijd tussen momentopnamen. Je laatste wijzigingen worden nog steeds na elke bewerking opgeslagen.",
+        "limit": "Aantal te bewaren momentopnamen",
+        "limitDesc": "Hoeveel momentopnamen per nummer bewaard blijven. De oudste worden eerst verwijderd.",
+        "restoreAutomatically": "Niet-opgeslagen werk automatisch herstellen",
+        "restoreAutomaticallyDesc": "Sla de vraag bij het opstarten over en open wat je had bij de laatste keer afsluiten met niet-opgeslagen wijzigingen."
+      },
+      "customBackgroundDesc": "Kies een afbeelding om als achtergrond te gebruiken.",
+      "customBackgroundPick": "Kies afbeelding",
+      "customBackgroundClear": "Wissen",
+      "customBackgroundOpacity": "Dekking",
+      "customBackgroundOpacityWarning": "Als deze waarde te hoog is, kan het zijn dat de pagina-inhoud moeilijk te lezen is.",
+      "customBackgroundMask": "Masker",
+      "customBackgroundBlur": "Vervagingsstraal",
+      "customBackgroundBrightness": "Helderheid",
+      "customBackgroundEnabled": "Achtergrond ingesteld",
+      "discordRichPresence": "Discord Rich Presence",
+      "discordRichPresenceDesc": "Deel aanpasbare project- en afspeelgegevens met de Discord-desktopapp.",
+      "discordCustomize": "Status en inactiviteit aanpassen",
+      "discordTemplates": "Statussjablonen",
+      "discordTemplateHelp": "Gebruik {{variables}} en zet optionele tekst tussen [[dubbele vierkante haken]].",
+      "discordDetails": "Details",
+      "discordState": "Status",
+      "discordSearchVariables": "Variabelen zoeken…",
+      "discordPlaybackTimeline": "Afspeeltijdlijn",
+      "discordProjectElapsed": "Timer voor tijd besteed aan het project",
+      "discordRepositoryButton": "Repositoryknop",
+      "discordStatusBadge": "Statusbadge voor afspelen/pauzeren",
+      "discordIdleTimeout": "Inactief na",
+      "discordIdlePrivacy": "Een inactieve status verbergt projectdetails, knoppen, badges en timers.",
+      "normalizeApostrophesOnImport": "Apostroffen normaliseren",
+      "normalizeApostrophesOnImportDesc": "Zet gekrulde en andere apostrofachtige tekens om bij importeren en exporteren.",
+      "normalizeCyrillicEsOnImport": "Losse Cyrillische Е/е in Latijnse woorden corrigeren",
+      "normalizeCyrillicEsOnImportDesc": "Corrigeert verborgen Cyrillische dubbelgangers in Latijnse woorden bij importeren en exporteren.",
+      "allowConsecutiveBackgroundLines": "Opeenvolgende en losse achtergrondzang toestaan",
+      "allowConsecutiveBackgroundLinesDesc": "Exporteert opeenvolgende achtergrondzang samen en behoudt losse achtergrondzang voor compatibiliteit met Spicy Lyrics. Andere spelers ondersteunen deze structuur mogelijk niet.",
+      "spectrogramHoverSync": "Synchroniseren op muispositie",
+      "spectrogramHoverSyncDesc": "Als de muis in Timing boven het spectrogram staat, leggen de synchronisatietoetsen de tijd onder de muis vast in plaats van de afspeeltijd.",
+      "syncWordWrap": "Woorden laten teruglopen in Timing",
+      "syncWordWrapDesc": "Laat woordkaarten in Timing doorlopen op de volgende regel in plaats van zijwaarts te scrollen.",
+      "syncAutoScroll": "Automatisch naar de actieve regel scrollen bij afspelen",
+      "syncAutoScrollDesc": "Bladert automatisch door de editorweergave om de momenteel actieve tekstregel te volgen tijdens het afspelen.",
+      "syncFocusMainLine": "Hoofdregel volgen tijdens afspelen",
+      "syncFocusMainLineDesc": "Volg tijdens het afspelen de hoofdregel en sla achtergrondregels over, tenzij er geen hoofdregel wordt afgespeeld.",
+      "highlightActiveLine": "Actieve regel markeren tijdens afspelen"
+    },
+    "about": {
+      "update": "Update",
+      "newVersion": "Nieuwe versie",
+      "checkForUpdates": "Zoeken naar updates",
+      "checking": "Zoeken naar updates...",
+      "upToDate": "Je hebt de nieuwste versie",
+      "checkFailed": "Kan niet zoeken naar updates. Controleer je verbinding en probeer het opnieuw",
+      "updateNow": "Nu bijwerken",
+      "downloading": "Update downloaden...",
+      "ready": "Update is klaar. Start de applicatie opnieuw om deze toe te passen.",
+      "restart": "Herstarten",
+      "betaUpdates": "Bèta-updates",
+      "betaUpdatesDescription": "Krijg nieuwe versies een paar dagen eerder om ze uit te proberen en problemen te melden. Zet je dit uit, dan houd je je versie tot de volgende stabiele versie nieuwer is.",
+      "downloadUpdateHint": "Deze kopie kan zichzelf niet bijwerken. Download de nieuwe versie voor je systeem van de releasepagina.",
+      "openDownloadPage": "Downloadpagina openen",
+      "aurUpdateHint": "Deze kopie is gebouwd vanuit de AUR, dus werk hem bij met je AUR-helper.",
+      "readOnlyUpdateHint": "macOS draait deze kopie vanaf een alleen-lezen plek, zoals de schijfkopie, dus hij kan zichzelf niet bijwerken. Verplaats de app in de Finder naar de map Apps en open hem van daaruit.",
+      "installFailed": "De update kon niet worden geïnstalleerd. Probeer het opnieuw of download hem van de releasepagina.",
+      "retryUpdate": "Opnieuw proberen",
+      "websiteUpdate": "Website-update",
+      "websiteUpdateDescription": "Laad de website opnieuw om de nieuwste versie te krijgen.",
+      "forceRefresh": "Forceer vernieuwing",
+      "clearWebsiteCache": "Wis in de cache opgeslagen websitegegevens",
+      "clearWebsiteCacheTitle": "In de cache opgeslagen websitegegevens wissen?",
+      "clearWebsiteCacheDescription": "Hiermee worden offline websitebestanden verwijderd en wordt de pagina opnieuw geladen. Je opgeslagen projecten en voorkeuren worden niet verwijderd."
+    },
+    "appearance": {
+      "mode": {
+        "none": "Geen",
+        "image": "Afbeelding",
+        "gradient": "Kleurovergang"
+      },
+      "design": {
+        "legacyDarkThemeNote": "Heeft geen effect zolang het Spicy Lyrics-ontwerp aan staat."
+      },
+      "effects": {
+        "title": "Visuele effecten",
+        "description": "Lichter schakelt vervaging, gloed, dialooganimaties en de bewegende achtergrond van het voorbeeld uit, zodat de app soepel blijft waar die traag worden getekend. Het zet ook de glasvervaging uit.",
+        "auto": "Automatisch",
+        "full": "Volledig",
+        "lite": "Lichter",
+        "autoLite": "Lichter wordt gebruikt, omdat Linux deze effecten traag tekent.",
+        "autoFull": "Volledig wordt gebruikt."
+      },
+      "presets": {
+        "missingBackground": "De achtergrondafbeelding van deze voorinstelling is niet beschikbaar op dit apparaat. Het huidige beeld werd behouden.",
+        "save": "Huidige opslaan",
+        "delete": "Voorinstelling verwijderen"
+      },
+      "useCustomAccent": "Aangepaste accentkleur",
+      "useSystemAccent": "Systeemaccentkleur volgen",
+      "glassBlur": "Sterkte glaseffect",
+      "glassBlurDesc": "Pas de achtergrondvervaging van glaselementen aan.",
+      "glassNeedsBackground": "Vereist een eigen achtergrond",
+      "glassLite": "Uit zolang visuele effecten op Lichter staan",
+      "groups": {
+        "look": "Uiterlijk",
+        "fineTune": "Fijnafstelling",
+        "fineTuneDesc": "Kleuren en formaten voor elk deel van de app",
+        "text": "Tekst",
+        "editor": "Editor",
+        "playback": "Afspelen",
+        "window": "Venster",
+        "resetFineTune": "Fijnafstelling herstellen",
+        "accent": "Accentkleur",
+        "more": "Meer"
+      },
+      "swatch": {
+        "default": "Standaard",
+        "hex": "Hexkleur"
+      },
+      "fontPicker": {
+        "default": "Standaard",
+        "sans": "Systeem-sans",
+        "serif": "Systeem-serif",
+        "mono": "Systeem-mono",
+        "search": "Zoek of typ een lettertypenaam...",
+        "empty": "Geen lettertypen gevonden",
+        "useTyped": "\"{name}\" gebruiken",
+        "removeImport": "Geïmporteerd lettertype verwijderen"
+      },
+      "looks": {
+        "classic": "Klassiek",
+        "followsSystem": "Volgt je systeem",
+        "custom": "Aangepast",
+        "yours": "Van jou",
+        "namePlaceholder": "Naam",
+        "options": "Opties voor {name}",
+        "applied": "{name} toegepast"
+      },
+      "accentNames": {
+        "red": "Rood",
+        "orange": "Oranje",
+        "amber": "Amber",
+        "grass": "Groen",
+        "teal": "Blauwgroen",
+        "blue": "Blauw",
+        "indigo": "Indigo",
+        "violet": "Violet",
+        "pink": "Roze",
+        "gray": "Grijs"
+      },
+      "background": "Achtergrond",
+      "addGradientColor": "Kleur toevoegen",
+      "gradientPresets": "Voorinstellingen",
+      "gradientColors": "Kleuren",
+      "gradientColor": "Kleur {n}",
+      "gradientType": "Type kleurovergang",
+      "type": {
+        "linear": "Lineair",
+        "radial": "Radiaal",
+        "conic": "Conisch"
+      },
+      "gradientOpacity": "Dekking kleurovergang",
+      "gradientSize": "Schaal kleurovergang",
+      "gradientCenterX": "Middelpunt X (horizontaal)",
+      "gradientCenterY": "Middelpunt Y (verticaal)",
+      "gradientAngle": "Hoek",
+      "font": "Lettertype app",
+      "advanced": {
+        "resetToDefault": "Standaard herstellen",
+        "primaryText": "Primaire tekstkleur",
+        "secondaryText": "Secundaire tekstkleur",
+        "titlebarBackground": "Titelbalkachtergrond",
+        "editorCanvas": "Werkvlak van de editor",
+        "activeLineHighlight": "Markering actieve regel",
+        "lineHoverEffect": "Regeleffect bij aanwijzen",
+        "selectionHighlight": "Selectiemarkering",
+        "chipBorderRadius": "Hoekafronding woordkaarten",
+        "chipSpacing": "Afstand tussen woordkaarten",
+        "chipPaddingVertical": "Binnenruimte woordkaarten (V)",
+        "chipPaddingHorizontal": "Binnenruimte woordkaarten (H)",
+        "legacySpaceLabels": "Oude spatieaanduidingen",
+        "legacySpaceLabelsDesc": "Toon “Space ×N” in plaats van compacte lege spatievakjes.",
+        "audioBarColor": "Kleur van de audiobalk",
+        "audioBarText": "Audiobalktekst",
+        "waveformInactive": "Niet-afgespeelde golfvorm",
+        "waveformProgress": "Afgespeelde golfvorm",
+        "legacyDarkTheme": "Klassiek donker thema",
+        "legacyDarkThemeDesc": "Gebruik het lichtere donkere palet van vóór het herontwerp van Intonated Black.",
+        "scrollbarThumb": "Schuifbalkgreep",
+        "globalBorderRadius": "Globale hoekafronding",
+        "globalBorderWidth": "Globale randdikte",
+        "shadowIntensity": "Schaduwintensiteit",
+        "romanizationText": "Romanisatietekst",
+        "translationText": "Vertalingstekst",
+        "geniusHeaderColor": "Kleur van Genius-kopjes"
+      },
+      "layout": {
+        "title": "Applicatie-indeling",
+        "orderDesc": "Sleep om elementen te herschikken. Sommige posities zijn beperkt.",
+        "titlebar": "Titelbalk",
+        "ribbonbar": "Werkbalk (lint)",
+        "editor": "Hoofdeditorgebied",
+        "audio": "Audiobediening"
+      },
+      "fontImportSuccess": "Lettertype geïmporteerd",
+      "fontImportFailed": "Dit lettertype kon niet worden geïmporteerd",
+      "fontWeight": "Letterdikte",
+      "weight": {
+        "regular": "Normaal",
+        "bold": "Vet"
+      },
+      "fontStyle": "Lettertypestijl",
+      "style": {
+        "normal": "Normaal",
+        "italic": "Cursief"
+      },
+      "importFont": "Lettertypebestand importeren",
+      "customFontActive": "Lokaal aangepast lettertype",
+      "defaultFonts": "Standaardlettertypereeksen",
+      "systemFonts": "Systeemlettertypen",
+      "googleFonts": "Google Fonts-bibliotheek",
+      "interfaceScale": "Interfaceschaal",
+      "interfaceScaleDesc": "Kies een schaal en pas die toe. Je kunt ook Ctrl/Cmd +, - of 0 gebruiken.",
+      "resetTitle": "Thema opnieuw instellen",
+      "resetDesc": "Zet alle kleuren, achtergronden, verlopen en aangepaste overschrijvingen terug naar het standaardthema.",
+      "resetTheme": "Standaardthema herstellen"
+    },
+    "group": {
+      "display": "Weergave",
+      "timing": "Synchroniseren",
+      "playback": "Afspelen",
+      "autosave": "Automatisch opslaan",
+      "previewControls": "Voorbeeld",
+      "import": "Importeren en exporteren",
+      "syncWordWrap": "Timing",
+      "privacy": "Privacy",
+      "projects": "Projecten",
+      "editModeDisplay": "Bewerkmodus",
+      "timeModeDisplay": "Weergave in Timing",
+      "syncAids": "Synchronisatiehulp",
+      "previewPerformance": "Prestaties van voorbeeld"
+    },
+    "assistant": {
+      "manualTimestampEdit": "Tijdstempels handmatig bewerken",
+      "manualTimestampEditDesc": "Klik in Timing op een tijdstempel om een nieuwe waarde in te voeren.",
+      "visualizeTimestampUpdate": "Tijdstempelupdates zichtbaar maken",
+      "visualizeTimestampUpdateDesc": "Laat een tijdstempel kort oplichten wanneer een sneltoets het wijzigt.",
+      "highlightErrors": "Timingfouten markeren",
+      "highlightErrorsDesc": "Markeer woorden waarvan de begintijd na de eindtijd ligt."
+    },
+    "audio": {
+      "equalizer": "Audio-equalizer",
+      "eqDescription": "Versterk of verzwak frequentiegebieden om de zang beter te horen. Dit verandert je TTML niet.",
+      "preset": "Voorinstellingen",
+      "standardPresets": "Standaard",
+      "presets": {
+        "custom": "Handmatig"
+      },
+      "customPresets": "Aangepast",
+      "reset": "Opnieuw instellen",
+      "newPresetName": "Naam nieuwe voorinstelling",
+      "save": "Voorinstelling opslaan"
+    },
+    "backup": {
+      "category": {
+        "settings": "Instellingen",
+        "keybindings": "Sneltoetsen",
+        "assets": "Bestanden voor uiterlijk",
+        "projects": "Projecten & geschiedenis",
+        "apiKeys": "API-sleutels"
+      },
+      "hint": {
+        "settings": "{count, plural, one {# opgeslagen waarde} other {# opgeslagen waarden}}",
+        "keybindings": "{count, plural, one {# sneltoets} other {# sneltoetsen}}",
+        "assetsNone": "Geen aangepaste bestanden",
+        "presetsCount": "{count, plural, one {# voorinstelling} other {# voorinstellingen}}",
+        "backgroundSet": "Aangepaste achtergrond",
+        "fontSet": "Aangepast lettertype",
+        "projects": "{count, plural, one {# project} other {# projecten}}",
+        "apiKeys": "{count, plural, one {# sleutel} other {# sleutels}}"
+      },
+      "exportSuccess": "Back-up geëxporteerd",
+      "exportFailed": "Kan back-up niet exporteren",
+      "newerVersion": "Deze back-up is gemaakt door een nieuwere versie van de app",
+      "invalidFile": "Ongeldig of beschadigd back-upbestand",
+      "importSuccess": "Back-up geïmporteerd, herladen...",
+      "importFailed": "Kan back-up niet importeren. Sommige gegevens zijn mogelijk gedeeltelijk toegepast.",
+      "exportTitle": "Exporteren",
+      "exportDesc": "Sla je instellingen en gegevens op in een bestand om ze later te herstellen of naar een ander apparaat te verplaatsen.",
+      "exportButton": "Back-up exporteren",
+      "previewLoading": "Voorbeeld laden…",
+      "previewCategoryEmpty": "Er is niets om te exporteren in deze categorie",
+      "previewMore": "+{count} meer",
+      "previewTotal": "Geschatte totale grootte",
+      "previewPresetPrefix": "Voorinstelling",
+      "previewFontPrefix": "Aangepast lettertype",
+      "previewVersions": "{count, plural, one {# versie} other {# versies}}",
+      "apiKeysWarning": "API-sleutels worden als platte tekst in het back-upbestand opgeslagen. Houd het privé.",
+      "importTitle": "Importeren",
+      "importDesc": "Herstel instellingen en gegevens vanuit een back-upbestand. Bestaande waarden worden vervangen.",
+      "importButton": "Kies een back-upbestand…",
+      "confirmTitle": "Bevestig het importeren",
+      "exportedAt": "Geëxporteerd",
+      "confirmReplaceWarning": "Geïmporteerde waarden vervangen je huidige waarden. De app wordt na het importeren opnieuw geladen.",
+      "cancelButton": "Annuleren",
+      "applyButton": "Importeren en opnieuw laden"
+    },
+    "spectrogram": {
+      "palette": "Kleurenpalet",
+      "paletteCustom": "Aangepast",
+      "gradientEditorDesc": "Positie 0.0 is het zachtste deel en 1.0 het luidste. Heldere kleuren op hogere posities zijn meestal het duidelijkst.",
+      "addStop": "Kleurstop toevoegen",
+      "stopPosition": "Positie van het kleurpunt"
+    },
+    "preview": {
+      "vsync": "Vloeiend voorbeeld (elk frame)"
+    },
+    "files": {
+      "folderProjects": "Mapprojecten",
+      "folderProjectsDesc": "Open, bewaar en orden songteksten als projectmappen met een project.json-manifest.",
+      "folderProjectsAutosave": "Projectbestand opslaan bij automatisch opslaan",
+      "folderProjectsAutosaveDesc": "Schrijft het songtekstbestand van het geopende project bij elke automatische opslag naar schijf."
+    },
+    "workflow": {
+      "advancedRibbonControlsDesc": "Toon meer bedieningselementen in het lint.",
+      "showTranslationDesc": "Toon een vertaalveld onder elke tekstregel.",
+      "showRomanizationDesc": "Toon een romanisatieveld onder elke tekstregel.",
+      "showWordRomanizationInputDesc": "Toon een romanisatieveld bij elk woord.",
+      "showTimestampsDesc": "Toon begin- en eindtijden bij elk woord.",
+      "highlightActiveWordDesc": "Markeer het woord dat nu speelt.",
+      "showPerWordRomanizationDesc": "Toon de romanisatie van elk woord eronder.",
+      "previewPanelDesc": "Toon een live voorbeeld van de tekst naast de woordenlijst.",
+      "bgLyricSyncDesc": "Hoe G en H met achtergrondregels omgaan tijdens het synchroniseren.",
+      "doubleClickEditDesc": "Dubbelklik op een woord om de tekst te verbeteren tijdens het synchroniseren.",
+      "touchSyncPanelDesc": "Toon de knoppen Start, Volgende en Einde op het scherm voor aanraakbediening.",
+      "previewShowTranslationDesc": "Toon vertaalregels in het voorbeeld.",
+      "previewShowRomanDesc": "Toon romanisatie in het voorbeeld.",
+      "simpleLyricsDesc": "Volg de Simple Lyrics-modus van Spicy Lyrics, met rustigere woordanimaties.",
+      "instantFadeDesc": "Haal de markering van een woord weg zodra het eindigt in plaats van het langzaam te laten vervagen.",
+      "timingOverviewAutoScrollDesc": "Houd het timingoverzicht gescrold naar de afspeelpositie.",
+      "vsyncDesc": "Werk de Standard- en Toxi-voorbeelden elk frame bij in plaats van ongeveer 30 keer per seconde. Vloeiender, maar gebruikt meer CPU.",
+      "showFpsDesc": "Toon een framerateteller op het voorbeeld.",
+      "previewModeDesc": "Kies welk voorbeeld het tabblad Voorbeeld toont.",
+      "spicyBackgroundDesc": "Wat er achter het Spicy-voorbeeld te zien is.",
+      "fadeWidthDesc": "Hoe zacht de rand van de markering is terwijl een woord vult in de Standard- en Toxi-voorbeelden.",
+      "spicyPreviewOffset": "Spicy-voorbeeldverschuiving",
+      "spicyPreviewOffsetDesc": "Milliseconden dat het Spicy-voorbeeld voorloopt op het geluid. De Spicy Lyrics-extensie loopt ongeveer 100 ms voor, dus met 100 ziet het voorbeeld er hetzelfde uit."
+    }
+  },
+  "timingOverview": {
+    "start": "Begin",
+    "end": "Einde",
+    "duration": "Duur",
+    "romanization": "Romanisatie",
+    "backgroundVocal": "Achtergr.",
+    "title": "Overzicht technische timing",
+    "lines": "Regels",
+    "words": "Woorden",
+    "lyricsAndTimings": "Songteksten en woordtimingen",
+    "autoScroll": "Automatisch scrollen",
+    "order": "Volgorde",
+    "orderChronological": "Chronologisch",
+    "orderTextual": "Tekstvolgorde"
+  },
+  "joinSplitWords": {
+    "label": "Gesplitste woorden samenvoegen",
+    "description": "Toon een woord dat in delen wordt gezongen als één woord wanneer de delen gelijkmatig aansluiten, zoals de instelling Join Split Words in Spicy Lyrics."
+  },
+  "topBar": {
+    "modeBtns": {
+      "edit": "Bewerken",
+      "sync": "Timing",
+      "preview": "Voorbeeld",
+      "editDesc": "Typ, splits en markeer de songtekst.",
+      "syncDesc": "Time elk woord op de audio.",
+      "previewDesc": "Speel de songtekst af zoals luisteraars hem zien."
+    },
+    "appName": "TTML Tool",
+    "betaBadge": "Bèta",
+    "menu": {
+      "undo": "Ongedaan maken",
+      "redo": "Opnieuw uitvoeren",
+      "selectAllLines": "Alle regels selecteren",
+      "unselectAllLines": "Alle regels deselecteren",
+      "timeShift": "Tijd verschuiven…",
+      "timeStretch": "Tijd uitrekken…",
+      "editMetadata": "Metagegevens bewerken…",
+      "edit": "Bewerken",
+      "newLyric": "Nieuwe songteksten",
+      "openLyric": "Songteksten openen",
+      "openFromClipboard": "TTML openen vanaf klembord",
+      "saveLyric": "TTML opslaan",
+      "restoreFromHistory": "Herstellen vanuit de geschiedenis…",
+      "saveLyricToClipboard": "TTML naar klembord kopiëren",
+      "file": "Bestand",
+      "helpDoc": "TTML-handleidingen",
+      "reportProblem": "Een probleem melden...",
+      "suggestSomething": "Iets voorstellen...",
+      "help": "Hulp",
+      "segmentationTools": "Hulpmiddelen voor segmentatie",
+      "autoSegment": "Automatisch splitsen…",
+      "advancedSegment": "Geavanceerd splitsen…",
+      "learnedSplits": "Geleerde splitsingen…",
+      "syncLineTimestamps": "Regeltijden afstemmen op woorden",
+      "ttmlChecklist": "Nummers om te timen",
+      "tool": "Hulpmiddelen",
+      "importLyric": {
+        "import": "Songteksten importeren..."
+      },
+      "exportLyric": {
+        "export": "Songtekst exporteren",
+        "toTTML": "TTML",
+        "toLRC": "LRC",
+        "toESLRC": "ESLRC",
+        "toQRC": "QRC",
+        "toYRC": "YRC",
+        "toLrcfySylb": "Lyricify Syllable",
+        "toASS": "ASS-ondertitels"
+      },
+      "spectrogramHoverSync": "Synchroniseren op muispositie",
+      "changelog": "Wijzigingslogboek en updates",
+      "projects": "Projecten",
+      "keyboardShortcuts": "Sneltoetsen"
+    }
+  },
+  "transcription": {
+    "modeBtn": "Transcriberen",
+    "modeBtnDesc": "Typ de songtekst als platte tekst terwijl het nummer speelt.",
+    "textLabel": "Transcriptie",
+    "placeholder": "Typ de tekst zoals je hem hoort, één regel per rij. Zet sectiekoppen zoals [Verse 1] op een eigen rij.",
+    "pull": "Uit de songtekst halen",
+    "pullHint": "Vult deze tekst met de regels uit de weergave Bewerken en vervangt wat er staat. Ongedaan maken brengt het terug.",
+    "pullDisabled": "In de weergave Bewerken staan nog geen regels.",
+    "copyHint": "Kopieert de hele tekst zoals hij er staat, met sectiekoppen en eventuele <i>- en <b>-tags. Problemen houden het nooit tegen.",
+    "copyDisabled": "Er is nog niets om te kopiëren.",
+    "send": "Naar editor sturen",
+    "sendHint": "Opent Songteksten importeren met deze tekst, zonder cursief- en vetgedruktags. Er verandert niets tot je importeert.",
+    "sendDisabled": "Er is nog niets om te sturen.",
+    "copied": "Gekopieerd naar het klembord.",
+    "copyFailed": "Kan de tekst niet kopiëren.",
+    "saveFailed": "Kan deze tekst niet opslaan. Kopieer hem voordat je sluit.",
+    "savedFor": "Opgeslagen voor {song}",
+    "savedDraft": "Nog geen audio geladen. Bewaard als concept.",
+    "openAudio": "Audio openen",
+    "about": "Schrijf hier de songtekst als gewone tekst. Hij wordt op dit apparaat bewaard, één tekst per nummer. Een concept gaat mee naar het volgende nummer dat je opent.",
+    "problems": "Problemen",
+    "noProblems": "Geen problemen gevonden.",
+    "problemsNote": "Gecontroleerd met de songtekstregels van Genius. Het zijn alleen suggesties.",
+    "ignore": "Negeren",
+    "ignoreHint": "Verbergt dit probleem voor dit nummer. Genegeerde tonen brengt het terug.",
+    "showIgnored": "Genegeerde tonen ({count})",
+    "lineNumber": "Regel {line}",
+    "fix": "Herstel",
+    "problem": {
+      "lineStart": "Begint met een kleine letter",
+      "adLib": "Ad-lib begint met een kleine letter",
+      "curlyQuotes": "Gekrulde aanhalingstekens",
+      "exclamations": "Meer dan één uitroepteken",
+      "lineEnd": "Komma, punt of beletselteken aan het einde van de regel",
+      "hook": "Genius gebruikt [Chorus], niet [Hook]",
+      "headerNumber": "Alleen coupletten krijgen een nummer",
+      "onlyVerseNumber": "Het enige couplet hoort geen nummer te krijgen",
+      "tab": "Tab midden in de regel",
+      "singerHeader": "De zangers in deze kop volgen het Genius-formaat niet en blijven daarom ongewijzigd",
+      "noTitle": "Kop met de songtitel ontbreekt bovenaan"
+    },
+    "pasteSection": "De eerdere {section} plakken",
+    "views": {
+      "label": "Welke tekst",
+      "original": "Origineel",
+      "romanization": "Romanisering",
+      "translation": "Vertaling",
+      "romanize": "Romaniseren",
+      "romanizeHint": "Vult de lege regels met een romanisatie van het origineel, regel voor regel. Heeft eerst de originele tekst nodig.",
+      "nothingToRomanize": "Niets om te romaniseren.",
+      "romanizeFailed": "Kon de tekst niet romaniseren.",
+      "empty": "Schrijf eerst het origineel. De secties en regels verschijnen hier."
+    },
+    "singers": {
+      "title": "Zangers",
+      "add": "Zanger toevoegen",
+      "give": "Geef {name} de regel of de geselecteerde regels",
+      "also": "{name} zingt dit ook, samen met wie het al zingt",
+      "alsoLabel": "Ook",
+      "remove": "{name} uit de zangers verwijderen",
+      "removed": "{name} verwijderd",
+      "undo": "Ongedaan maken",
+      "name": "Naam",
+      "roman": "Naam in Latijns schrift (optioneel)",
+      "noHeader": "Zet eerst een sectiekop zoals [Verse 1] boven deze regels.",
+      "tooMany": "Genius toont hooguit vier stemmen per sectie, dus de namen zijn weggelaten.",
+      "cancel": "Annuleren",
+      "hint": "Klik op een naam om die de regel onder de cursor of de geselecteerde regels te geven. Klik op Ook bij een naam om die als tweede zanger aan dezelfde regels toe te voegen.",
+      "solo": "Alleen voor nummers met meer dan één zanger. Een solonummer heeft het niet nodig.",
+      "step": {
+        "add": "Voeg toe wie er zingt",
+        "pick": "Zet de cursor op een regel, of selecteer er meerdere",
+        "give": "Klik op de naam",
+        "giveKey": "Klik op de naam of druk op {key}"
+      },
+      "voices": "In deze sectie",
+      "look": {
+        "plain": "Gewoon",
+        "italic": "Cursief",
+        "bold": "Vet",
+        "boldItalic": "Vet cursief"
+      },
+      "makePlain": "Gewoon maken",
+      "makePlainLabel": "Maak {name} de gewone stem"
+    },
+    "keys": {
+      "label": "Sneltoetsen in het tekstvak",
+      "bold": "Vet",
+      "italic": "Cursief",
+      "playPause": "Afspelen of pauzeren",
+      "seek": "Spoel {step} s",
+      "speed": "Snelheid",
+      "resetSpeed": "Normale snelheid",
+      "volume": "Volume",
+      "all": "Alle sneltoetsen"
+    }
+  },
+  "header": {
+    "status": {
+      "autoSavedAt": "Automatisch opgeslagen om {time}",
+      "unsavedChanges": "Niet-opgeslagen wijzigingen"
+    },
+    "project": {
+      "linked": "Gekoppeld project",
+      "folder": "Mapproject",
+      "namePlaceholder": "Projectnaam"
+    },
+    "backup": {
+      "restore": "Back-up herstellen",
+      "confirmTitle": "Gekoppelde back-up herstellen?",
+      "confirmDescription": "De originele TTML die vóór de eerste overschrijving is opgeslagen, vervangt het huidige songbestand en de back-up wordt verwijderd. Niet-opgeslagen wijzigingen in de editor gaan verloren."
+    }
+  },
+  "contextMenu": {
+    "deleteWords": "{count, plural, one {# woord verwijderen} other {# woorden verwijderen}}",
+    "bgLyric": "Achtergrondregel",
+    "duetLyric": "Duetregel",
+    "lineRole": "Rol van de regel",
+    "moveLineToPlayhead": "Regel naar afspeelkop verplaatsen",
+    "copyTimingsTo": "Timing kopiëren naar…",
+    "cancelCopyTimings": "Kopiëren van timing annuleren",
+    "snapSelectedLinesToPlayhead": "Geselecteerde regels uitlijnen op afspeelkop",
+    "insertLineBefore": "Nieuwe regel ervoor invoegen",
+    "insertLineAfter": "Nieuwe regel erna invoegen",
+    "copyLine": "{count, plural, one {# regel dupliceren} other {# regels dupliceren}}",
+    "duplicateTo": "Dupliceren naar...",
+    "duplicateAtPlayhead": "Dupliceren op afspeelkop",
+    "duplicateIntoSelection": "Dupliceren in spectrogramselectie",
+    "combineLine": "Regels samenvoegen",
+    "deleteLine": "{count, plural, one {# regel verwijderen} other {# regels verwijderen}}",
+    "splitWord": "Woord splitsen...",
+    "autoSegmentWords": "{count, plural, one {Woord automatisch segmenteren} other {# woorden automatisch segmenteren}}",
+    "autoSegmentWordsNothing": "Niets te splitsen in de geselecteerde woorden.",
+    "replace": "Vervangen",
+    "replaceWord": "Woord vervangen…",
+    "replaceRomanization": "Romanisatie vervangen…",
+    "combineWords": "Woorden samenvoegen",
+    "moveFollowingWordToNewLine": "Volgende woorden naar nieuwe regel verplaatsen",
+    "moveWordToNewLine": "{count, plural, one {# woord naar nieuwe regel verplaatsen} other {# woorden naar nieuwe regel verplaatsen}}"
+  },
+  "settingsDialog": {
+    "search": "Instellingen zoeken",
+    "clearSearch": "Zoekopdracht wissen",
+    "matchCount": "Overeenkomende instellingen: {count}",
+    "noResults": "Geen instellingen gevonden voor \"{query}\"",
+    "noResultsDesc": "Probeer een ander woord of wis de zoekopdracht.",
+    "title": "Voorkeuren",
+    "common": {
+      "latencyTest": "Audio-/invoerlatentietest"
+    },
+    "keybindings": {
+      "clearWordTiming": "Timing - Tijdstempels van woord/lettergreep wissen",
+      "sectionRename": "Sectie - Hernoemen",
+      "sectionStartHere": "Sectie - Sectie hier beginnen",
+      "sectionApplyTimings": "Sectie - Timing toepassen van...",
+      "sectionSnapToPlayhead": "Sectie - Uitlijnen op afspeelkop",
+      "sectionMergePrevious": "Sectie - Samenvoegen met vorige",
+      "sectionRemove": "Sectie - Kop verwijderen (songtekst behouden)",
+      "newFile": "Nieuw bestand",
+      "openFile": "Bestand openen",
+      "saveFile": "Bestand opslaan",
+      "undo": "Ongedaan maken",
+      "redo": "Opnieuw uitvoeren",
+      "redoAlternate": "Opnieuw uitvoeren (alternatieve sneltoets)",
+      "selectAll": "Alles selecteren",
+      "unselectAll": "Alles deselecteren",
+      "findInLyrics": "Zoeken in songtekst",
+      "replaceInLyrics": "Vervangen in songtekst",
+      "deleteSelection": "Selectie verwijderen",
+      "autoSegment": "Snel automatisch splitsen",
+      "autoSegmentDialog": "Automatisch splitsen…",
+      "switchEditMode": "Modus - Naar Bewerken",
+      "switchSyncMode": "Modus - Naar Timing",
+      "switchPreviewMode": "Modus - Naar Voorbeeld",
+      "switchTranscribeMode": "Modus - Naar Transcriberen",
+      "transcribePull": "Transcriptie - Uit de songtekst halen",
+      "transcribeRomanize": "Transcriptie - Lege regels romaniseren",
+      "transcribeCopy": "Transcriptie - Tekst kopiëren",
+      "transcribePlayPause": "Transcriptie - Afspelen/pauzeren",
+      "transcribeSeekBackward": "Transcriptie - Achteruit",
+      "transcribeSeekForward": "Transcriptie - Vooruit",
+      "transcribeSlower": "Transcriptie - Snelheid verlagen",
+      "transcribeFaster": "Transcriptie - Snelheid verhogen",
+      "transcribeResetSpeed": "Transcriptie - Snelheid herstellen",
+      "transcribeVolumeDown": "Transcriptie - Volume omlaag",
+      "transcribeVolumeUp": "Transcriptie - Volume omhoog",
+      "transcribeBold": "Transcriptie - Vet",
+      "transcribeItalic": "Transcriptie - Cursief",
+      "transcribeSinger1": "Transcriptie - Zanger 1",
+      "transcribeSinger2": "Transcriptie - Zanger 2",
+      "transcribeSinger3": "Transcriptie - Zanger 3",
+      "transcribeSinger4": "Transcriptie - Zanger 4",
+      "transcribeAlsoSinger1": "Transcriptie - Ook zanger 1",
+      "transcribeAlsoSinger2": "Transcriptie - Ook zanger 2",
+      "transcribeAlsoSinger3": "Transcriptie - Ook zanger 3",
+      "transcribeAlsoSinger4": "Transcriptie - Ook zanger 4",
+      "transcribePasteSection":"Transcriptie - Eerdere sectie plakken",
+      "locateActiveLine": "Beeld - Actieve regel zoeken",
+      "interfaceScaleUp": "Desktop - Interface vergroten",
+      "interfaceScaleUpAlternate": "Desktop - Interface vergroten (alternatieve sneltoets)",
+      "interfaceScaleDown": "Desktop - Interface verkleinen",
+      "interfaceScaleReset": "Desktop - Interfaceschaal opnieuw instellen",
+      "moveNextWord": "Timing - Naar volgend woord",
+      "movePrevWord": "Timing - Naar vorig woord",
+      "moveNextLine": "Timing - Naar begin volgende regel",
+      "movePrevLine": "Timing - Naar begin vorige regel",
+      "movePrevWordAndPlay": "Timing - Naar vorig woord en afspelen",
+      "moveNextWordAndPlay": "Timing - Naar volgend woord en afspelen",
+      "syncStart": "Timing - Start",
+      "syncNext": "Timing - Woord beëindigen en volgende starten",
+      "syncEnd": "Timing - Einde",
+      "toggleWordHighlight": "Timing - Markering actief woord aan/uit",
+      "urbanDictionary": "Bewerken - Opzoeken in Urban Dictionary",
+      "urbanDictionarySync": "Timing - Opzoeken in Urban Dictionary",
+      "moveFirstWordAndPlay": "Timing - Naar eerste woord en afspelen",
+      "moveLastWordAndPlay": "Timing - Naar laatste woord en afspelen",
+      "nudgeEarlier": "Timing - Begin iets eerder",
+      "nudgeLater": "Timing - Begin iets later",
+      "nudgeEndEarlier": "Timing - Einde iets eerder",
+      "nudgeEndLater": "Timing - Einde iets later",
+      "playPause": "Afspelen - Afspelen/pauzeren",
+      "seekForward": "Afspelen - Vooruit",
+      "seekBackward": "Afspelen - Achteruit",
+      "volumeUp": "Afspelen - Volume omhoog",
+      "volumeDown": "Afspelen - Volume omlaag",
+      "playbackRateUp": "Afspelen - Snelheid verhogen",
+      "playbackRateDown": "Afspelen - Snelheid verlagen",
+      "playbackRateReset": "Afspelen - Snelheid herstellen",
+      "duplicatePaste": "Bewerken - Dupliceren bij afspeelkop",
+      "auditionSelectionBefore": "Selectie afspelen (+0,5 s ervoor)",
+      "auditionSelection": "Selectie afspelen",
+      "auditionSelectionAfter": "Selectie afspelen (+0,5 s erna)",
+      "cancelTimelineEditing": "Spectrogram - Tijdlijnbewerking annuleren",
+      "exportTtml": "Songtekst exporteren: TTML",
+      "exportLrc": "Songtekst exporteren: LRC",
+      "exportEslrc": "Songtekst exporteren: ESLRC",
+      "exportQrc": "Songtekst exporteren: QRC",
+      "exportYrc": "Songtekst exporteren: YRC",
+      "exportLys": "Songtekst exporteren: Lyricify Syllable",
+      "exportAss": "Songtekst exporteren: ASS-ondertitels",
+      "newLyricLine": "Nieuwe songtekstregel",
+      "advancedRibbonControls": "Geavanceerde lintopties",
+      "resetDefault": "Standaard herstellen",
+      "clear": "Wissen",
+      "unbound": "Niet ingesteld",
+      "recording": "Druk op een sneltoets (Esc om te annuleren)",
+      "conflict": "Ook toegewezen aan {commands} in dezelfde modus. Wijzig of wis een van deze sneltoetsen.",
+      "category": {
+        "File": "Bestand",
+        "Edit": "Bewerken",
+        "View": "Beeld",
+        "Sync": "Timing",
+        "Audio": "Geluid",
+        "Spectrogram": "Spectrogram",
+        "Tools": "Hulpmiddelen",
+        "Help": "Hulp",
+        "Preview": "Voorbeeld",
+        "Transcribe": "Transcriptie"
+      },
+      "showAll": "Acties zonder toets tonen"
+    },
+    "tab": {
+      "common": "Algemeen",
+      "appearance": "Uiterlijk",
+      "editing": "Bewerken",
+      "syncing": "Synchroniseren",
+      "preview": "Voorbeeld",
+      "audioSpectrogram": "Audio en spectrogram",
+      "importFiles": "Importeren en bestanden",
+      "backup": "Back-up",
+      "keybindings": "Sneltoetsen",
+      "changelog": "Wijzigingen"
+    }
+  },
+  "keyboardView": {
+    "title": "Toetsenbord",
+    "search": "Acties zoeken",
+    "searchResults": "{count, plural, =0 {Geen acties gevonden} one {# actie gevonden} other {# acties gevonden}}",
+    "layout": "Toetsenbordindeling",
+    "layoutAuto": "Automatisch",
+    "layoutDetected": "Gevonden: {layout}",
+    "layoutUnavailable": "De indeling kan hier niet worden bepaald, dus QWERTY wordt getoond",
+    "layerHint": "Klik op een aanpassingstoets, zoals Shift, om de sneltoetsen te zien die hem gebruiken.",
+    "category": {
+      "sync": "Synchronisatie",
+      "edit": "Bewerken",
+      "playback": "Afspelen",
+      "navigation": "Navigatie"
+    },
+    "free": "Vrij",
+    "keyFree": "{key}: vrij",
+    "keyActions": "{key}: {actions}",
+    "modifierLayer": "Sneltoetsen met {key} tonen",
+    "freeKey": "Nog niets gebruikt {key}.",
+    "assignLabel": "Actie",
+    "assignPlaceholder": "Kies een actie...",
+    "assign": "Toevoegen aan {key}",
+    "changeKey": "Toets wijzigen",
+    "addKey": "Tweede toets toevoegen",
+    "removeKey": "{key} verwijderen",
+    "duplicateKey": "Die toets is al ingesteld voor deze actie.",
+    "doublePress": "Twee keer drukken om uit te voeren",
+    "doublePressDesc": "Wordt alleen uitgevoerd als je de toets twee keer snel indrukt.",
+    "seekStep": "Springen met",
+    "seekStepDesc": "Hoe ver elke druk springt. Houd de toets ingedrukt om door te gaan.",
+    "seekStepUnit": "s",
+    "nudgeStep": "Verschuiven met",
+    "nudgeStepDesc": "Hoe ver elke druk het begin of einde van het geselecteerde woord verschuift, of de geselecteerde regels in de bewerkmodus. Shift verschuift 10 keer zo ver, Alt 1 ms.",
+    "nudgeStepUnit": "ms",
+    "otherLayers": "Ook op deze toets",
+    "closePanel": "Sluiten"
+  },
+  "autoSegmentApplied": "Automatisch gesegmenteerd met {engine}",
+  "error": {
+    "unsupportedFileFormat": "Niet-ondersteunde bestandsindeling: {ext}",
+    "openFileFailed": "Kan bestand niet openen",
+    "noLyricsInFile": "Geen songtekst gevonden in {name}",
+    "linkedProjectInvalidPath": "De geselecteerde bestanden kunnen niet worden gekoppeld. Kies een .ttml-bestand en een audiobestand op een lokaal station. Netwerkshares worden niet ondersteund.",
+    "linkedProjectBackupFailed": "Er kon geen back-up worden gemaakt van het originele TTML-bestand, dus het werd niet overschreven",
+    "linkedProjectNoBackup": "Er is geen back-up gevonden voor dit project",
+    "linkedProjectRestoreFailed": "Kan het oorspronkelijke TTML-bestand niet herstellen",
+    "linkedProjectRestoreReloadFailed": "Origineel bestand hersteld, maar project opnieuw laden mislukt",
+    "folderProjectInvalid": "Ongeldige projectmap",
+    "folderProjectRequiresDesktop": "Projectmappen zijn alleen beschikbaar in de desktopapp",
+    "folderProjectCreateFailed": "Project maken mislukt",
+    "folderProjectLyricParse": "Songtekstbestand kon niet worden gelezen",
+    "folderProjectNoLyric": "Voeg een songtekstbestand toe voordat je het project opslaat",
+    "folderProjectAudioReadFailed": "Audiobestand van het project niet gevonden",
+    "folderProjectAudioLoadFailed": "Audio van het project laden mislukt",
+    "folderProjectNoAudio": "Laad een audiobestand voordat je het project opslaat",
+    "folderProjectUnavailable": "De projectmap is niet toegankelijk",
+    "folderProjectNoContent": "Geen TTML- of audiobestanden gevonden in deze map",
+    "folderProjectSaveFailed": "Project opslaan mislukt",
+    "folderProjectNotFound": "De gekozen map is geen geldige projectmap (geen project.json, TTML- of audiobestanden)",
+    "folderProjectOpenFailed": "Projectmap openen mislukt: {reason}",
+    "ttmlGenerateFailed": "TTML genereren mislukt",
+    "folderProjectCleanupFailed": "Opgeslagen, maar een eerder projectbestand kon niet worden verwijderd",
+    "openFolderFailed": "Kan de map niet openen"
+  },
+  "success": {
+    "linkedProjectBackupRestored": "Origineel TTML-bestand hersteld",
+    "folderProjectSaved": "Project opgeslagen",
+    "folderProjectAlreadyExists": "Deze map is al een project en wordt in plaats daarvan geopend",
+    "folderProjectCreated": "Project gemaakt",
+    "lyricsSavedToProject": "Songtekst opgeslagen in het project"
+  },
+  "audio": {
+    "marker": "Markering",
+    "markerLabel": "Label (bijv. begin couplet 1)",
+    "markerDescription": "Beschrijving...",
+    "deleteMarker": "Markering verwijderen",
+    "waveform": "Audiogolfvorm",
+    "status": {
+      "transcoding": "Decoderen mislukt, audio wordt geconverteerd…",
+      "loading": "Audio wordt geladen...",
+      "processing": "Verwerken..."
+    },
+    "error": {
+      "workerError": "Fout bij verwerken audio",
+      "noAudio": "Laad eerst een audiobestand.",
+      "contextStart": "Audio kon niet starten. Probeer nogmaals op Afspelen te drukken.",
+      "workletInit": "De audiospeler kon niet initialiseren.",
+      "workletStart": "De audiospeler is niet begonnen met afspelen."
+    }
+  },
+  "audioPanel": {
+    "volume": "Volume",
+    "playbackRate": "Afspeelsnelheid",
+    "preservesPitch": "Toonhoogte behouden",
+    "audioMenu": "Audio en afspelen",
+    "loadedAudio": "Geladen audio",
+    "replaceAudio": "Vervangen",
+    "resetSpeed": "Terug naar 1×",
+    "playPause": "Muziek afspelen / onderbreken",
+    "expandSpectrogram": "Uitvouwen / samenvouwen spectrogram"
+  },
+  "latencyTestDialog": {
+    "invalidOffset": "Voer een verschuiving in hele milliseconden in",
+    "precision": "Gemiddelde absolute afwijking: {error} ms ({count} aanslagen)",
+    "recommendationProgress": "Druk minstens 20 keer voor een aanbeveling ({count}/20)",
+    "recommendedOffset": "Aanbevolen synchronisatieverschuiving: {offset} ms",
+    "tryRecommendation": "Aanbevolen verschuiving proberen",
+    "trialOffsetHint": "Wijzigingen blijven in dit venster totdat je de verschuiving opslaat",
+    "saveOffset": "Verschuiving opslaan",
+    "useOffset": "Synchronisatieverschuiving gebruiken",
+    "offsetNotice": "De resultaten bevatten je synchronisatieverschuiving van {offset} ms.",
+    "title": "Latentietest",
+    "latencyDisplay": {
+      "fastest": "Snelste",
+      "current": {
+        "none": "Niet gemeten",
+        "fast": "Vroeg",
+        "slow": "Te laat",
+        "perfect": "Perfect"
+      },
+      "slowest": "Langzaamste"
+    },
+    "bpmInputLabel": "Tempo (BPM)",
+    "button": {
+      "stop": "Stoppen",
+      "start": "Beginnen"
+    },
+    "description": "Kies een tempo en druk bij elke piep op {key} om de vertraging tussen het geluid en je invoer te meten."
+  },
+  "metadataDialog": {
+    "fetchSongwriters": {
+      "setupTitle": "Genius-toegangstoken",
+      "setupDesc": "Voeg je Genius-toegangstoken toe om liedschrijvers op te halen (bij Genius heet dit Client Access Token). Je kunt er een maken in de ",
+      "setupDescEnd": " ontwikkelaarsportal.",
+      "keyPlaceholder": "Plak je Genius-toegangstoken",
+      "searchError": "Zoeken mislukt: {error}",
+      "fetchError": "Kan de songteksten niet ophalen: {error}",
+      "noLyricsError": "Geen songteksten om te importeren.",
+      "howToGetKey": "Een Genius-toegangstoken verkrijgen"
+    },
+    "builtinOptions": {
+      "musicName": "Songtitel",
+      "artists": "Artiesten",
+      "album": "Album",
+      "coverArt": "URL van hoesafbeelding"
+    },
+    "title": "Metadata bewerken",
+    "description": "Nummergegevens die in het TTML-bestand worden opgeslagen.",
+    "songwriters": "Songwriters",
+    "songwritersReady": "Klaar voor Spicy Lyrics",
+    "songwritersNeeded": "Nodig voor Spicy Lyrics",
+    "addName": "Naam toevoegen...",
+    "artistsHint": "Zoals vermeld op streamingdiensten. Eén naam per artiest.",
+    "songDetails": "Nummergegevens (optioneel)",
+    "songDetailsHint": "Gebruikt voor de bestandsnaam, je projectlijst en je Discord-status. Spicy Lyrics heeft ze niet nodig.",
+    "otherFields": "{count, plural, =0 {Eigen velden} one {Eigen velden (#)} other {Eigen velden (#)}}",
+    "otherFieldsHint": "Extra waarden die in het bestand worden opgeslagen. Spicy Lyrics gebruikt ze niet, dus de meeste nummers hebben ze niet nodig.",
+    "addValue": "Waarde toevoegen...",
+    "removeField": "{key} verwijderen",
+    "addKeyValue": "Veld toevoegen",
+    "customKey": "Veldnaam",
+    "clear": "Alles wissen...",
+    "clearTitle": "Alle metadata wissen?",
+    "clearDescription": "Hiermee worden alle velden leeggemaakt, ook songwriters en andere velden.",
+    "clearConfirm": "Alles wissen",
+    "done": "Klaar"
+  },
+  "nameList": {
+    "editName": "{name} bewerken",
+    "removeName": "{name} verwijderen",
+    "looksLikeSeveral": "{count, plural, one {Dit lijkt # naam.} other {Dit lijken # namen in één.}}",
+    "split": "{count, plural, one {Splitsen in # naam} other {Splitsen in # namen}}"
+  },
+  "songwriterFinder": {
+    "open": "Songwriters zoeken",
+    "title": "Songwriters zoeken",
+    "description": "Zoekt de schrijverscredits van het nummer op Genius en MusicBrainz.",
+    "tokenWhy": "Met een token wordt ook Genius doorzocht. MusicBrainz werkt zonder.",
+    "addToken": "Genius-token toevoegen",
+    "songTitle": "Titel",
+    "artist": "Artiest",
+    "pickSong": "Kies het nummer dat je synchroniseert.",
+    "startTitle": "Zoek het nummer",
+    "startHint": "Voer titel en artiest in om te zien wie het schreef.",
+    "noSongs": "Geen nummers gevonden",
+    "noSongsHint": "Controleer de spelling of zoek alleen op titel.",
+    "notThisSong": "Niet dit nummer?",
+    "lookingUp": "Songwriters zoeken...",
+    "foundOn": "Gevonden op {sources}.",
+    "and": " en ",
+    "sourceEmpty": "{source} heeft er geen credits voor.",
+    "sourceFailed": "{source} reageerde niet.",
+    "checkNames": "Controleer de namen voordat je ze toevoegt.",
+    "noCredits": "Geen songwriters gevonden",
+    "manualGuide": "Zelf opzoeken",
+    "alreadyAdded": "Al toegevoegd",
+    "creditedAs": "Vermeld als {name}.",
+    "legalName": "Echte naam: {name}.",
+    "useCredited": "Vermelde naam gebruiken",
+    "useLegal": "Echte naam gebruiken",
+    "oneSource": "Maar één bron noemt deze naam.",
+    "add": "{count, plural, =0 {Songwriters toevoegen} one {# songwriter toevoegen} other {# songwriters toevoegen}}",
+    "added": "{count, plural, one {# songwriter toegevoegd} other {# songwriters toegevoegd}}"
+  },
+  "helpText": {
+    "openSongwritersGuide": "Open de gids over songwriters"
+  },
+  "lrclib": {
+    "placeholder": "Songtitel en artiest…",
+    "matchesAudio": "Komt overeen met je audio"
+  },
+  "lyricEditor": {
+    "locate": "Lokaliseren"
+  },
+  "lyricLineView": {
+    "translatedLabel": "Vertaling:",
+    "romanLabel": "Romanisatie:",
+    "empty": "Geen",
+    "duplicateLinesHere": "{count, plural, one {# geselecteerde regel hier dupliceren} other {# geselecteerde regels hier dupliceren}}",
+    "applyTimingsHere": "{count, plural, one {Vanaf hier # timing toepassen} other {Vanaf hier # timings toepassen}}",
+    "applyPartialTimingsHere": "Vanaf hier {applied} van {total} timings toepassen",
+    "timingsApplied": "{count, plural, one {Timing toegepast op # regel.} other {Timing toegepast op # regels.}}",
+    "partialTimingCopy": "Slechts {applied} van {total} brontimings passen vóór het einde van de songtekst.",
+    "timingCopyOriginalTimes": "Erboven is niets getimed, dus de gekopieerde regels hielden hun oorspronkelijke tijden.",
+    "wordTimingMismatch": "{count, plural, one {# regel had een ander aantal woorden; alleen overeenkomende woordposities zijn gekopieerd.} other {# regels hadden een ander aantal woorden; alleen overeenkomende woordposities zijn gekopieerd.}}",
+    "insertLine": "Voeg hier een nieuwe regel in",
+    "insertWord": "Woord hier invoegen…"
+  },
+  "editModeTools": {
+    "splitTypedLinesTitle": "Getypte regels in woorden splitsen",
+    "splitTypedLinesDesc": "Tekst die je in een regel typt, wordt bij spaties en koppeltekens in woorden gesplitst, en volgens je geleerde splitsingen.",
+    "scrollMemoryTitle": "Positie in bewerkmodus onthouden",
+    "scrollMemoryDesc": "Opent elk project bij de regel waar je in de bewerkmodus was.",
+    "swapDuetAll": "Hoofd- en duetregels omwisselen",
+    "swapDuetSelected": "Hoofd en duet omwisselen"
+  },
+  "lyricWordView": {
+    "empty": "Leeg",
+    "spaceCount": "Spatie ×{count}"
+  },
+  "sectionActions": {
+    "expand": "Sectie uitvouwen",
+    "collapse": "Sectie samenvouwen",
+    "mergePrevious": "Samenvoegen met vorige",
+    "removeHeader": "Kop verwijderen (songtekst behouden)"
+  },
+  "sectionEditing": {
+    "menu": "Sectieacties",
+    "startHere": "Sectie hier beginnen",
+    "noSection": "Geen sectie",
+    "rename": "Hernoemen",
+    "renameHint": "Hernoemen of type wijzigen",
+    "label": "Sectienaam",
+    "type": "Sectietype",
+    "snapToPlayhead": "Uitlijnen op afspeelkop",
+    "applyTimings": "Timing toepassen van...",
+    "applyTitle": "Timing toepassen op {name}",
+    "applyDesc": "Woorden die overeenkomen krijgen hun timing van de sectie die je kiest. De rest houdt die van zichzelf.",
+    "source": "Kopiëren van",
+    "similarity": "{percent}% overeenkomst",
+    "showMore": "{count, plural, one {Nog # sectie tonen} other {Nog # secties tonen}}",
+    "noSources": "Geen enkele andere sectie heeft al timing. Synchroniseer er eerst een.",
+    "anchor": "Beginnen bij",
+    "anchorSection": "Begin van sectie ({time})",
+    "anchorPlayhead": "Afspeelkop ({time})",
+    "anchorPlayheadOnly": "Begint bij de afspeelkop ({time}). Deze sectie heeft nog geen timing.",
+    "refineNote": "Gekopieerde timing is een startpunt. Speel de sectie af en corrigeer wat niet klopt.",
+    "apply": "Toepassen",
+    "applied": "Timing gekopieerd naar {copied} van {total} regels. {untimed, plural, =0 {Alle woorden hebben timing.} one {# woord is zonder timing gebleven.} other {# woorden zijn zonder timing gebleven.}}",
+    "nothingMatched": "Geen enkele regel in deze sectie komt overeen met die andere sectie, dus er is niets gekopieerd."
+  },
+  "sectionCategories": {
+    "intro": "Intro",
+    "verse": "Couplet",
+    "pre-chorus": "Pre-refrein",
+    "chorus": "Refrein",
+    "post-chorus": "Post-refrein",
+    "refrain": "Refrain",
+    "hook": "Hook",
+    "bridge": "Brug",
+    "break": "Break",
+    "interlude": "Tussenspel",
+    "instrumental": "Instrumentaal",
+    "solo": "Solo",
+    "spoken": "Gesproken",
+    "skit": "Sketch",
+    "sample": "Sample",
+    "outro": "Outro",
+    "other": "Overig"
+  },
+  "touchSyncPanel": {
+    "prevWord": "Vorig woord",
+    "nextWord": "Volgend woord"
+  },
+  "urbanDictionary": {
+    "title": "Urban Dictionary",
+    "slang": "slangwoordenboek",
+    "noDefinitions": "Geen definities gevonden voor \"{word}\"",
+    "by": "Door",
+    "viewOnline": "Online bekijken"
+  },
+  "replaceWordDialog": {
+    "title": "Woord vervangen",
+    "description": "Nieuw woord:",
+    "placeholder": "Nieuw woord",
+    "applyToAll": "Alle identieke woorden vervangen",
+    "caseSensitive": "Hoofdlettergevoelig"
+  },
+  "replaceWordCombinationDialog": {
+    "title": "Woordcombinatie vervangen",
+    "description": "Klik op een woord om de tekst te bewerken. De timing blijft hetzelfde.",
+    "word": "Woord {index}",
+    "reorderWord": "Woord {index} verplaatsen",
+    "reorderHint": "Sleep een handgreep om de volgorde te wijzigen, of focus een woord en druk op Alt+Links/Rechts.",
+    "position": "Positie {index} van {count}",
+    "applyToAll": "Alle overeenkomende combinaties vervangen",
+    "adjacentOnly": "Selecteer aangrenzende woorden of lettergrepen op één regel om een combinatie te vervangen."
+  },
+  "replaceRomanizationDialog": {
+    "title": "Romanisatie vervangen",
+    "description": "Nieuwe romanisatie:",
+    "placeholder": "Nieuwe romanisatie",
+    "applyToAll": "Toepassen op alle identieke woorden",
+    "caseSensitive": "Hoofdlettergevoelig"
+  },
+  "romanizationPanel": {
+    "title": "Romanisatie",
+    "description": "Met romanisering aan toont Spicy Lyrics de romanisering van elk woord in plaats van de tekst.",
+    "open": "Romanisatie...",
+    "ribbonButton": "Romaniseren...",
+    "tooltip": "Vul romanisatie in voor het hele nummer of de geselecteerde regels, automatisch of vanaf een geromaniseerde songtekstpagina.",
+    "coverage": "{romanized} van {total} regels geromaniseerd",
+    "coverageLabel": "Geromaniseerde regels",
+    "empty": "Niets te romaniseren. Romanisatie werkt voor Japanse, Chinese, Kantonese, Koreaanse, Cyrillische en Griekse teksten.",
+    "source": "Bron",
+    "sourceAuto": "Automatisch",
+    "sourceAutoDetail": "Op dit apparaat",
+    "sourcePaste": "Vanaf een songtekstpagina",
+    "sourcePasteDetail": "Genius of een andere geromaniseerde pagina",
+    "language": "Taal",
+    "languageCyrillic": "Cyrillisch (Russisch, Oekraïens en meer)",
+    "languageGreek": "Grieks",
+    "detected": "Herkend: {language}. Regels in een ander schrift gebruiken hun eigen.",
+    "options": "Opties",
+    "optionsSummary": "{language}, {lines}",
+    "scope": "Regels",
+    "scopeSong": "Hele nummer",
+    "scopeSelection": "{count, plural, one {# geselecteerde regel} other {# geselecteerde regels}}",
+    "pastePlaceholder": "Of plak een pagina met geromaniseerde tekst. De regels hoeven niet op dezelfde plek af te breken als de jouwe, [sectie]koppen helpen bij het uitlijnen, en (haakjes) gaan naar achtergrondregels.",
+    "pasteLabel": "Geromaniseerde songtekstpagina",
+    "geniusTitle": "Titel van het nummer",
+    "geniusFind": "Zoeken op Genius",
+    "geniusNone": "Geen geromaniseerde pagina gevonden. Probeer de titel zoals Genius hem schrijft.",
+    "geniusFailed": "Genius gaf geen antwoord: {message}",
+    "existing": "{count, plural, one {# woord heeft al romanisatie} other {# woorden hebben al romanisatie}}",
+    "keepExisting": "Behouden",
+    "replace": "Alles vervangen",
+    "pageMismatch": "Deze pagina past niet bij de tekst. Controleer of het hetzelfde nummer is.",
+    "check": "Sommige woorden zijn geschat. Controleer regel {lines}.",
+    "run": "{count, plural, one {# regel romaniseren} other {# regels romaniseren}}",
+    "runPaste": "Romaniseren vanaf pagina",
+    "loadingDictionary": "Het Japanse woordenboek wordt geladen. De eerste keer duurt het even.",
+    "done": "{count, plural, one {# regel geromaniseerd.} other {# regels geromaniseerd.}}",
+    "nothingChanged": "Niets veranderd: die regels hebben al romanisatie.",
+    "failed": "Romanisatie kon niet worden geladen. Controleer je verbinding en probeer het opnieuw."
+  },
+  "timeShiftDialog": {
+    "title": "Tijd verschuiven",
+    "amount": "Offset (ms)",
+    "direction": "Richting",
+    "advance": "Eerder (−)",
+    "delay": "Later (+)",
+    "scopeLabel": "Bereik",
+    "scope": {
+      "all": "Alle regels",
+      "selected": "Geselecteerde regels",
+      "selectedFollowing": "Geselecteerde en volgende regels",
+      "custom": "Aangepast bereik"
+    },
+    "fromLine": "Vanaf regel",
+    "toLine": "tot regel",
+    "line": "",
+    "snapToPlayhead": "Betreffende regels laten beginnen bij de afspeelkop"
+  },
+  "timeStretchDialog": {
+    "durationPlaceholder": "MM:SS.mmm of seconden",
+    "useCurrentSong": "Gebruik het huidige nummer",
+    "audioReadError": "De duur van het geselecteerde audiobestand kon niet worden gelezen.",
+    "invalidDuration": "Voer een geldige duur in.",
+    "positiveDuration": "De duur moet groter zijn dan nul.",
+    "title": "Tijd uitrekken",
+    "description": "Rek alle TTML-tijdstempels uit of kort ze in om ze aan te passen aan een nieuwe songduur.",
+    "oldDuration": "Duur van het oude nummer",
+    "readingAudio": "Audio lezen...",
+    "chooseAudio": "Audio kiezen…",
+    "newDuration": "Nieuwe duur van het nummer",
+    "noChange": "De duur komt overeen; er is geen timingverandering nodig.",
+    "scaleFactor": "Schaalfactor: {factor}×",
+    "scopeLabel": "Toepassen op",
+    "scope": {
+      "all": "Alle regels",
+      "selected": "Geselecteerde regels",
+      "selectedFollowing": "Geselecteerde en volgende regels",
+      "custom": "Aangepast bereik"
+    },
+    "fromLine": "Van",
+    "toLine": "tot",
+    "line": "regels"
+  },
+  "genius": {
+    "setupTitle": "Genius-toegangstoken",
+    "setupDesc": "Om te importeren van Genius heb je een Genius-toegangstoken nodig (bij Genius heet dit Client Access Token). Je kunt er een maken in de ontwikkelaarsportal van Genius.",
+    "keyPlaceholder": "Plak je Genius-toegangstoken…",
+    "linesCount": "{count, plural, one {# regel} other {# regels}}",
+    "importButton": "Songteksten importeren",
+    "notFound": "Geen resultaten gevonden. Probeer andere trefwoorden.",
+    "noResult": "Voer de naam van het nummer of de artiest in om te starten.",
+    "howToGetKey": "Een Genius-toegangstoken verkrijgen",
+    "changeKey": "Toegangstoken wijzigen",
+    "lyricsBlocked": "Genius heeft dit songtekstverzoek geblokkeerd, waarschijnlijk door een Cloudflare-controle. Probeer het zo opnieuw of kopieer de songtekst van de nummerpagina.",
+    "openOnGenius": "Openen op Genius"
+  },
+  "textImportDialog": {
+    "processLyrics": "Songteksten verwerken",
+    "processedSuccess": "Songtekst voorbereid voor synchronisatie per lettergreep.",
+    "contentMode": {
+      "caption": "Tekstinhoud",
+      "lyric": "Alleen songteksten",
+      "withTranslation": "Songteksten met vertaling",
+      "withRoman": "Songteksten met romanisatie",
+      "withBoth": "Songteksten met vertaling en romanisatie"
+    },
+    "separationMode": {
+      "caption": "Indeling vertaling en romanisatie",
+      "multipleLine": "Op aparte regels",
+      "sameLine": "Op dezelfde regel"
+    },
+    "separator": "Regelscheidingsteken",
+    "swapTransAndRoman": "Verwissel vertaal- en romanisatieregels",
+    "wordSeparator": "Woordscheidingsteken",
+    "enableSpecialPrefix": "Regelvoorvoegsels gebruiken",
+    "bgLyricPrefix": "Voorvoegsel achtergrondregel",
+    "duetLyricPrefix": "Voorvoegsel duetregel"
+  },
+  "joinedBackground": {
+    "title": "Samengevoegde ad-libs controleren",
+    "description": "{count, plural, one {# regel had ad-libs tussen de woorden.} other {# regels hadden ad-libs tussen de woorden.}} Ze zijn samengevoegd tot één achtergrondregel, met elk deel na het eerste in kleine letters. Verbeter namen, hoofdletters en overbodige komma's. Haakjes aan het eind worden de achtergrondregel.",
+    "keep": "Laten zoals verwerkt",
+    "apply": "Wijzigingen toepassen"
+  },
+  "sectionImportReview": {
+    "title": "Controleer gedetecteerde secties",
+    "lineCount": "{count, plural, one {# songtekstregel} other {# songtekstregels}}"
+  },
+  "globalDragOverlay": {
+    "title": "Loslaten om te laden"
+  },
+  "sessionRestore": {
+    "title": "Verdergaan waar je gebleven was?",
+    "note": "Je laatst automatisch opgeslagen songtekst staat er nog: {name}.",
+    "restore": "Herstellen",
+    "dismiss": "Opnieuw beginnen",
+    "always": "Altijd automatisch herstellen",
+    "audioNamed": "Je songtekst is terug. Laad {name} opnieuw om verder te synchroniseren.",
+    "audio": "Je songtekst is terug. Laad de audio opnieuw om verder te synchroniseren.",
+    "chooseAudio": "Audio kiezen",
+    "later": "Later",
+    "auto": "Je niet-opgeslagen werk van de vorige keer is hersteld."
+  },
+  "historyRestoreDialog": {
+    "loadError": "Kon geschiedenis niet laden",
+    "confirm": {
+      "title": "Herstellen bevestigen",
+      "description": "Dit overschrijft alle inhoud in de huidige editor. Weet je zeker dat je deze momentopname wilt herstellen?"
+    },
+    "deleteProject": {
+      "title": "Projectgeschiedenis verwijderen",
+      "description": "Weet je zeker dat je alle automatisch opgeslagen versies van dit project wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt."
+    },
+    "projects": "Recente projecten",
+    "noProjects": "Nog geen automatisch opgeslagen projecten.",
+    "latestState": "Nieuwste versie",
+    "restoreLatest": "Deze versie herstellen",
+    "historyVersions": "Andere versies",
+    "noHistory": "Geen geschiedenis beschikbaar",
+    "selectProject": "Selecteer een item uit het linker paneel"
+  },
+  "autosave": {
+    "legacyProjectName": "Oude momentopnamen",
+    "untitledProjectName": "Naamloos project"
+  },
+  "didYouKnow": {
+    "title": "Wist je dat?",
+    "repeatedSection": "Herhaalde regels kunnen eerdere timing hergebruiken. Selecteer de eerdere regels, zet de afspeelkop waar de herhaling begint en gebruik Dupliceren op afspeelkop.",
+    "splitInTimeMode": "Je kunt een woord splitsen zonder de Timing-modus te verlaten: houd {modifier} ingedrukt en dubbelklik op het woord.",
+    "turnOff": "Geen tips tonen",
+    "setting": "Tips tonen",
+    "settingDesc": "Als je iets met de hand doet dat sneller kan, verschijnt een korte tip. Elke tip verschijnt maar één keer."
+  },
+  "time": {
+    "daysAgo": "{count, plural, one {# dag geleden} other {# dagen geleden}}",
+    "hoursAgo": "{count, plural, one {# uur geleden} other {# uur geleden}}",
+    "minutesAgo": "{count, plural, one {# minuut geleden} other {# minuten geleden}}",
+    "justNow": "Op dit moment"
+  },
+  "metadata": {
+    "title": "Metagegevens"
+  },
+  "splitWordDialog": {
+    "spaceCount": "Spatie ×{count}",
+    "empty": "Leeg",
+    "title": "Woord splitsen",
+    "tip": "Na het splitsen wordt de tijdsduur van het oorspronkelijke woord gelijkmatig verdeeld over de nieuwe woorden.",
+    "syllableSplit": "In lettergrepen splitsen",
+    "applyToAll": "Pas deze splitsing toe op alle identieke woorden",
+    "remember": "Onthoud deze splitsing",
+    "ignoreCase": "Hoofd/kleine letters negeren",
+    "actionButton": "Bevestigen"
+  },
+  "combineWordsDialog": {
+    "title": "Woorden samenvoegen",
+    "description": "Bevestig hoe de geselecteerde woorden moeten worden gecombineerd.",
+    "preview": "Voorbeeld",
+    "applyToAll": "Pas deze combinatie toe op alle identieke woordreeksen",
+    "ignoreCase": "Hoofd/kleine letters negeren",
+    "adjacentOnly": "Toepassen op alles is alleen beschikbaar voor aangrenzende geselecteerde woorden."
+  },
+  "advancedSegmentDialog": {
+    "test": {
+      "outputError": "Fout in voorbeeldweergave splitsen",
+      "title": "Splitstest",
+      "input": "Typ een regel of woord om te testen…",
+      "output": "Voorbeeld van resultaat:"
+    },
+    "title": "Geavanceerd splitsen",
+    "scope": {
+      "title": "Toepassen op",
+      "all": "Alle songtekstregels",
+      "range": {
+        "from": "Vanaf regel",
+        "to": "tot regel",
+        "end": ""
+      }
+    },
+    "rules": {
+      "title": "Regels voor automatisch splitsen",
+      "cjk": "CJK-tekens splitsen",
+      "syllable": "Westerse woorden in lettergrepen splitsen"
+    },
+    "engine": {
+      "select": "Kies een lettergreepengine:"
+    },
+    "tip": "Na het splitsen zal de totale duur van het originele woord worden herverdeeld op basis van het aantal tekens en hun gewichten.",
+    "postProcess": {
+      "title": "Nabewerking",
+      "punct": {
+        "caption": "Verwerking leestekens:",
+        "merge": "Samenvoegen met aangrenzende lettergreep",
+        "standalone": "Als zelfstandig segment instellen",
+        "weight": "Tijdsgewicht leestekens:"
+      },
+      "empty": "Lege segmenten verwijderen"
+    },
+    "custom": {
+      "title": "Aangepaste splitsregels",
+      "input": "Voer woord in voor handmatige splitsing...",
+      "add": "Toevoegen aan aangepaste regels",
+      "list": "Lijst met aangepaste regels:"
+    },
+    "ignore": {
+      "title": "Negeerlijst",
+      "placeholder": "Eén woord per regel. Deze woorden worden nooit automatisch gesplitst."
+    },
+    "learned": {
+      "title": "Geleerde splitsregels",
+      "description": "Deze regels negeren hoofdletters en kleine letters en omringende leestekens.",
+      "input": "Voer een woord in om een splitsing aan te leren…",
+      "saveHint": "Opslaan vervangt de bestaande regel voor dit woord.",
+      "save": "Geleerde splitsing opslaan",
+      "saved": "Opgeslagen regels ({count})",
+      "clear": "Alles wissen",
+      "search": "Opgeslagen regels zoeken...",
+      "noResults": "Geen overeenkomende geleerde splitsingen.",
+      "clearTitle": "Alle geleerde splitsingen wissen?",
+      "clearDescription": "Hierdoor wordt elke geleerde splitsregel permanent van dit apparaat verwijderd."
+    }
+  },
+  "ttmlChecklist": {
+    "title": "Nummers om te timen",
+    "description": "Houd nummers en ideeën bij die je later wilt synchroniseren.",
+    "songPlaceholder": "Titel van het nummer *",
+    "artistPlaceholder": "Artiest (optioneel)",
+    "notesPlaceholder": "Opmerkingen, versie, bron of timingidee (optioneel)",
+    "add": "Nummer toevoegen",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "empty": "Nog geen geplande TTML's. Voeg het volgende nummer toe voordat je het idee vergeet.",
+    "showNotes": "Toon notities",
+    "showCompleted": "Voltooid ({count})",
+    "hideCompleted": "Voltooide items verbergen",
+    "markDone": "Klaar",
+    "reopen": "Heropenen",
+    "edit": "Nummer bewerken",
+    "delete": "Nummer verwijderen"
+  },
+  "autoSegmentDialog": {
+    "title": "Automatisch splitsen",
+    "description": "Kies een lettergreepengine voor alle songtekstregels.",
+    "suggested": "Suggestie uit de tekst:",
+    "applyAll": "Toepassen op alle regels",
+    "japanese": "Japans",
+    "japaneseSound": "Op klank",
+    "japaneseWords": "In woorden",
+    "japaneseSoundDesc": "Eén deel per klank, zoals het gezongen wordt: koo|hii, is|sho.",
+    "japaneseWordsDesc": "Hele woorden, zoals Songteksten verwerken: 君|の|名前|を. Splits ze later op klank."
+  },
+  "suggestedSplits": {
+    "title": "Voorgestelde splitsingen",
+    "description": "{type, select, word {Kies een voorgestelde splitsing voor dit woord.} other {Kies een voorgestelde splitsing voor deze regel.}}",
+    "apply": "Suggestie toepassen",
+    "noSuggestions": "Er zijn geen automatische splitsingssuggesties beschikbaar voor deze inhoud."
+  },
+  "changelogScreen": {
+    "viewLabel": "Toon",
+    "viewAll": "Alles",
+    "viewHighlights": "Hoogtepunten",
+    "highlights": "Hoogtepunten",
+    "latest": "Nieuwste",
+    "sectionNew": "Nieuw",
+    "sectionChanged": "Gewijzigd",
+    "sectionFixed": "Opgelost",
+    "empty": "Geen versies om te tonen.",
+    "versions": "Versies",
+    "earlier": "Eerder"
+  },
+  "aboutModal": {
+    "appName": "Spicy Lyrics TTML Tool",
+    "description": "Schrijf en synchroniseer songteksten woord voor woord voor Spicy Lyrics",
+    "maintainers": "Onderhouders en bijdragers",
+    "forkMaintainer": "Onderhouder en bijdrager",
+    "visitWebsite": "Bezoek website",
+    "credits": "Credits en mededelingen van derden",
+    "creditsShow": "Details tonen",
+    "creditsHide": "Details verbergen",
+    "creditsIntro": "Dit project omvat werk dat is aangepast van de volgende open-sourceprojecten.",
+    "creditRoles": {
+      "spicyLyrics": "Tekstweergave en lettertype, door Spikerko en bijdragers",
+      "fork": "De editor waarvan deze tool een fork is",
+      "prosodic": "Engine en woordenboek voor lettergreepsplitsing",
+      "spring": "Berekening van veeranimaties, door Fraktality",
+      "kuromoji": "Leest Japanse tekst voor romanisatie",
+      "ipadic": "Het Japanse woordenboek waarmee kuromoji leest",
+      "kuroshiro": "Regels om Japans in Latijnse letters te schrijven",
+      "jyutping": "Romanisatie van Kantonees"
+    },
+    "community": "Gemeenschap en bijdragen",
+    "communityDesc": "Help ons de tool te verbeteren door code bij te dragen, problemen te melden of vertalingen te leveren.",
+    "github": "Geef een ster op GitHub",
+    "buildDetails": "Builddetails",
+    "betaVersion": "{version} Bèta {number}",
+    "buildDate": "Builddatum: {date}",
+    "gitCommit": "Git-commit: {commit}",
+    "platform": "Platform: {platform}",
+    "contributors": "Bijdragers",
+    "viewContributors": "Bijdragers bekijken",
+    "contributorProfiles": "Profielen van bijdragers",
+    "contributorTooltip": "{name} – bijdragen: {count}",
+    "openContributorProfile": "GitHub-profiel van {name} openen",
+    "unknown": "Onbekend"
+  },
+  "reportDialog": {
+    "problemTitle": "Een probleem melden",
+    "suggestionTitle": "Iets voorstellen",
+    "kind": "Wat je verstuurt",
+    "problem": "Probleem",
+    "suggestion": "Voorstel",
+    "problemIntro": "Opent een bugmelding op GitHub met deze gegevens al ingevuld. Beschrijf daar wat je deed en wat er misging.",
+    "suggestionIntro": "Opent een functieverzoek op GitHub met deze gegevens al ingevuld. Beschrijf daar wat je zou willen.",
+    "details": "Gegevens uit de app",
+    "collecting": "Gegevens verzamelen...",
+    "hidden": "Sleutels, tokens, linkdetails en de naam van je gebruikersmap zijn verborgen.",
+    "discordHint": "Geen GitHub-account? Kopieer de gegevens en plaats ze in het #ttml-tool-forum op de Spicy Lyrics-Discord.",
+    "openForum": "Forum openen",
+    "copy": "Gegevens kopiëren",
+    "copied": "Gekopieerd",
+    "copyFailed": "Kopiëren is mislukt. Selecteer de gegevens en kopieer ze zelf.",
+    "tooLong": "De recente fouten pasten niet in de link, dus alle gegevens staan op je klembord. Plak ze in de melding.",
+    "openGitHub": "Openen op GitHub"
+  },
+  "spectrogramLanes": {
+    "settingTitle": "Aparte sporen",
+    "settingDesc": "Toon achtergrondregels in een eigen spoor onder de hoofdregels. Sporen zijn alleen voor weergave: wijzig de rol van een regel in de bewerkmodus.",
+    "menu": "Sporen",
+    "visibleLanes": "Sporen tonen",
+    "duetLane": "Apart duetspoor",
+    "lane": {
+      "main": "Hoofd",
+      "duet": "Duet",
+      "bg": "Achtergrond"
+    }
+  },
+  "spectrogramLineEnds": {
+    "mergedHandle": "Einde van de regel en het laatste woord. Sleep met Alt om er maar één te verplaatsen.",
+    "wordEndHandle": "Einde van het laatste woord",
+    "lineEndHandle": "Regeleinde"
+  },
+  "spectrogram": {
+    "invalidEndTime": "Kan deze eindtijd niet selecteren",
+    "noAudioLoaded": "Laad een audiobestand om het spectrogram te tonen",
+    "loadAudio": "Audiobestand laden",
+    "showUnselectedLines": "Niet-geselecteerde regels tonen",
+    "settings": "Spectrogram-instellingen",
+    "fftSize": "FFT-grootte",
+    "resolution": "FFT-resolutie",
+    "height": "Weergavehoogte",
+    "frequencyScale": "Frequentieschaal",
+    "scale": {
+      "linear": "Lineair",
+      "log": "Log",
+      "mel": "Mel"
+    },
+    "topFrequency": "Hoogste frequentie",
+    "top": {
+      "full": "Volledig",
+      "voice": "Stem"
+    }
+  },
+  "spectrogramFollow": {
+    "toggle": "Afspeelkop volgen",
+    "shortcut": "Spectrogram - Afspeelkop volgen aan/uit",
+    "setting": "Afspeelkop volgen",
+    "settingDesc": "Scrolt het spectrogram zodat de afspeelkop zichtbaar blijft. Scrollen of slepen pauzeert dit tot je op afspelen drukt of het even laat rusten.",
+    "style": "Volgstijl",
+    "page": "Per pagina",
+    "pageDesc": "Springt vooruit wanneer de afspeelkop uit beeld gaat.",
+    "continuous": "Doorlopend",
+    "continuousDesc": "Scrolt mee met de afspeelkop en houdt die in het midden."
+  },
+  "export": {
+    "recoveryUntimed": "Deze herstelexport bevat ongetimede songteksten. Controleer de timing voordat je instuurt.",
+    "recoveryReviewFailed": "Timingcontroles konden niet worden uitgevoerd. Controleer de herstelde songteksten voordat je instuurt."
+  },
+  "domainMigration": {
+    "notice": {
+      "backup": "Back-up downloaden",
+      "later": "Later"
+    },
+    "transfer": {
+      "counts": "{projects, plural, one {# project} other {# projecten}}, {settings, plural, one {# instelling} other {# instellingen}}, {shortcuts, plural, one {# sneltoets} other {# sneltoetsen}}",
+      "includesToken": "Inclusief je Genius-token",
+      "includesAppearance": "Inclusief je achtergrond, voorinstellingen en lettertype",
+      "ready": "Klaar om je gegevens te kopiëren.",
+      "readFailed": "De gegevens op deze site konden niet worden gelezen.",
+      "popupBlocked": "Je browser heeft het nieuwe venster geblokkeerd. Sta pop-ups toe en probeer het opnieuw, of download een back-up.",
+      "waiting": "Wachten tot de andere site opent...",
+      "preparing": "Je gegevens voorbereiden...",
+      "finishThere": "Controleer en rond af in het nieuwe venster.",
+      "done": "Gekopieerd. Je gegevens op deze site zijn niet veranderd.",
+      "timedOut": "De andere site antwoordde niet op tijd. Je gegevens op deze site zijn niet veranderd. Probeer het opnieuw.",
+      "stopped": "Het andere venster sloot voordat het kopiëren klaar was. Je gegevens op deze site zijn niet veranderd.",
+      "failed": "Kopiëren is mislukt. Je gegevens op deze site zijn niet veranderd.",
+      "sendTitle": "Je gegevens kopiëren naar {address}",
+      "checking": "Je gegevens controleren...",
+      "copyNote": "Dit is een eenmalige kopie, geen synchronisatie. Wijzigingen die je daarna maakt, blijven op de site waar je ze maakt.",
+      "private": "Je gegevens gaan rechtstreeks tussen de twee browservensters en worden nooit geüpload.",
+      "copy": "Mijn gegevens kopiëren",
+      "connecting": "Verbinden met de andere site...",
+      "copyName": "{name} (kopie)",
+      "opening": "Gekopieerd. TTML Tool openen...",
+      "applyFailed": "De gekopieerde gegevens konden hier niet worden opgeslagen. De gegevens op de andere site zijn niet veranderd.",
+      "invalidLink": "Deze pagina werkt alleen als de site met je gegevens hem opent. Begin op die site.",
+      "receiving": "Je gegevens ontvangen...",
+      "receiveFailed": "De gegevens zijn niet compleet aangekomen. Probeer het opnieuw vanaf de site met je gegevens.",
+      "review": "Een deel van deze gegevens staat hier al. Kies wat je wilt houden.",
+      "receiveTitle": "Je gegevens ontvangen",
+      "projectsKept": "Projecten die hier al staan, worden nooit overschreven. Heeft de andere site een nieuwere versie, dan komt die als kopie naast de jouwe.",
+      "useSettings": "De waarde van de andere site gebruiken voor instellingen die verschillen",
+      "useShortcuts": "De sneltoetsen van de andere site gebruiken waar ze verschillen",
+      "useToken": "De Genius-token van de andere site gebruiken",
+      "useAppearance": "De achtergrond, voorinstellingen en het lettertype van de andere site gebruiken",
+      "finish": "Kopiëren afronden",
+      "downloadReceived": "De ontvangen gegevens downloaden",
+      "invalidTitle": "Deze pagina is hier niet beschikbaar",
+      "invalidBody": "Gegevens kopiëren werkt alleen tussen de officiële TTML Tool-sites."
+    },
+    "beta": {
+      "offerTitle": "Heb je projecten op de stabiele site?",
+      "note": "Je kunt er hier een kopie van maken. Het is een eenmalige kopie, geen synchronisatie, dus de twee sites lopen daarna uiteen.",
+      "bring": "Mijn gegevens uit de stabiele versie halen",
+      "copied": "Je gegevens zijn hierheen gekopieerd",
+      "reload": "Herladen om ze te zien",
+      "sectionTitle": "Gegevens van de stabiele site",
+      "again": "Je kunt later opnieuw kopiëren. Niets wat hier al staat wordt overschreven, tenzij je dat kiest."
+    }
+  }
+}
