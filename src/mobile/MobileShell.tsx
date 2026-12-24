@@ -3,6 +3,7 @@ import {
 	ArrowUndo24Regular,
 	Eye24Regular,
 	Navigation24Regular,
+	Orientation24Regular,
 	TextT24Regular,
 	Timer24Regular,
 } from "@fluentui/react-icons";
@@ -175,6 +176,17 @@ const MobileShell = () => {
 				>
 					<ArrowRedo24Regular />
 				</IconButton>
+				{nativeBridge() && (
+					<IconButton
+						size="3"
+						variant="ghost"
+						color="gray"
+						onClick={() => nativeBridge()?.rotate()}
+						aria-label="Rotate the screen"
+					>
+						<Orientation24Regular />
+					</IconButton>
+				)}
 			</header>
 			<main className="m-main">
 				{mode === ToolMode.Sync ? (

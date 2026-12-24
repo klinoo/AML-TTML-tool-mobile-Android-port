@@ -302,6 +302,159 @@
 	font-size: var(--font-size-6);
 }
 
+/* Spectrogram */
+
+.m-tl {
+	display: flex;
+	flex: 0 0 clamp(150px, 27vh, 260px);
+	border-top: 1px solid var(--gray-a4);
+}
+
+.m-tl-view {
+	position: relative;
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	min-width: 0;
+	overflow: hidden;
+	touch-action: none;
+	user-select: none;
+	-webkit-user-select: none;
+}
+
+.m-tl-view > * {
+	flex-shrink: 0;
+}
+
+.m-tl-tools {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-evenly;
+	width: 48px;
+	border-inline-start: 1px solid var(--gray-a4);
+}
+
+.m-tl-tools .rt-IconButton {
+	width: 40px;
+	height: 40px;
+	margin: 0;
+	padding: 0;
+}
+
+.m-tl-line {
+	position: absolute;
+	border-radius: var(--radius-1);
+	background: var(--accent-a3);
+	box-shadow: inset 0 0 0 1px var(--accent-a7);
+}
+
+/* The handles of the picked word reach over the lines next to it. */
+.m-tl-line[data-selected] {
+	z-index: 2;
+	background: var(--accent-a5);
+}
+
+.m-tl-bar {
+	position: absolute;
+	inset: 0 0 auto;
+	height: 24px;
+	overflow: hidden;
+	border-radius: var(--radius-1) var(--radius-1) 0 0;
+	background: var(--accent-a5);
+	color: var(--gray-12);
+	font-size: var(--font-size-1);
+	font-variant-numeric: tabular-nums;
+	line-height: 24px;
+}
+
+.m-tl-bar > span {
+	padding-inline: 6px;
+}
+
+.m-tl-line[data-selected] .m-tl-bar {
+	background: var(--accent-9);
+	color: #000;
+}
+
+.m-tl-word {
+	position: absolute;
+	inset: 24px auto 0;
+	padding: 4px 3px;
+	overflow: hidden;
+	border-inline: 1px solid var(--accent-a9);
+	color: var(--gray-12);
+	font-size: var(--font-size-3);
+	line-height: 1.2;
+	text-align: center;
+	/* Stays readable on the bright parts of the image. */
+	text-shadow:
+		0 0 3px #000,
+		0 0 3px #000;
+	white-space: nowrap;
+}
+
+.m-tl-word[data-selected] {
+	background: var(--accent-a7);
+}
+
+/* The bar is thin, but the area around it is as wide as a fingertip. */
+.m-tl-handle {
+	position: absolute;
+	inset: 24px auto 0;
+	z-index: 3;
+	width: 0;
+}
+
+.m-tl-handle::before {
+	content: "";
+	position: absolute;
+	inset: 0 -8px 0 -34px;
+}
+
+.m-tl-handle[data-part="end"]::before {
+	inset: 0 -34px 0 -8px;
+}
+
+.m-tl-handle::after {
+	content: "";
+	position: absolute;
+	inset-block: 0;
+	left: -2px;
+	width: 4px;
+	border-radius: 2px;
+	background: var(--gray-12);
+	box-shadow: 0 0 4px #000;
+	pointer-events: none;
+}
+
+.m-tl-time {
+	position: absolute;
+	bottom: 6px;
+	right: 8px;
+	z-index: 1;
+	padding: 2px 6px;
+	border-radius: var(--radius-1);
+	background: var(--gray-12);
+	color: var(--gray-1);
+	font-size: var(--font-size-1);
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+	pointer-events: none;
+}
+
+.m-tl-handle[data-part="end"] .m-tl-time {
+	right: auto;
+	left: 8px;
+}
+
+.m-tl-settings {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	width: 260px;
+}
+
 /* Preview */
 
 .m-preview-bar {
@@ -512,4 +665,161 @@
 	padding-block: 6px;
 	text-align: start;
 	white-space: normal;
+}
+
+/* Landscape: the bars become a rail on the left, so the height goes to the
+   lyrics and the spectrogram. */
+@media (orientation: landscape) and (max-height: 520px) {
+	.m-app {
+		display: grid;
+		grid-template: auto 1fr auto / 52px minmax(0, 1fr);
+	}
+
+	.m-top {
+		flex-direction: column;
+		grid-area: 1 / 1;
+		gap: 0;
+		padding: 0;
+		border: 0;
+	}
+
+	.m-top .rt-IconButton {
+		width: 52px;
+		height: 38px;
+		margin: 0;
+		padding: 0;
+	}
+
+	.m-title {
+		display: none;
+	}
+
+	.m-tabs {
+		display: flex;
+		flex-direction: column;
+		grid-area: 2 / 1 / 4 / 1;
+		justify-content: flex-end;
+		border: 0;
+	}
+
+	.m-tabs button {
+		justify-content: center;
+		height: 42px;
+		padding: 0;
+		/* Icons only; the names stay for screen readers. */
+		font-size: 0;
+	}
+
+	.m-tabs button[aria-current] {
+		background: var(--accent-a4);
+	}
+
+	.m-main {
+		grid-area: 1 / 2 / 3 / 2;
+		border-inline-start: 1px solid var(--gray-a4);
+	}
+
+	.m-player {
+		flex-direction: row;
+		align-items: center;
+		grid-area: 3 / 2;
+		gap: var(--space-4);
+		border-inline-start: 1px solid var(--gray-a4);
+	}
+
+	.m-wave {
+		flex: 1;
+		min-width: 0;
+	}
+
+	.m-player-row {
+		flex-shrink: 0;
+	}
+
+	.m-selection {
+		inset-inline-start: 52px;
+	}
+
+	.rt-BaseDialogContent.m-sheet {
+		max-height: 94vh;
+	}
+
+	.m-sync {
+		display: grid;
+		grid-template: minmax(0, 1fr) / minmax(0, 1fr) 172px;
+	}
+
+	.m-sync[data-timeline] {
+		grid-template-rows: auto minmax(0, 1fr);
+	}
+
+	.m-sync[data-timeline] .m-tl {
+		grid-area: 2 / 1;
+		min-height: 0;
+	}
+
+	/* One row of lyrics: the line being timed and the one after it. */
+	.m-sync[data-timeline] .m-sync-list {
+		flex-direction: row;
+		grid-area: 1 / 1;
+		padding: var(--space-1);
+		overflow: auto hidden;
+		scrollbar-width: none;
+	}
+
+	.m-sync[data-timeline] .m-sync-list::before,
+	.m-sync[data-timeline] .m-sync-list::after {
+		content: none;
+	}
+
+	.m-sync[data-timeline] .m-sync-line {
+		flex-wrap: nowrap;
+		padding: var(--space-1);
+	}
+
+	.m-sync[data-timeline] .m-sync-word {
+		white-space: nowrap;
+	}
+
+	.m-sync[data-timeline]
+		.m-sync-line:not([data-current], [data-current] + .m-sync-line) {
+		display: none;
+	}
+
+	.m-pads {
+		grid-area: 1 / 2 / -1 / 2;
+		border: 0;
+		border-inline-start: 1px solid var(--gray-a4);
+	}
+
+	.m-pad-tools {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		justify-items: center;
+	}
+
+	.m-pad-tools .rt-IconButton {
+		width: 100%;
+		height: 36px;
+	}
+
+	.m-current {
+		grid-area: 3 / 1 / 3 / 4;
+		width: 100%;
+	}
+
+	.m-pad-row {
+		flex: 1;
+		grid-template: 2fr 1fr / 1fr 1fr;
+		min-height: 0;
+	}
+
+	.m-app .m-pad {
+		height: auto;
+		min-height: 36px;
+	}
+
+	.m-app .m-pad-main {
+		grid-area: 1 / 1 / 1 / 3;
+	}
 }

@@ -1,12 +1,13 @@
 import {
-	ArrowUndo24Regular,
 	ChevronLeft24Filled,
 	ChevronRight24Filled,
+	DeviceEq24Regular,
 	Edit24Regular,
 	PlayCircle24Regular,
 } from "@fluentui/react-icons";
 import { Button, IconButton, Text } from "@radix-ui/themes";
-import { useAtomValue, useSetAtom, useStore } from "jotai";
+import { useAtom, useAtomValue, useStore } from "jotai";
+import { atomWithStorage } from "jotai/utils";
 import { memo, type PointerEvent, useCallback, useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { audioEngine } from "$/modules/audio/audio-engine";
@@ -21,18 +22,19 @@ import {
 	keySyncStartAtom,
 } from "$/states/keybindings";
 import {
-	canUndoLyricLinesAtom,
 	lyricLinesAtom,
 	selectedLinesAtom,
 	selectedWordsAtom,
-	undoLyricLinesAtom,
 } from "$/states/main";
 import type { LyricLine } from "$/types/ttml";
 import { forceInvokeKeyBindingAtom } from "$/utils/keybindings";
 import { ensureSyncCursor, selectWord, timeRange } from "./line-edits";
+import { Timeline } from "./Timeline";
 
 /** How far before a word playback starts, to hear it coming. */
 const LEAD_IN_MS = 1500;
+
+const showSpectrogramAtom = atomWithStorage("mobile_showSpectrogram", true);
 
 const SyncLine = memo(
 	({
@@ -99,11 +101,11 @@ export const SyncScreen = ({
 	const activeIds = useAtomValue(activeLineIdsAtom);
 	const [lineId] = useAtomValue(selectedLinesAtom);
 	const [wordId] = useAtomValue(selectedWordsAtom);
-	const canUndo = useAtomValue(canUndoLyricLinesAtom);
-	const undo = useSetAtom(undoLyricLinesAtom);
+	const [showSpectrogram, setShowSpectrogram] = useAtom(showSpectrogramAtom);
 	const hasAudio = useAtomValue(loadedAudioAtom).size > 0;
 	const listRef = useRef<HTMLDivElement>(null);
 	const hasLines = lyricLines.length > 0;
+	const timeline = hasAudio && showSpectrogram;
 
 	useEffect(() => {
 		if (hasLines) ensureSyncCursor(store);
@@ -120,6 +122,16 @@ export const SyncScreen = ({
 			});
 		first.current = false;
 	}, [lineId]);
+
+	// In landscape the lyrics are one row, which scrolls sideways instead.
+	useEffect(() => {
+		const list = listRef.current;
+		if (!wordId || !list || getComputedStyle(list).flexDirection !== "row")
+			return;
+		list
+			.querySelector("[aria-current]")
+			?.scrollIntoView({ inline: "center", block: "nearest" });
+	}, [wordId]);
 
 	const onPick = useCallback(
 		(line: string, word: string) => selectWord(store, line, word),
@@ -169,7 +181,7 @@ export const SyncScreen = ({
 		);
 
 	return (
-		<div className="m-screen">
+		<div className="m-screen m-sync" data-timeline={timeline || undefined}>
 			<div className="m-list m-sync-list" ref={listRef}>
 				{lyricLines.map((line) => (
 					<SyncLine
@@ -181,17 +193,22 @@ export const SyncScreen = ({
 					/>
 				))}
 			</div>
+			{timeline && <Timeline />}
 			<div className="m-pads">
 				<div className="m-pad-tools">
 					<IconButton
 						size="3"
 						variant="soft"
-						color="gray"
-						disabled={!canUndo}
-						onClick={() => undo()}
-						aria-label={t("topBar.menu.undo", "Undo")}
+						color={timeline ? undefined : "gray"}
+						disabled={!hasAudio}
+						onClick={() => setShowSpectrogram((value) => !value)}
+						aria-pressed={timeline}
+						aria-label={t(
+							"audioPanel.expandSpectrogram",
+							"Expand / collapse spectrogram",
+						)}
 					>
-						<ArrowUndo24Regular />
+						<DeviceEq24Regular />
 					</IconButton>
 					<IconButton
 						size="3"

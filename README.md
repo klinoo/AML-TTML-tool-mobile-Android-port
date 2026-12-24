@@ -6,7 +6,9 @@ An unofficial Android version of [Spicy Lyrics TTML Tool](https://github.com/spi
 - **What was added:** the phone interface is in `src/mobile`, and the Android project is in `android`.
 - **License:** GNU AGPL v3, the same as the original. See [LICENSE](./LICENSE).
 
-It hasn't been tested on a real phone yet, so expect some rough edges.
+On the Time tab, drag words and their edges on the spectrogram to fix timing. Turn the phone sideways, or tap the rotate button, for the landscape layout.
+
+It has had little testing on real phones, so expect some rough edges.
 
 The original project's README follows.
 

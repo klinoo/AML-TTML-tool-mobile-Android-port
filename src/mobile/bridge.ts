@@ -12,6 +12,8 @@ interface NativeBridge {
 	readClipboard(): string;
 	writeClipboard(text: string): void;
 	keepScreenOn(on: boolean): void;
+	/** Switches between portrait and landscape, even with rotation locked. */
+	rotate(): void;
 	/** JSON list of `{ url, name }` opened or shared into the app since the last call. */
 	takeIncoming(): string;
 }

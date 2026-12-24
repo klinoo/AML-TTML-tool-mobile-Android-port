@@ -4,6 +4,8 @@ import android.content.ActivityNotFoundException;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Intent;
+import android.content.pm.ActivityInfo;
+import android.content.res.Configuration;
 import android.database.Cursor;
 import android.graphics.Color;
 import android.net.Uri;
@@ -32,6 +34,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 
 import org.json.JSONArray;
 import org.json.JSONException;
@@ -122,6 +125,8 @@ public class MainActivity extends ComponentActivity {
         WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView())
                 .setAppearanceLightStatusBars(false);
 
+        fitStatusBar(getResources().getConfiguration());
+
         root = new FrameLayout(this);
         root.setBackgroundColor(getColor(R.color.background));
         // The page ends above the keyboard and clear of the bars and cutouts.
@@ -148,6 +153,23 @@ public class MainActivity extends ComponentActivity {
             queueIncoming(getIntent());
         }
         openPage();
+    }
+
+    @Override
+    public void onConfigurationChanged(Configuration config) {
+        super.onConfigurationChanged(config);
+        fitStatusBar(config);
+    }
+
+    /** A phone on its side has little height, so the clock and icons make room there. */
+    private void fitStatusBar(Configuration config) {
+        WindowInsetsControllerCompat bars =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        bars.setSystemBarsBehavior(
+                WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+        if (config.orientation == Configuration.ORIENTATION_LANDSCAPE)
+            bars.hide(WindowInsetsCompat.Type.statusBars());
+        else bars.show(WindowInsetsCompat.Type.statusBars());
     }
 
     @Override
@@ -365,6 +387,17 @@ public class MainActivity extends ComponentActivity {
         @JavascriptInterface
         public void keepScreenOn(boolean on) {
             runOnUiThread(() -> web.setKeepScreenOn(on));
+        }
+
+        @JavascriptInterface
+        public void rotate() {
+            runOnUiThread(() -> {
+                boolean landscape = getResources().getConfiguration().orientation
+                        == Configuration.ORIENTATION_LANDSCAPE;
+                setRequestedOrientation(landscape
+                        ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
+                        : ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
+            });
         }
 
         @JavascriptInterface

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { IS_MOBILE } from "$/mobile/platform";
 
 interface UseSpectrogramResizeProps {
 	initialHeight: number;
@@ -11,7 +12,8 @@ export const getAvailableSpectrogramMaxHeight = (
 	fallbackMax = 800,
 	minHeight = 100,
 ): number => {
-	if (typeof window === "undefined") return fallbackMax;
+	// The phone layout sizes the spectrogram itself.
+	if (typeof window === "undefined" || IS_MOBILE) return fallbackMax;
 
 	// 1. Determine top boundary (bottom edge of the top RibbonBar or TitleBar)
 	let topBoundary = 0;
