@@ -5,7 +5,7 @@ import {
 	Speaker224Regular,
 } from "@fluentui/react-icons";
 import { IconButton, Popover, Slider, Text } from "@radix-ui/themes";
-import { useAtomValue, useSetAtom, useStore } from "jotai";
+import { useAtom, useAtomValue, useSetAtom, useStore } from "jotai";
 import { memo, useEffect, useMemo, useRef, useState } from "react";
 import { OptionPicker } from "$/components/OptionPicker";
 import { audioEngine } from "$/modules/audio/audio-engine";
@@ -40,12 +40,44 @@ import {
 import { WORD_DETAIL_MIN_ZOOM } from "$/modules/spectrogram/utils/zoom";
 import { selectedLinesAtom, selectedWordsAtom } from "$/states/main";
 import { msToTimestamp } from "$/utils/timestamp";
+import { soundDelayAtom } from "./sound-delay";
 import { type LineRow, layoutRows } from "./timeline-edit";
 import { useTimelineGestures } from "./useTimelineGestures";
 
 /** Lines this close to the view are drawn too, so scrolling has them ready. */
 const DRAW_AHEAD_PX = 400;
+/** Splits closer than this would leave no room to swipe. */
+const MIN_SPLIT_PX = 22;
+const MAX_SPLIT_PX = 32;
 const noop = () => {};
+
+/**
+ * A word's text. One that's too long for its box goes small, and every other
+ * one a row lower, so it can run on over the next word.
+ */
+const WordLabel = ({
+	text,
+	width,
+	room,
+	index,
+}: {
+	text: string;
+	width: number;
+	/** Up to the end of the next word. */
+	room: number;
+	index: number;
+}) => {
+	if (width >= text.length * 9 + 6) return <span>{text}</span>;
+	if (room < 16) return null;
+	return (
+		<span
+			className="m-tl-small"
+			style={{ top: index % 2 ? 18 : 2, maxWidth: room - 4 }}
+		>
+			{text}
+		</span>
+	);
+};
 
 const TimelineLine = memo(
 	({
@@ -84,7 +116,7 @@ const TimelineLine = memo(
 					<span>{number}</span>
 				</div>
 				{words.map(
-					(word) =>
+					(word, index) =>
 						word.type === "word" && (
 							<div
 								key={word.id}
@@ -93,15 +125,65 @@ const TimelineLine = memo(
 								data-line={line.id}
 								data-word={word.id}
 								data-selected={word === picked || undefined}
+								data-open={words[index + 1]?.type === "gap" || undefined}
 								style={{
 									left: px(word.startTime - line.startTime),
 									width: px(word.endTime - word.startTime),
 								}}
 							>
-								{word.word}
+								<WordLabel
+									text={word.word}
+									width={px(word.endTime - word.startTime)}
+									room={px(
+										(words[index + 1]?.endTime ?? word.endTime) -
+											word.startTime,
+									)}
+									index={index}
+								/>
 							</div>
 						),
 				)}
+				{place.rows <= 2 &&
+					words.map((word, index) => {
+						const width = px(word.endTime - word.startTime);
+						if (word.type !== "word" || width < MIN_SPLIT_PX) return null;
+						// The split after a word belongs to the next one, if it touches.
+						const edges =
+							words[index + 1]?.type === "word"
+								? (["start"] as const)
+								: (["start", "end"] as const);
+						return edges.map((edge) => {
+							const time = edge === "start" ? word.startTime : word.endTime;
+							// The picked word's own handles are there instead.
+							if (
+								picked &&
+								(time === picked.startTime || time === picked.endTime)
+							)
+								return null;
+							const reach = Math.min(MAX_SPLIT_PX, width);
+							// Lines often touch, so their outer splits sit inside them.
+							const inset =
+								time === line.startTime
+									? reach / 4
+									: time === line.endTime
+										? -reach / 4
+										: 0;
+							return (
+								<div
+									key={`${word.id}-${edge}`}
+									className="m-tl-split"
+									data-part={edge}
+									data-split=""
+									data-line={line.id}
+									data-word={word.id}
+									style={{
+										left: px(time - line.startTime) - reach / 2 + inset,
+										width: reach,
+									}}
+								/>
+							);
+						});
+					})}
 				{picked &&
 					(["start", "end"] as const).map((edge) => {
 						const time = edge === "start" ? picked.startTime : picked.endTime;
@@ -162,6 +244,8 @@ function useShowPickedWord(width: number) {
 	const store = useStore();
 	const [wordId] = useAtomValue(selectedWordsAtom);
 	useEffect(() => {
+		// A word being dragged is in view already, right under the finger.
+		if (store.get(previewLineAtom)) return;
 		if (!wordId || width === 0 || store.get(audioPlayingAtom)) return;
 		for (const line of store.get(processedLyricLinesAtom)) {
 			const word = line.segments.find((segment) => segment.id === wordId);
@@ -221,6 +305,7 @@ export const Timeline = () => {
 	const rootRef = useRef<HTMLDivElement>(null);
 	const setImageHeight = useSetAtom(spectrogramHeightAtom);
 	const [linked, setLinked] = useState(true);
+	const [soundDelay, setSoundDelay] = useAtom(soundDelayAtom);
 
 	useFollowPlayhead(scrollContainerRef);
 	useScrollTransform(contentRef, zoom, scrollLeft, view.isZooming, true);
@@ -307,6 +392,22 @@ export const Timeline = () => {
 						</IconButton>
 					</Popover.Trigger>
 					<Popover.Content side="left" className="m-tl-settings">
+						<Text size="2">
+							Sound delay: {soundDelay > 0 && "+"}
+							{soundDelay} ms
+						</Text>
+						<Slider
+							size="3"
+							min={-100}
+							max={500}
+							step={10}
+							value={[soundDelay]}
+							onValueChange={([value]) => setSoundDelay(value)}
+							aria-label="Sound delay"
+						/>
+						<Text size="1" color="gray">
+							Raise it if the playhead runs ahead of what you hear.
+						</Text>
 						<Text size="2">Brightness</Text>
 						<Slider
 							size="3"

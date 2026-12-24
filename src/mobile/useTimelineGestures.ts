@@ -91,7 +91,14 @@ export function useTimelineGestures(
 			if (!held || !lineId) return null;
 			const lines = store.get(processedLyricLinesAtom);
 			const line = lines.find((item) => item.id === lineId);
-			if (!line || !store.get(selectedLinesAtom).has(lineId)) return null;
+			if (!line) return null;
+			// A split can be grabbed straight away; its word gets picked with it.
+			const isSplit = held.dataset.split !== undefined;
+			if (isSplit && held.dataset.word) {
+				store.set(previewLineAtom, line);
+				selectWord(store, lineId, held.dataset.word);
+			}
+			if (!store.get(selectedLinesAtom).has(lineId)) return null;
 			const [selectedWord] = store.get(selectedWordsAtom);
 			const preview = (next: typeof line) => store.set(previewLineAtom, next);
 			const finger = timeAt(clientX);

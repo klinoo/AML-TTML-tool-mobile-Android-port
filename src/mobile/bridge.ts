@@ -14,6 +14,8 @@ interface NativeBridge {
 	keepScreenOn(on: boolean): void;
 	/** Switches between portrait and landscape, even with rotation locked. */
 	rotate(): void;
+	/** Whether sound goes to a Bluetooth device. */
+	bluetoothAudio(): boolean;
 	/** JSON list of `{ url, name }` opened or shared into the app since the last call. */
 	takeIncoming(): string;
 }

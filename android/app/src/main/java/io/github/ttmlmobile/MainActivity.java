@@ -8,6 +8,8 @@ import android.content.pm.ActivityInfo;
 import android.content.res.Configuration;
 import android.database.Cursor;
 import android.graphics.Color;
+import android.media.AudioDeviceInfo;
+import android.media.AudioManager;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.OpenableColumns;
@@ -387,6 +389,22 @@ public class MainActivity extends ComponentActivity {
         @JavascriptInterface
         public void keepScreenOn(boolean on) {
             runOnUiThread(() -> web.setKeepScreenOn(on));
+        }
+
+        @JavascriptInterface
+        public boolean bluetoothAudio() {
+            AudioManager audio = getSystemService(AudioManager.class);
+            for (AudioDeviceInfo device : audio.getDevices(AudioManager.GET_DEVICES_OUTPUTS)) {
+                switch (device.getType()) {
+                    case AudioDeviceInfo.TYPE_BLUETOOTH_A2DP:
+                    case AudioDeviceInfo.TYPE_HEARING_AID:
+                    case AudioDeviceInfo.TYPE_BLE_HEADSET:
+                    case AudioDeviceInfo.TYPE_BLE_SPEAKER:
+                        return true;
+                    default:
+                }
+            }
+            return false;
         }
 
         @JavascriptInterface

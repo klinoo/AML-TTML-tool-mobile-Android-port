@@ -32,11 +32,13 @@ import { installClipboard, nativeBridge, settleFile } from "./bridge";
 import { LineSheet } from "./LineSheet";
 import { LinesScreen } from "./LinesScreen";
 import { MenuSheet } from "./MenuSheet";
+import { installSoundDelay } from "./sound-delay";
 import "./mobile.css";
 import { Player } from "./Player";
 import { SyncScreen } from "./SyncScreen";
 
 installClipboard();
+installSoundDelay();
 // Lets shared dialogs style themselves for a phone, portals included.
 document.documentElement.dataset.mobile = "";
 

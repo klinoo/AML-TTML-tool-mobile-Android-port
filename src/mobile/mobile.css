@@ -381,8 +381,7 @@
 	position: absolute;
 	inset: 24px auto 0;
 	padding: 4px 3px;
-	overflow: hidden;
-	border-inline: 1px solid var(--accent-a9);
+	border-left: 1px solid var(--gray-a10);
 	color: var(--gray-12);
 	font-size: var(--font-size-3);
 	line-height: 1.2;
@@ -392,6 +391,42 @@
 		0 0 3px #000,
 		0 0 3px #000;
 	white-space: nowrap;
+}
+
+.m-tl-word > span {
+	pointer-events: none;
+}
+
+.m-tl-word[data-open] {
+	border-right: 1px solid var(--gray-a10);
+}
+
+.m-tl-small {
+	position: absolute;
+	left: 3px;
+	overflow: hidden;
+	font-size: var(--font-size-1);
+	text-overflow: ellipsis;
+}
+
+/* The knob at the foot of a split. Above it a swipe still scrolls. */
+.m-tl-split {
+	position: absolute;
+	bottom: 0;
+	z-index: 1;
+	height: 36px;
+}
+
+.m-tl-split::after {
+	content: "";
+	position: absolute;
+	bottom: 6px;
+	left: calc(50% - 5px);
+	width: 10px;
+	height: 18px;
+	border-radius: 5px;
+	background: var(--gray-12);
+	box-shadow: 0 0 4px #000;
 }
 
 .m-tl-word[data-selected] {

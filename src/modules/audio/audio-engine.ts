@@ -246,8 +246,16 @@ export class AudioEngine extends EventTarget {
 	get ctxOutputLatency() {
 		return this.ctx.outputLatency ?? 0;
 	}
+	/** Set where the device's own latency report can't be trusted (some phones). */
+	correctAudibleTime:
+		| ((reported: number, context: AudioContext) => number)
+		| null = null;
 	/** Context time of the sample being heard now, the clock sync stamps use. */
 	get audibleContextTime() {
+		const reported = this.reportedAudibleTime;
+		return this.correctAudibleTime?.(reported, this.ctx) ?? reported;
+	}
+	private get reportedAudibleTime() {
 		// getOutputTimestamp supplies the device's audible context time, including graph/device latency.
 		const stamp = this.ctx.getOutputTimestamp?.();
 		if (stamp?.performanceTime && stamp.contextTime !== undefined) {
